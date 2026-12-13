@@ -28,7 +28,10 @@ def okno_noci(dnes: dt.date):
 
 
 def cisty_text(html: str, limit: int = 400) -> str:
-    text = BeautifulSoup(html or "", "html.parser").get_text(" ", strip=True)
+    if not html or "<" not in html:
+        text = html or ""
+    else:
+        text = BeautifulSoup(html, "html.parser").get_text(" ", strip=True)
     text = re.sub(r"\s+", " ", text)
     return text[:limit]
 
@@ -156,6 +159,7 @@ def main():
         "okno_noci": [od.isoformat(), do.isoformat()],
         "noc": rss(cfg["noc_rss"], od, do, chyby=chyby),
         "technologie": rss(cfg["tech_rss"], do - dt.timedelta(hours=24), do, max_polozek=15, chyby=chyby),
+        "evropa_vyhled": rss(cfg.get("evropa_rss", []), do - dt.timedelta(hours=36), do, max_polozek=15, chyby=chyby),
         "sport": rss(cfg["sport_rss"], do - dt.timedelta(hours=24), do, max_polozek=20, chyby=chyby),
         "kalendare": ics_dnes(cfg["kalendare_ics"], dnes, chyby),
         "stranky": stranky(cfg["stranky"], chyby),

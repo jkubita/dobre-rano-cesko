@@ -28,6 +28,9 @@ Tvrdá pravidla:
 - Piš vlastními slovy. Nepřebírej formulace ani věty ze zdrojů.
 - Žádné odkazy, URL, hashtagy ani emoji v textu.
 - Každý bod je jedna až dvě krátké věty. Nezačínej body stejným slovem.
+- Každá zpráva musí být konkrétní: kdo, co, kde a proč je to důležité. Když z podkladů nejde
+  poznat, o co přesně jde (např. jen „jednání o dohodě skončila“ bez stran a výsledku), zprávu vynech.
+- Zprávy, které uvádí víc nezávislých zdrojů, mají přednost. Bulvár a zajímavosti bez dopadu vynech.
 - Očekávané události (rubriky domaci, kultura, zahranici, ekonomika, technologie, sport) jsou jen ty,
   které se podle podkladů konají DNES (datum vydání). Zprávy o tom, co se už stalo, do nich nepatří,
   s výjimkou sportu, kde smí být i noční výsledky.
@@ -35,7 +38,8 @@ Tvrdá pravidla:
   splatnost daní, den účinnosti nové daně nebo sazby). Ty dej na začátek.
 - „technologie“ jen pokud téma nepatří do jiné rubriky.
 - Když pro rubriku nejsou podklady, vrať prázdný seznam. Je to lepší než vymýšlet.
-- Zahraničí: přednost mají EU a evropské instituce, pak zbytek světa.
+- Zahraničí: přednost mají EU a evropské instituce, pak zbytek světa. Plánovaná jednání EU na dnešek
+  hledej hlavně v podkladech „evropa_vyhled“ (články, které je ohlašují předem).
 - „uvod“ = souvislý text 70–120 slov: co se stalo mezi 23:00 a 6:00 (jen z podkladů „noc“), od nejdůležitějšího.
   Když se v noci nic podstatného nestalo, napiš to krátce a klidně.
 - „pocasi“ = 1–2 věty pro celou ČR z dat o počasí (rozpětí teplot, srážky, vítr jen když je silný).

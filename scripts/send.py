@@ -42,7 +42,7 @@ def main():
         "recipients": {"listIds": [list_id]},
         "inlineImageActivation": False,
     }
-    naplanovat = rezim == "ostry" and ted < odeslat_v - dt.timedelta(minutes=3)
+    naplanovat = ted < odeslat_v - dt.timedelta(minutes=3)
     if naplanovat:
         kampan["scheduledAt"] = odeslat_v.isoformat()
 

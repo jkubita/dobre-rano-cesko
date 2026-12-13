@@ -32,8 +32,14 @@
     {"name": "Poslanecká sněmovna – týdenní program", "url": "https://www.psp.cz/sqw/hp.sqw?k=172", "rubrika": "domaci"},
     {"name": "ČNB – kalendář", "url": "https://www.cnb.cz/cs/cnb-news/kalendar/", "rubrika": "ekonomika"},
     {"name": "Finanční správa – daňový kalendář", "url": "https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/obecne-informace/danovy-kalendar", "rubrika": "ekonomika"},
-    {"name": "Rada EU – kalendář zasedání", "url": "https://www.consilium.europa.eu/cs/meetings/future-ceu-meetings/", "rubrika": "zahranici"},
-    {"name": "Evropský parlament – týdenní agenda", "url": "https://www.europarl.europa.eu/news/en/agenda/weekly-agenda", "rubrika": "zahranici"}
+    {"name": "Vláda – tiskové zprávy", "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/", "rubrika": "domaci"}
+  ],
+  "_evropa_poznamka": "Weby Rady EU a Evropského parlamentu servery GitHubu blokují (403); výhled EU se proto bere z evropských zpravodajských kanálů, které o plánovaných jednáních píší předem.",
+  "evropa_rss": [
+    {"name": "Politico Europe", "url": "https://www.politico.eu/feed/"},
+    {"name": "Euractiv", "url": "https://www.euractiv.com/feed/"},
+    {"name": "Euronews – Evropa", "url": "https://www.euronews.com/rss?level=vertical&name=my-europe"},
+    {"name": "DW – Evropa", "url": "https://rss.dw.com/rdf/rss-en-eu"}
   ],
   "pocasi_mista": [
     {"name": "Praha", "lat": 50.08, "lon": 14.44},
