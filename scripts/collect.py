@@ -1,0 +1,176 @@
+"""Sběr podkladů pro ranní vydání.
+
+Výstup: build/podklady.json se strukturovanými fakty (titulky, perexy, kalendáře,
+počasí). Žádný zdroj není povinný – co selže, zapíše se do seznamu chyb.
+"""
+import datetime as dt
+import json
+import re
+import sys
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import feedparser
+import requests
+from bs4 import BeautifulSoup
+
+PRAHA = ZoneInfo("Europe/Prague")
+ROOT = Path(__file__).resolve().parent.parent
+UA = {"User-Agent": "DobreRanoCesko/1.0 (+https://github.com/jkubita/dobre-rano-cesko)"}
+TIMEOUT = 20
+
+
+def okno_noci(dnes: dt.date):
+    """23:00 předchozího dne – 6:00 dnešního dne, pražský čas."""
+    zacatek = dt.datetime.combine(dnes - dt.timedelta(days=1), dt.time(23, 0), PRAHA)
+    konec = dt.datetime.combine(dnes, dt.time(6, 0), PRAHA)
+    return zacatek, konec
+
+
+def cisty_text(html: str, limit: int = 400) -> str:
+    text = BeautifulSoup(html or "", "html.parser").get_text(" ", strip=True)
+    text = re.sub(r"\s+", " ", text)
+    return text[:limit]
+
+
+def stahni(url: str) -> requests.Response:
+    r = requests.get(url, headers=UA, timeout=TIMEOUT)
+    r.raise_for_status()
+    return r
+
+
+def rss(zdroje, od=None, do=None, max_polozek=40, chyby=None):
+    polozky = []
+    for z in zdroje:
+        try:
+            feed = feedparser.parse(stahni(z["url"]).content)
+            pocet = 0
+            for e in feed.entries:
+                cas = None
+                for klic in ("published_parsed", "updated_parsed"):
+                    if e.get(klic):
+                        cas = dt.datetime(*e[klic][:6], tzinfo=dt.timezone.utc).astimezone(PRAHA)
+                        break
+                if od and (cas is None or cas < od):
+                    continue
+                if do and cas and cas > do:
+                    continue
+                polozky.append({
+                    "zdroj": z["name"],
+                    "cas": cas.strftime("%Y-%m-%d %H:%M") if cas else None,
+                    "titulek": cisty_text(e.get("title", ""), 200),
+                    "perex": cisty_text(e.get("summary", ""), 300),
+                })
+                pocet += 1
+                if pocet >= max_polozek:
+                    break
+        except Exception as ex:  # noqa: BLE001
+            if chyby is not None:
+                chyby.append(f"{z['name']}: {ex}")
+    return polozky
+
+
+def ics_dnes(zdroje, dnes: dt.date, chyby):
+    """Minimalistické čtení iCal: vrátí události, které začínají dnes."""
+    vysledek = []
+    for z in zdroje:
+        try:
+            text = stahni(z["url"]).text
+            text = re.sub(r"\r?\n[ \t]", "", text)  # rozbalení zalomených řádků
+            for blok in text.split("BEGIN:VEVENT")[1:]:
+                pole = {}
+                for radek in blok.splitlines():
+                    if ":" in radek:
+                        klic, hodnota = radek.split(":", 1)
+                        pole[klic.split(";")[0]] = hodnota
+                start = pole.get("DTSTART", "")[:8]
+                if start == dnes.strftime("%Y%m%d"):
+                    popis = pole.get("SUMMARY") or pole.get("DESCRIPTION", "")
+                    popis = popis.replace("\\n", " ").replace("\\,", ",")
+                    vysledek.append({"zdroj": z["name"], "rubrika": z["rubrika"], "udalost": popis[:300]})
+        except Exception as ex:  # noqa: BLE001
+            chyby.append(f"{z['name']}: {ex}")
+    return vysledek
+
+
+def stranky(zdroje, chyby, limit=6000):
+    """Text stránek s kalendáři; datum dne z nich vybere až jazykový model."""
+    vysledek = []
+    for z in zdroje:
+        try:
+            soup = BeautifulSoup(stahni(z["url"]).text, "html.parser")
+            for tag in soup(["script", "style", "nav", "footer", "header"]):
+                tag.decompose()
+            hlavni = soup.find("main") or soup.body or soup
+            text = re.sub(r"\s+", " ", hlavni.get_text(" ", strip=True))
+            vysledek.append({"zdroj": z["name"], "rubrika": z["rubrika"], "text": text[:limit]})
+        except Exception as ex:  # noqa: BLE001
+            chyby.append(f"{z['name']}: {ex}")
+    return vysledek
+
+
+WMO = {
+    0: "jasno", 1: "skoro jasno", 2: "polojasno", 3: "zataženo", 45: "mlha", 48: "mlha s námrazou",
+    51: "slabé mrholení", 53: "mrholení", 55: "silné mrholení", 56: "mrznoucí mrholení", 57: "mrznoucí mrholení",
+    61: "slabý déšť", 63: "déšť", 65: "silný déšť", 66: "mrznoucí déšť", 67: "mrznoucí déšť",
+    71: "slabé sněžení", 73: "sněžení", 75: "silné sněžení", 77: "sněhová zrna",
+    80: "přeháňky", 81: "přeháňky", 82: "silné přeháňky", 85: "sněhové přeháňky", 86: "sněhové přeháňky",
+    95: "bouřky", 96: "bouřky s kroupami", 99: "bouřky s kroupami",
+}
+
+
+def pocasi(mista, chyby):
+    vysledek = []
+    for m in mista:
+        try:
+            r = stahni(
+                "https://api.open-meteo.com/v1/forecast"
+                f"?latitude={m['lat']}&longitude={m['lon']}"
+                "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max,sunrise,sunset"
+                "&timezone=Europe%2FPrague&forecast_days=1"
+            ).json()["daily"]
+            vysledek.append({
+                "misto": m["name"],
+                "pocasi": WMO.get(r["weather_code"][0], "proměnlivo"),
+                "min": round(r["temperature_2m_min"][0]),
+                "max": round(r["temperature_2m_max"][0]),
+                "srazky_pravdepodobnost": r["precipitation_probability_max"][0],
+                "vitr_max_kmh": round(r["wind_speed_10m_max"][0]),
+                "vychod": r["sunrise"][0][-5:],
+                "zapad": r["sunset"][0][-5:],
+            })
+        except Exception as ex:  # noqa: BLE001
+            chyby.append(f"Počasí {m['name']}: {ex}")
+    return vysledek
+
+
+def main():
+    dnes = dt.datetime.now(PRAHA).date()
+    if len(sys.argv) > 1:
+        dnes = dt.date.fromisoformat(sys.argv[1])
+    cfg = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
+    od, do = okno_noci(dnes)
+    chyby = []
+    podklady = {
+        "datum": dnes.isoformat(),
+        "okno_noci": [od.isoformat(), do.isoformat()],
+        "noc": rss(cfg["noc_rss"], od, do, chyby=chyby),
+        "technologie": rss(cfg["tech_rss"], do - dt.timedelta(hours=24), do, max_polozek=15, chyby=chyby),
+        "sport": rss(cfg["sport_rss"], do - dt.timedelta(hours=24), do, max_polozek=20, chyby=chyby),
+        "kalendare": ics_dnes(cfg["kalendare_ics"], dnes, chyby),
+        "stranky": stranky(cfg["stranky"], chyby),
+        "pocasi": pocasi(cfg["pocasi_mista"], chyby),
+        "chyby": chyby,
+    }
+    out = ROOT / "build"
+    out.mkdir(exist_ok=True)
+    (out / "podklady.json").write_text(json.dumps(podklady, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Noc: {len(podklady['noc'])} položek, tech {len(podklady['technologie'])}, "
+          f"sport {len(podklady['sport'])}, kalendáře {len(podklady['kalendare'])}, "
+          f"stránky {len(podklady['stranky'])}, počasí {len(podklady['pocasi'])}")
+    for c in chyby:
+        print("CHYBA:", c)
+
+
+if __name__ == "__main__":
+    main()

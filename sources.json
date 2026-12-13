@@ -1,0 +1,46 @@
+{
+  "_poznamka": "Zdroje pro Dobré ráno, Česko. Výpadek kteréhokoli zdroje vydání nezastaví.",
+  "noc_rss": [
+    {"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy"},
+    {"name": "iROZHLAS", "url": "https://www.irozhlas.cz/rss/irozhlas"},
+    {"name": "České noviny (ČTK)", "url": "https://www.ceskenoviny.cz/sluzby/rss/zpravy.php"},
+    {"name": "Deník", "url": "https://www.denik.cz/rss/vse.xml"},
+    {"name": "Novinky", "url": "https://www.novinky.cz/rss"},
+    {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+    {"name": "BBC Europe", "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"},
+    {"name": "DW", "url": "https://rss.dw.com/rdf/rss-en-all"},
+    {"name": "Euronews", "url": "https://www.euronews.com/rss"},
+    {"name": "France 24", "url": "https://www.france24.com/en/rss"}
+  ],
+  "tech_rss": [
+    {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
+    {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"},
+    {"name": "Lupa.cz", "url": "https://www.lupa.cz/rss/clanky/"},
+    {"name": "Heise", "url": "https://www.heise.de/rss/heise-atom.xml"}
+  ],
+  "sport_rss": [
+    {"name": "ČT sport", "url": "https://sport.ceskatelevize.cz/rss"},
+    {"name": "iSport", "url": "https://isport.blesk.cz/rss"},
+    {"name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml"}
+  ],
+  "kalendare_ics": [
+    {"name": "ČSÚ – Rychlé informace", "url": "https://csu.gov.cz/pdi-ws/external/ics/ri", "rubrika": "ekonomika"},
+    {"name": "ČSÚ – Otevřená data", "url": "https://csu.gov.cz/pdi-ws/external/ics/od", "rubrika": "ekonomika"}
+  ],
+  "stranky": [
+    {"name": "Vláda – očekávané události", "url": "https://vlada.gov.cz/cz/media-centrum/ocekavane-udalosti/", "rubrika": "domaci"},
+    {"name": "Poslanecká sněmovna – týdenní program", "url": "https://www.psp.cz/sqw/hp.sqw?k=172", "rubrika": "domaci"},
+    {"name": "ČNB – kalendář", "url": "https://www.cnb.cz/cs/cnb-news/kalendar/", "rubrika": "ekonomika"},
+    {"name": "Finanční správa – daňový kalendář", "url": "https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/obecne-informace/danovy-kalendar", "rubrika": "ekonomika"},
+    {"name": "Rada EU – kalendář zasedání", "url": "https://www.consilium.europa.eu/cs/meetings/future-ceu-meetings/", "rubrika": "zahranici"},
+    {"name": "Evropský parlament – týdenní agenda", "url": "https://www.europarl.europa.eu/news/en/agenda/weekly-agenda", "rubrika": "zahranici"}
+  ],
+  "pocasi_mista": [
+    {"name": "Praha", "lat": 50.08, "lon": 14.44},
+    {"name": "Brno", "lat": 49.19, "lon": 16.61},
+    {"name": "Ostrava", "lat": 49.83, "lon": 18.28},
+    {"name": "Plzeň", "lat": 49.74, "lon": 13.38},
+    {"name": "České Budějovice", "lat": 48.97, "lon": 14.47},
+    {"name": "Hradec Králové", "lat": 50.21, "lon": 15.83}
+  ]
+}

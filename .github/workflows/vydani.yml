@@ -1,0 +1,87 @@
+name: Ranní vydání
+
+on:
+  schedule:
+    # 6:00 pražského času v zimě (5:00 UTC) i v létě (4:00 UTC); skript si hlídá, aby běžel jednou denně
+    - cron: "0 4,5 * * *"
+  workflow_dispatch:
+    inputs:
+      rezim:
+        description: "test = jen editorovi (seznam 2), ostry = všem odběratelům (seznam 3)"
+        type: choice
+        options: [test, ostry]
+        default: test
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vydani
+  cancel-in-progress: false
+
+jobs:
+  vydani:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      REZIM: ${{ inputs.rezim || vars.REZIM || 'test' }}
+      TZ: Europe/Prague
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Má se dnes vydávat?
+        id: kontrola
+        run: |
+          DNES=$(date +%F)
+          HODINA=$(date +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "$HODINA" -lt 6 ]; then echo "Ještě není 6:00 – přeskakuji."; echo "jet=ne" >> $GITHUB_OUTPUT; exit 0; fi
+            if [ -f "docs/data/$DNES.json" ]; then echo "Dnešní vydání už existuje."; echo "jet=ne" >> $GITHUB_OUTPUT; exit 0; fi
+          fi
+          echo "jet=ano" >> $GITHUB_OUTPUT
+
+      - uses: actions/setup-python@v5
+        if: steps.kontrola.outputs.jet == 'ano'
+        with:
+          python-version: "3.12"
+
+      - name: Instalace
+        if: steps.kontrola.outputs.jet == 'ano'
+        run: pip install -r requirements.txt
+
+      - name: Sběr podkladů
+        if: steps.kontrola.outputs.jet == 'ano'
+        run: python scripts/collect.py
+
+      - name: Psaní vydání
+        if: steps.kontrola.outputs.jet == 'ano'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/write.py
+
+      - name: Sestavení e-mailu a webu
+        if: steps.kontrola.outputs.jet == 'ano'
+        run: python scripts/render.py
+
+      - name: Odeslání
+        if: steps.kontrola.outputs.jet == 'ano'
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: python scripts/send.py
+
+      - name: Publikace webu
+        if: steps.kontrola.outputs.jet == 'ano'
+        run: |
+          git config user.name "Dobré ráno, Česko"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs
+          git commit -m "Vydání $(date +%F) ($REZIM)" || echo "Nic nového."
+          git push
+
+      - name: Podklady pro kontrolu
+        if: always() && steps.kontrola.outputs.jet == 'ano'
+        uses: actions/upload-artifact@v4
+        with:
+          name: podklady
+          path: build/
+          retention-days: 14
