@@ -1,29 +1,17 @@
 {
- "predmet": "Vláda projedná kybernetický útok, Češi slaví florbalové zlato",
- "uvod": "V noci na pondělí zasáhlo čínskou provinci Kan-su silné zemětřesení o síle 5,8 stupně, které si vyžádalo nejméně 37 mrtvých a desítky zraněných. Britská rozvědka varovala před možným zesílením ruských hybridních útoků proti Evropě v roce 2027. Vláda se dnes bude zabývat kybernetickým útokem, kvůli kterému ministerstvo vnitra odstavilo některé systémy. Na severu Německa navíc na zasněžené dálnici havaroval autobus, přičemž dva lidé zemřeli a 27 utrpělo zranění.",
+ "datum": "2026-12-14",
+ "predmet": "Vláda projedná kybernetický útok i kratom, v Číně zemětřesení",
+ "uvod": "V noci na pondělí zasáhlo čínskou provinci Kan-su silné zemětřesení o síle 5,8 stupně, které si vyžádalo nejméně 61 mrtvých a 116 zraněných. Záchranáři na místě nadále pátrají po přeživších. Na severu německého Meklenburska-Předního Pomořanska navíc v noci na zasněžené dálnici havaroval autobus, přičemž dva lidé zemřeli a 27 dalších utrpělo zranění.",
  "domaci": [
-  "Vláda dnes projedná kybernetický útok, který minulý týden přiměl ministerstvo vnitra k odstávce některých jeho systémů.",
-  "Kabinet má na dnešním programu také návrh na zákaz prodeje kratomu s účinností od července příštího roku."
- ],
- "kultura": [
-  "Do českých kin zamíří 11. února snímek Bestie slovenského režiséra Petra Bebjaka o zrodu moderní kriminalistiky.",
-  "Dokumentární film Uvidíš všechno o zakladatelce společnosti Theranos Elizabeth Holmes dosud celosvětově v kinech vydělal přes 125 milionů dolarů."
- ],
- "zahranici": [
-  "Čínský prezident Si Ťin-pching jednal s představiteli Evropské unie o obchodní nerovnováze a nutnosti dialogu před začátkem summitu G20.",
-  "Při zemětřesení v čínské provinci Kan-su zahynulo nejméně 37 lidí a zraněno bylo 88 osob."
+  "Vláda má dnes na svém programu projednání nedávného kybernetického útoku na ministerstvo vnitra a také možný zákaz prodeje kratomu od července příštího roku."
  ],
  "ekonomika": [],
- "technologie": [
-  "Americký úřad NASA plánuje k hluboké jámě na přivrácené straně Měsíce vyslat robotické vozítko k prověření možných podzemních lávových tunelů.",
-  "Německá kontrarozvědka zveřejnila studii, podle které radikální islamisté financují své aktivity v zemi z velké části legálním podnikáním."
+ "zahranici": [
+  "V americkém Miami dnes začíná summit skupiny G20, kde světoví lídři jednají o ekonomických tématech."
  ],
- "sport": [
-  "Čeští florbalisté porazili ve finále mistrovství světa v Tampere Švédsko 2:1 a poprvé v historii získali zlaté medaile.",
-  "Fotbalisté pražské Slavie podlehli v posledním podzimním kole v Edenu Liberci 1:2 a jejich náskok v čele tabulky se ztenčil na šest bodů."
- ],
- "pocasi": "V pondělí bude na území Česka převážně zataženo s deštěm nebo přeháňkami, na severovýchodě a horách může sněžit. Denní teploty se budou pohybovat od minus dvou do šesti stupňů Celsia.",
- "datum": "2026-12-14",
+ "technologie": [],
+ "sport": [],
+ "pocasi": "V Česku bude zpočátku pršet nebo sněžit, na severovýchodě napadne až patnáct centimetrů sněhu. Teploty se budou pohybovat od minus dvou do šesti stupňů Celsia a na silnicích se může tvořit ledovka a náledí.",
  "pocasi_data": [
   {
    "misto": "Praha",
@@ -41,17 +29,17 @@
    "min": 1,
    "max": 6,
    "srazky_pravdepodobnost": 85,
-   "vitr_max_kmh": 17,
+   "vitr_max_kmh": 19,
    "vychod": "07:40",
    "zapad": "15:55"
   },
   {
    "misto": "Ostrava",
-   "pocasi": "slabý déšť",
+   "pocasi": "slabé sněžení",
    "min": -2,
    "max": 4,
    "srazky_pravdepodobnost": 100,
-   "vitr_max_kmh": 15,
+   "vitr_max_kmh": 14,
    "vychod": "07:36",
    "zapad": "15:45"
   },
