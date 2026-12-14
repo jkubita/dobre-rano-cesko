@@ -112,6 +112,40 @@ def stranky(zdroje, chyby, limit=6000):
     return vysledek
 
 
+MESICE_2P = ["ledna", "února", "března", "dubna", "května", "června", "července", "srpna",
+             "září", "října", "listopadu", "prosince"]
+
+
+def ocekavane_deni_ct24(dnes: dt.date, chyby):
+    """Ranní přehled ČT24 „O čem plánujeme informovat v … <den>. <měsíce>“ – jen pokud je na dnešek."""
+    tema = "https://ct24.ceskatelevize.cz/tema/ocekavane-deni-90372"
+    hledane = f"{dnes.day}. {MESICE_2P[dnes.month - 1]}"
+    try:
+        soup = BeautifulSoup(stahni(tema).text, "html.parser")
+        odkazy = []
+        for a in soup.find_all("a", href=True):
+            t = a.get_text(" ", strip=True)
+            if "plánujeme informovat" in t.lower():
+                odkazy.append((t, requests.compat.urljoin(tema, a["href"])))
+        # stálý článek, který redakce každé ráno přepisuje
+        odkazy.append(("stálý článek", "https://ct24.ceskatelevize.cz/clanek/media/o-cem-planujeme-informovat-347173"))
+        for titulek, url in odkazy:
+            clanek = BeautifulSoup(stahni(url).text, "html.parser")
+            nadpis = clanek.find("h1")
+            nadpis = nadpis.get_text(" ", strip=True) if nadpis else titulek
+            if hledane not in nadpis:
+                continue
+            for tag in clanek(["script", "style", "nav", "footer", "header", "aside"]):
+                tag.decompose()
+            telo = clanek.find("article") or clanek.find("main") or clanek
+            text = re.sub(r"\s+", " ", telo.get_text(" ", strip=True))
+            return {"zdroj": "ČT24 – O čem plánujeme informovat", "nadpis": nadpis, "text": text[:8000]}
+        chyby.append(f"ČT24 očekávané dění: přehled na {hledane} zatím nevyšel")
+    except Exception as ex:  # noqa: BLE001
+        chyby.append(f"ČT24 očekávané dění: {ex}")
+    return None
+
+
 WMO = {
     0: "jasno", 1: "skoro jasno", 2: "polojasno", 3: "zataženo", 45: "mlha", 48: "mlha s námrazou",
     51: "slabé mrholení", 53: "mrholení", 55: "silné mrholení", 56: "mrznoucí mrholení", 57: "mrznoucí mrholení",
@@ -159,6 +193,8 @@ def main():
         "okno_noci": [od.isoformat(), do.isoformat()],
         "noc": rss(cfg["noc_rss"], od, do, chyby=chyby),
         "technologie": rss(cfg["tech_rss"], do - dt.timedelta(hours=24), do, max_polozek=15, chyby=chyby),
+        "ocekavane_deni": ocekavane_deni_ct24(dnes, chyby),
+        "ctk_rubriky_24h": rss(cfg.get("ctk_rubriky", []), do - dt.timedelta(hours=24), do, max_polozek=15, chyby=chyby),
         "evropa_vyhled": rss(cfg.get("evropa_rss", []), do - dt.timedelta(hours=36), do, max_polozek=15, chyby=chyby),
         "sport": rss(cfg["sport_rss"], do - dt.timedelta(hours=24), do, max_polozek=20, chyby=chyby),
         "kalendare": ics_dnes(cfg["kalendare_ics"], dnes, chyby),

@@ -2,7 +2,10 @@
 
 Vstup: build/podklady.json. Výstup: build/vydani.json.
 Dva průchody: 1) napsání, 2) kontrola každého bodu proti podkladům.
+Každá očekávaná událost nese rubriku a příznak „děje se dnes“; zařazení a vyřazení
+minulých událostí pak dělá kód, ne model.
 """
+import datetime as dt
 import json
 import os
 import sys
@@ -18,30 +21,42 @@ MODELY = [m for m in os.environ.get("GEMINI_MODEL", "").split(",") if m] or [
 ]
 
 DNY = ["pondělí", "úterý", "středa", "čtvrtek", "pátek", "sobota", "neděle"]
+RUBRIKY = ["domaci", "ekonomika", "zahranici", "technologie", "sport"]
 
 PRAVIDLA = """Jsi editor ranního newsletteru „Dobré ráno, Česko“. Píšeš česky, věcně, stručně, svěže,
 bez senzací a bez vlastních názorů. Čtenář má celé vydání přečíst za 3–4 minuty.
 
+Vydání má dvě zcela oddělené části:
+
+A) „uvod“ – CO SE STALO v noci mezi 23:00 a 6:00. Souvislý text 70–120 slov, jen z podkladů „noc“,
+   od nejdůležitějšího. Když se v noci nic podstatného nestalo, napiš to krátce a klidně.
+
+B) „udalosti“ – CO SE TEPRVE STANE DNES (datum vydání). Jsou to plánovaná jednání, zasedání, hlasování,
+   tiskové konference, soudy, summity, zveřejnění statistik, termíny a účinnost předpisů, premiéry,
+   zápasy a závody, které se konají dnes. Nejlepší zdroje jsou „ocekavane_deni“ (přehled ČT24
+   „O čem plánujeme informovat“), „stranky“, „kalendare“ a „evropa_vyhled“.
+   - Událost, která UŽ PROBĚHLA (zemětřesení, nehoda, výsledek zápasu, vítězství, zveřejněná studie,
+     včerejší jednání), sem NEPATŘÍ, ani když je důležitá. Smí sem jen tehdy, když podklady výslovně
+     uvádějí, co se kvůli ní děje DNES (např. „vláda dnes projedná…“, „soud dnes rozhodne…“),
+     a bod pak popisuje právě to dnešní dění.
+   - Sport: jen zápasy a závody, které se hrají či jedou DNES. Žádné výsledky.
+   - U každé události vyplň:
+       rubrika: domaci (politika, justice, společnost, kultura v ČR), ekonomika (makrodata, firmy, trhy,
+                a hlavně praktické termíny osobních financí: daňová přiznání, splatnosti, účinnost nových
+                daní a sazeb), zahranici (přednost EU a evropské instituce, pak svět), technologie (jen
+                skutečně technologické téma: IT, AI, internet, vesmír, vědecko-technické novinky;
+                bezpečnost, terorismus ani politika sem nepatří), sport
+       cas: čas začátku „HH:MM“, jen když je v podkladech, jinak prázdný řetězec
+       deje_se_dnes: true jen když podklady potvrzují, že se to koná dnes; jinak false
+   - Neopakuj v událostech nic, co už je v úvodu.
+
 Tvrdá pravidla:
 - Používej VÝHRADNĚ fakta z dodaných podkladů. Nic nedomýšlej, nepřidávej čísla, jména ani data,
-  která v podkladech nejsou. Když si nejsi jistý, bod vynech.
+  která v podkladech nejsou. Když si nejsi jistý, bod vynech. Prázdná rubrika je lepší než vymyšlená.
 - Piš vlastními slovy. Nepřebírej formulace ani věty ze zdrojů.
 - Žádné odkazy, URL, hashtagy ani emoji v textu.
-- Každý bod je jedna až dvě krátké věty. Nezačínej body stejným slovem.
-- Každá zpráva musí být konkrétní: kdo, co, kde a proč je to důležité. Když z podkladů nejde
-  poznat, o co přesně jde (např. jen „jednání o dohodě skončila“ bez stran a výsledku), zprávu vynech.
-- Zprávy, které uvádí víc nezávislých zdrojů, mají přednost. Bulvár a zajímavosti bez dopadu vynech.
-- Očekávané události (rubriky domaci, kultura, zahranici, ekonomika, technologie, sport) jsou jen ty,
-  které se podle podkladů konají DNES (datum vydání). Zprávy o tom, co se už stalo, do nich nepatří,
-  s výjimkou sportu, kde smí být i noční výsledky.
-- Rubrika „ekonomika“ zahrnuje i praktické termíny osobních financí (poslední den pro daňové přiznání,
-  splatnost daní, den účinnosti nové daně nebo sazby). Ty dej na začátek.
-- „technologie“ jen pokud téma nepatří do jiné rubriky.
-- Když pro rubriku nejsou podklady, vrať prázdný seznam. Je to lepší než vymýšlet.
-- Zahraničí: přednost mají EU a evropské instituce, pak zbytek světa. Plánovaná jednání EU na dnešek
-  hledej hlavně v podkladech „evropa_vyhled“ (články, které je ohlašují předem).
-- „uvod“ = souvislý text 70–120 slov: co se stalo mezi 23:00 a 6:00 (jen z podkladů „noc“), od nejdůležitějšího.
-  Když se v noci nic podstatného nestalo, napiš to krátce a klidně.
+- Každý bod je jedna až dvě krátké věty, konkrétní: kdo, co, kde. Nejasné zprávy vynech.
+- Bulvár, celebrity a zajímavosti bez dopadu vynech.
 - „pocasi“ = 1–2 věty pro celou ČR z dat o počasí (rozpětí teplot, srážky, vítr jen když je silný).
 - „predmet“ = předmět e-mailu, max. 70 znaků, nejdůležitější noční zpráva nebo událost dne.
 """
@@ -51,16 +66,22 @@ SCHEMA = {
     "properties": {
         "predmet": {"type": "STRING"},
         "uvod": {"type": "STRING"},
-        "domaci": {"type": "ARRAY", "items": {"type": "STRING"}},
-        "kultura": {"type": "ARRAY", "items": {"type": "STRING"}},
-        "zahranici": {"type": "ARRAY", "items": {"type": "STRING"}},
-        "ekonomika": {"type": "ARRAY", "items": {"type": "STRING"}},
-        "technologie": {"type": "ARRAY", "items": {"type": "STRING"}},
-        "sport": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "udalosti": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "properties": {
+                    "rubrika": {"type": "STRING", "enum": RUBRIKY},
+                    "cas": {"type": "STRING"},
+                    "text": {"type": "STRING"},
+                    "deje_se_dnes": {"type": "BOOLEAN"},
+                },
+                "required": ["rubrika", "cas", "text", "deje_se_dnes"],
+            },
+        },
         "pocasi": {"type": "STRING"},
     },
-    "required": ["predmet", "uvod", "domaci", "kultura", "zahranici", "ekonomika",
-                 "technologie", "sport", "pocasi"],
+    "required": ["predmet", "uvod", "udalosti", "pocasi"],
 }
 
 
@@ -69,7 +90,7 @@ def gemini(prompt: str) -> dict:
     telo = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.3,
+            "temperature": 0.2,
             "responseMimeType": "application/json",
             "responseSchema": SCHEMA,
         },
@@ -97,9 +118,28 @@ def gemini(prompt: str) -> dict:
     raise RuntimeError(f"Gemini selhal: {posledni}")
 
 
+def do_rubrik(vysledek: dict) -> dict:
+    """Roztřídí události do rubrik; co se dnes neděje, vyřadí."""
+    rubriky = {r: [] for r in RUBRIKY}
+    vyrazeno = []
+    for u in vysledek.get("udalosti") or []:
+        text = (u.get("text") or "").strip()
+        if not text:
+            continue
+        if not u.get("deje_se_dnes") or u.get("rubrika") not in rubriky:
+            vyrazeno.append(text)
+            continue
+        cas = (u.get("cas") or "").strip()
+        rubriky[u["rubrika"]].append(f"{cas} – {text}" if len(cas) == 5 and cas[2] == ":" else text)
+    for r in rubriky:
+        rubriky[r] = rubriky[r][:6]
+    for t in vyrazeno:
+        print("Vyřazeno (neděje se dnes):", t)
+    return rubriky
+
+
 def main():
     podklady = json.loads((ROOT / "build/podklady.json").read_text(encoding="utf-8"))
-    import datetime as dt
     datum = dt.date.fromisoformat(podklady["datum"])
     hlavicka = (f"Datum vydání: {DNY[datum.weekday()]} {datum.day}. {datum.month}. {datum.year}.\n"
                 f"Okno noci: {podklady['okno_noci'][0]} až {podklady['okno_noci'][1]}.\n")
@@ -110,17 +150,30 @@ def main():
 
     kontrola = gemini(
         PRAVIDLA + "\n" + hlavicka +
-        "\nJsi kontrolor faktů. Níže je návrh vydání a podklady. Projdi každou větu návrhu. "
-        "Vše, co nemá oporu v podkladech, má špatné datum nebo čas, nebo opisuje formulaci zdroje, "
-        "oprav nebo odstraň. Nic nového nepřidávej. Vrať opravené vydání ve stejném schématu."
+        "\nJsi kontrolor. Níže je návrh vydání a podklady. Projdi každou větu a každou událost:\n"
+        "1. Nemá-li oporu v podkladech, má špatné datum nebo čas, nebo opisuje formulaci zdroje, oprav ji nebo odstraň.\n"
+        "2. U každé události ověř, že se opravdu koná DNES a ještě neproběhla. Pokud už proběhla "
+        "(výsledek, neštěstí, zveřejněná zpráva), nastav deje_se_dnes na false.\n"
+        "3. Ověř rubriku; technologie jen pro skutečně technologická témata, jinak rubriku oprav.\n"
+        "4. Odstraň události, které jen opakují úvod.\n"
+        "Nic nového nepřidávej. Vrať opravené vydání ve stejném schématu."
         "\n\nNÁVRH:\n" + json.dumps(navrh, ensure_ascii=False) +
         "\n\nPODKLADY (JSON):\n" + data
     )
-    kontrola["datum"] = podklady["datum"]
-    kontrola["pocasi_data"] = podklady.get("pocasi", [])
-    (ROOT / "build/vydani.json").write_text(json.dumps(kontrola, ensure_ascii=False, indent=1),
+
+    vydani = {
+        "datum": podklady["datum"],
+        "predmet": kontrola.get("predmet"),
+        "uvod": kontrola.get("uvod"),
+        **do_rubrik(kontrola),
+        "pocasi": kontrola.get("pocasi"),
+        "pocasi_data": podklady.get("pocasi", []),
+    }
+    (ROOT / "build/vydani.json").write_text(json.dumps(vydani, ensure_ascii=False, indent=1),
                                             encoding="utf-8")
-    print("Předmět:", kontrola.get("predmet"))
+    print("Předmět:", vydani.get("predmet"))
+    for r in RUBRIKY:
+        print(f"{r}: {len(vydani[r])}")
 
 
 if __name__ == "__main__":
