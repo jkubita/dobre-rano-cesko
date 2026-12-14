@@ -1,0 +1,89 @@
+{
+ "predmet": "Vláda projedná kybernetický útok, Češi slaví florbalové zlato",
+ "uvod": "V noci na pondělí zasáhlo čínskou provinci Kan-su silné zemětřesení o síle 5,8 stupně, které si vyžádalo nejméně 37 mrtvých a desítky zraněných. Britská rozvědka varovala před možným zesílením ruských hybridních útoků proti Evropě v roce 2027. Vláda se dnes bude zabývat kybernetickým útokem, kvůli kterému ministerstvo vnitra odstavilo některé systémy. Na severu Německa navíc na zasněžené dálnici havaroval autobus, přičemž dva lidé zemřeli a 27 utrpělo zranění.",
+ "domaci": [
+  "Vláda dnes projedná kybernetický útok, který minulý týden přiměl ministerstvo vnitra k odstávce některých jeho systémů.",
+  "Kabinet má na dnešním programu také návrh na zákaz prodeje kratomu s účinností od července příštího roku."
+ ],
+ "kultura": [
+  "Do českých kin zamíří 11. února snímek Bestie slovenského režiséra Petra Bebjaka o zrodu moderní kriminalistiky.",
+  "Dokumentární film Uvidíš všechno o zakladatelce společnosti Theranos Elizabeth Holmes dosud celosvětově v kinech vydělal přes 125 milionů dolarů."
+ ],
+ "zahranici": [
+  "Čínský prezident Si Ťin-pching jednal s představiteli Evropské unie o obchodní nerovnováze a nutnosti dialogu před začátkem summitu G20.",
+  "Při zemětřesení v čínské provinci Kan-su zahynulo nejméně 37 lidí a zraněno bylo 88 osob."
+ ],
+ "ekonomika": [],
+ "technologie": [
+  "Americký úřad NASA plánuje k hluboké jámě na přivrácené straně Měsíce vyslat robotické vozítko k prověření možných podzemních lávových tunelů.",
+  "Německá kontrarozvědka zveřejnila studii, podle které radikální islamisté financují své aktivity v zemi z velké části legálním podnikáním."
+ ],
+ "sport": [
+  "Čeští florbalisté porazili ve finále mistrovství světa v Tampere Švédsko 2:1 a poprvé v historii získali zlaté medaile.",
+  "Fotbalisté pražské Slavie podlehli v posledním podzimním kole v Edenu Liberci 1:2 a jejich náskok v čele tabulky se ztenčil na šest bodů."
+ ],
+ "pocasi": "V pondělí bude na území Česka převážně zataženo s deštěm nebo přeháňkami, na severovýchodě a horách může sněžit. Denní teploty se budou pohybovat od minus dvou do šesti stupňů Celsia.",
+ "datum": "2026-12-14",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "slabý déšť",
+   "min": 1,
+   "max": 6,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 20,
+   "vychod": "07:53",
+   "zapad": "16:00"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "slabý déšť",
+   "min": 1,
+   "max": 6,
+   "srazky_pravdepodobnost": 85,
+   "vitr_max_kmh": 17,
+   "vychod": "07:40",
+   "zapad": "15:55"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "slabý déšť",
+   "min": -2,
+   "max": 4,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 15,
+   "vychod": "07:36",
+   "zapad": "15:45"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "slabý déšť",
+   "min": 5,
+   "max": 6,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 21,
+   "vychod": "07:56",
+   "zapad": "16:05"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 5,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 17,
+   "vychod": "07:48",
+   "zapad": "16:05"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "přeháňky",
+   "min": 0,
+   "max": 5,
+   "srazky_pravdepodobnost": 98,
+   "vitr_max_kmh": 17,
+   "vychod": "07:48",
+   "zapad": "15:53"
+  }
+ ]
+}
