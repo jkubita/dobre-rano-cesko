@@ -17,7 +17,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 MODELY = [m for m in os.environ.get("GEMINI_MODEL", "").split(",") if m] or [
-    "gemini-flash-lite-latest", "gemini-2.5-flash-lite", "gemini-flash-latest",
+    "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash-lite",
 ]
 
 DNY = ["pondělí", "úterý", "středa", "čtvrtek", "pátek", "sobota", "neděle"]
@@ -49,6 +49,13 @@ B) „udalosti“ – CO SE TEPRVE STANE DNES (datum vydání). Jsou to plánova
        cas: čas začátku „HH:MM“, jen když je v podkladech, jinak prázdný řetězec
        deje_se_dnes: true jen když podklady potvrzují, že se to koná dnes; jinak false
    - Neopakuj v událostech nic, co už je v úvodu.
+   - Buď důkladný: projdi VŠECHNY podklady s výhledem a zařaď každou událost dne, která má celostátní
+     nebo širší význam (jednání vlády a jeho hlavní body, program prezidenta, Sněmovna a Senát, soudy
+     ve významných kauzách, zveřejnění statistik ČSÚ a údajů ČNB, NKÚ, tiskové konference ministerstev,
+     významné kulturní události, zápasy české reprezentace a předních klubů). Rozumný cíl je 4–8 bodů
+     v rubrice „domaci“ a 3–6 ve „zahranici“, pokud to podklady dovolí. Drobné lokální akce vynech.
+   - Pro světovou ekonomiku použij „ekonomicky_kalendar_svet“ (zveřejnění dat a rozhodnutí centrálních
+     bank v USA, eurozóně, Británii, Číně); uváděj jen události s vysokým dopadem.
 
 Tvrdá pravidla:
 - Používej VÝHRADNĚ fakta z dodaných podkladů. Nic nedomýšlej, nepřidávej čísla, jména ani data,

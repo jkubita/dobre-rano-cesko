@@ -28,9 +28,9 @@ PISMO = "Georgia, 'Times New Roman', serif"
 BEZPATKOVE = "-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
 
 RUBRIKY = [
-    ("domaci", "Dnes doma", "🏛"),
+    ("domaci", "Česko dnes", "🇨🇿"),
     ("ekonomika", "Ekonomika a finance", "💰"),
-    ("zahranici", "Dnes v Evropě a světě", "🇪🇺"),
+    ("zahranici", "Svět dnes", "🌍"),
     ("technologie", "Technologie", "💡"),
     ("sport", "Sport dne", "⚽"),
 ]

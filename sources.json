@@ -1,59 +1,211 @@
 {
   "_poznamka": "Zdroje pro Dobré ráno, Česko. Výpadek kteréhokoli zdroje vydání nezastaví.",
   "noc_rss": [
-    {"name": "ČT24", "url": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy"},
-    {"name": "iROZHLAS", "url": "https://www.irozhlas.cz/rss/irozhlas"},
-    {"name": "České noviny (ČTK)", "url": "https://www.ceskenoviny.cz/sluzby/rss/zpravy.php"},
-    {"name": "Deník", "url": "https://www.denik.cz/rss/vse.xml"},
-    {"name": "Novinky", "url": "https://www.novinky.cz/rss"},
-    {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
-    {"name": "BBC Europe", "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"},
-    {"name": "DW", "url": "https://rss.dw.com/rdf/rss-en-all"},
-    {"name": "Euronews", "url": "https://www.euronews.com/rss"},
-    {"name": "France 24", "url": "https://www.france24.com/en/rss"}
+    {
+      "name": "ČT24",
+      "url": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy"
+    },
+    {
+      "name": "iROZHLAS",
+      "url": "https://www.irozhlas.cz/rss/irozhlas"
+    },
+    {
+      "name": "České noviny (ČTK)",
+      "url": "https://www.ceskenoviny.cz/sluzby/rss/zpravy.php"
+    },
+    {
+      "name": "Deník",
+      "url": "https://www.denik.cz/rss/vse.xml"
+    },
+    {
+      "name": "Novinky",
+      "url": "https://www.novinky.cz/rss"
+    },
+    {
+      "name": "BBC World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "name": "BBC Europe",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
+    },
+    {
+      "name": "DW",
+      "url": "https://rss.dw.com/rdf/rss-en-all"
+    },
+    {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/rss"
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/rss"
+    },
+    {
+      "name": "Reuters (přes Google News)",
+      "url": "https://news.google.com/rss/search?q=when:1d+site:reuters.com&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "AP (přes Google News)",
+      "url": "https://news.google.com/rss/search?q=when:1d+site:apnews.com&hl=en-US&gl=US&ceid=US:en"
+    }
   ],
   "_ctk_poznamka": "RSS ČTK jsou podle ceskenoviny.cz zdarma jen pro osobní nekomerční užití; používáme je jen jako zdroj faktů, texty nepřebíráme.",
   "ctk_rubriky": [
-    {"name": "ČTK – Česko", "url": "https://www.ceskenoviny.cz/sluzby/rss/cr.php"},
-    {"name": "ČTK – Svět", "url": "https://www.ceskenoviny.cz/sluzby/rss/svet.php"},
-    {"name": "ČTK – Ekonomika", "url": "https://www.ceskenoviny.cz/sluzby/rss/ekonomika.php"},
-    {"name": "ČTK – Kultura", "url": "https://www.ceskenoviny.cz/sluzby/rss/kultura.php"},
-    {"name": "ČTK – Sport", "url": "https://www.ceskenoviny.cz/sluzby/rss/sport.php"}
+    {
+      "name": "ČTK – Česko",
+      "url": "https://www.ceskenoviny.cz/sluzby/rss/cr.php"
+    },
+    {
+      "name": "ČTK – Svět",
+      "url": "https://www.ceskenoviny.cz/sluzby/rss/svet.php"
+    },
+    {
+      "name": "ČTK – Ekonomika",
+      "url": "https://www.ceskenoviny.cz/sluzby/rss/ekonomika.php"
+    },
+    {
+      "name": "ČTK – Kultura",
+      "url": "https://www.ceskenoviny.cz/sluzby/rss/kultura.php"
+    },
+    {
+      "name": "ČTK – Sport",
+      "url": "https://www.ceskenoviny.cz/sluzby/rss/sport.php"
+    }
   ],
   "tech_rss": [
-    {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
-    {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"},
-    {"name": "Lupa.cz", "url": "https://www.lupa.cz/rss/clanky/"},
-    {"name": "Heise", "url": "https://www.heise.de/rss/heise-atom.xml"}
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/rss/index.xml"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index"
+    },
+    {
+      "name": "Lupa.cz",
+      "url": "https://www.lupa.cz/rss/clanky/"
+    },
+    {
+      "name": "Heise",
+      "url": "https://www.heise.de/rss/heise-atom.xml"
+    }
   ],
   "sport_rss": [
-    {"name": "ČT sport", "url": "https://sport.ceskatelevize.cz/rss"},
-    {"name": "iSport", "url": "https://isport.blesk.cz/rss"},
-    {"name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml"}
+    {
+      "name": "ČT sport",
+      "url": "https://sport.ceskatelevize.cz/rss"
+    },
+    {
+      "name": "iSport",
+      "url": "https://isport.blesk.cz/rss"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/rss.xml"
+    }
   ],
   "kalendare_ics": [
-    {"name": "ČSÚ – Rychlé informace", "url": "https://csu.gov.cz/pdi-ws/external/ics/ri", "rubrika": "ekonomika"},
-    {"name": "ČSÚ – Otevřená data", "url": "https://csu.gov.cz/pdi-ws/external/ics/od", "rubrika": "ekonomika"}
+    {
+      "name": "ČSÚ – Rychlé informace",
+      "url": "https://csu.gov.cz/pdi-ws/external/ics/ri",
+      "rubrika": "ekonomika"
+    },
+    {
+      "name": "ČSÚ – Otevřená data",
+      "url": "https://csu.gov.cz/pdi-ws/external/ics/od",
+      "rubrika": "ekonomika"
+    }
   ],
   "stranky": [
-    {"name": "Vláda – očekávané události", "url": "https://vlada.gov.cz/cz/media-centrum/ocekavane-udalosti/", "rubrika": "domaci"},
-    {"name": "Poslanecká sněmovna – týdenní program", "url": "https://www.psp.cz/sqw/hp.sqw?k=172", "rubrika": "domaci"},
-    {"name": "ČNB – kalendář", "url": "https://www.cnb.cz/cs/cnb-news/kalendar/", "rubrika": "ekonomika"},
-    {"name": "Finanční správa – daňový kalendář", "url": "https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/obecne-informace/danovy-kalendar", "rubrika": "ekonomika"},
-    {"name": "Vláda – tiskové zprávy", "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/", "rubrika": "domaci"}
+    {
+      "name": "Vláda – očekávané události",
+      "url": "https://vlada.gov.cz/cz/media-centrum/ocekavane-udalosti/",
+      "rubrika": "domaci"
+    },
+    {
+      "name": "Poslanecká sněmovna – týdenní program",
+      "url": "https://www.psp.cz/sqw/hp.sqw?k=172",
+      "rubrika": "domaci"
+    },
+    {
+      "name": "ČNB – kalendář",
+      "url": "https://www.cnb.cz/cs/cnb-news/kalendar/",
+      "rubrika": "ekonomika"
+    },
+    {
+      "name": "Finanční správa – daňový kalendář",
+      "url": "https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/obecne-informace/danovy-kalendar",
+      "rubrika": "ekonomika"
+    },
+    {
+      "name": "Vláda – tiskové zprávy",
+      "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/",
+      "rubrika": "domaci"
+    },
+    {
+      "name": "Pražský hrad – program prezidenta",
+      "url": "https://www.hrad.cz/cs/prezident-cr/program-prezidenta",
+      "rubrika": "domaci"
+    },
+    {
+      "name": "Senát – kalendář",
+      "url": "https://www.senat.cz/udalosti/kalendar.php",
+      "rubrika": "domaci"
+    },
+    {
+      "name": "NKÚ – aktuality",
+      "url": "https://www.nku.cz/cz/pro-media/tiskove-zpravy/",
+      "rubrika": "ekonomika"
+    }
   ],
   "_evropa_poznamka": "Weby Rady EU a Evropského parlamentu servery GitHubu blokují (403); výhled EU se proto bere z evropských zpravodajských kanálů, které o plánovaných jednáních píší předem.",
   "evropa_rss": [
-    {"name": "Politico Europe", "url": "https://www.politico.eu/feed/"},
-    {"name": "Euractiv", "url": "https://www.euractiv.com/feed/"},
-    {"name": "DW – Evropa", "url": "https://rss.dw.com/rdf/rss-en-eu"}
+    {
+      "name": "Politico Europe",
+      "url": "https://www.politico.eu/feed/"
+    },
+    {
+      "name": "Euractiv",
+      "url": "https://www.euractiv.com/feed/"
+    },
+    {
+      "name": "DW – Evropa",
+      "url": "https://rss.dw.com/rdf/rss-en-eu"
+    }
   ],
   "pocasi_mista": [
-    {"name": "Praha", "lat": 50.08, "lon": 14.44},
-    {"name": "Brno", "lat": 49.19, "lon": 16.61},
-    {"name": "Ostrava", "lat": 49.83, "lon": 18.28},
-    {"name": "Plzeň", "lat": 49.74, "lon": 13.38},
-    {"name": "České Budějovice", "lat": 48.97, "lon": 14.47},
-    {"name": "Hradec Králové", "lat": 50.21, "lon": 15.83}
-  ]
+    {
+      "name": "Praha",
+      "lat": 50.08,
+      "lon": 14.44
+    },
+    {
+      "name": "Brno",
+      "lat": 49.19,
+      "lon": 16.61
+    },
+    {
+      "name": "Ostrava",
+      "lat": 49.83,
+      "lon": 18.28
+    },
+    {
+      "name": "Plzeň",
+      "lat": 49.74,
+      "lon": 13.38
+    },
+    {
+      "name": "České Budějovice",
+      "lat": 48.97,
+      "lon": 14.47
+    },
+    {
+      "name": "Hradec Králové",
+      "lat": 50.21,
+      "lon": 15.83
+    }
+  ],
+  "_ekonomika_svet_poznamka": "Světový ekonomický kalendář: veřejný JSON kanál Forex Factory (neoficiální, bez API klíče).",
+  "ekonomicky_kalendar": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
 }

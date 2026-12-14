@@ -96,7 +96,7 @@ def ics_dnes(zdroje, dnes: dt.date, chyby):
     return vysledek
 
 
-def stranky(zdroje, chyby, limit=6000):
+def stranky(zdroje, chyby, limit=12000):
     """Text stránek s kalendáři; datum dne z nich vybere až jazykový model."""
     vysledek = []
     for z in zdroje:
@@ -110,6 +110,27 @@ def stranky(zdroje, chyby, limit=6000):
         except Exception as ex:  # noqa: BLE001
             chyby.append(f"{z['name']}: {ex}")
     return vysledek
+
+
+ZEME = {"USD": "USA", "EUR": "eurozóna", "GBP": "Británie", "CNY": "Čína", "JPY": "Japonsko", "CHF": "Švýcarsko"}
+
+
+def ekonomicky_kalendar(url, dnes: dt.date, chyby):
+    """Dnešní makroekonomické události s vysokým či středním dopadem (USA, eurozóna, …)."""
+    if not url:
+        return []
+    try:
+        vysledek = []
+        for u in stahni(url).json():
+            cas = dt.datetime.fromisoformat(u["date"]).astimezone(PRAHA)
+            if cas.date() != dnes or u.get("impact") not in ("High", "Medium") or u.get("country") not in ZEME:
+                continue
+            vysledek.append({"cas": cas.strftime("%H:%M"), "zeme": ZEME[u["country"]], "udalost": u.get("title"),
+                             "dopad": u.get("impact"), "odhad": u.get("forecast"), "minule": u.get("previous")})
+        return vysledek
+    except Exception as ex:  # noqa: BLE001
+        chyby.append(f"Ekonomický kalendář: {ex}")
+        return []
 
 
 MESICE_2P = ["ledna", "února", "března", "dubna", "května", "června", "července", "srpna",
@@ -194,6 +215,7 @@ def main():
         "noc": rss(cfg["noc_rss"], od, do, chyby=chyby),
         "technologie": rss(cfg["tech_rss"], do - dt.timedelta(hours=24), do, max_polozek=15, chyby=chyby),
         "ocekavane_deni": ocekavane_deni_ct24(dnes, chyby),
+        "ekonomicky_kalendar_svet": ekonomicky_kalendar(cfg.get("ekonomicky_kalendar"), dnes, chyby),
         "ctk_rubriky_24h": rss(cfg.get("ctk_rubriky", []), do - dt.timedelta(hours=24), do, max_polozek=15, chyby=chyby),
         "evropa_vyhled": rss(cfg.get("evropa_rss", []), do - dt.timedelta(hours=36), do, max_polozek=15, chyby=chyby),
         "sport": rss(cfg["sport_rss"], do - dt.timedelta(hours=24), do, max_polozek=20, chyby=chyby),
