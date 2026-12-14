@@ -112,6 +112,20 @@ def stranky(zdroje, chyby, limit=12000):
     return vysledek
 
 
+def vyhled_claude(dnes: dt.date, chyby):
+    """Výhled dne, který každé ráno v ~5:15 sestaví naplánovaná úloha v Claude (vyhled/YYYY-MM-DD.json)."""
+    soubor = ROOT / "vyhled" / f"{dnes.isoformat()}.json"
+    if not soubor.exists():
+        chyby.append("Výhled od Claude na dnešek nedorazil")
+        return []
+    try:
+        data = json.loads(soubor.read_text(encoding="utf-8"))
+        return data.get("udalosti", [])
+    except Exception as ex:  # noqa: BLE001
+        chyby.append(f"Výhled od Claude: {ex}")
+        return []
+
+
 ZEME = {"USD": "USA", "EUR": "eurozóna", "GBP": "Británie", "CNY": "Čína", "JPY": "Japonsko", "CHF": "Švýcarsko"}
 
 
@@ -214,6 +228,9 @@ def main():
         "okno_noci": [od.isoformat(), do.isoformat()],
         "noc": rss(cfg["noc_rss"], od, do, chyby=chyby),
         "technologie": rss(cfg["tech_rss"], do - dt.timedelta(hours=24), do, max_polozek=15, chyby=chyby),
+        "vyhled_claude": vyhled_claude(dnes, chyby),
+        "cnb_dnes": [u for u in json.loads((ROOT / "data/cnb_kalendar.json").read_text(encoding="utf-8"))["udalosti"]
+                     if u["datum"] == dnes.isoformat()],
         "ocekavane_deni": ocekavane_deni_ct24(dnes, chyby),
         "ekonomicky_kalendar_svet": ekonomicky_kalendar(cfg.get("ekonomicky_kalendar"), dnes, chyby),
         "ctk_rubriky_24h": rss(cfg.get("ctk_rubriky", []), do - dt.timedelta(hours=24), do, max_polozek=15, chyby=chyby),

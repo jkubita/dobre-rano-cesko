@@ -33,8 +33,10 @@ A) „uvod“ – CO SE STALO v noci mezi 23:00 a 6:00. Souvislý text 70–120 
 
 B) „udalosti“ – CO SE TEPRVE STANE DNES (datum vydání). Jsou to plánovaná jednání, zasedání, hlasování,
    tiskové konference, soudy, summity, zveřejnění statistik, termíny a účinnost předpisů, premiéry,
-   zápasy a závody, které se konají dnes. Nejlepší zdroje jsou „ocekavane_deni“ (přehled ČT24
-   „O čem plánujeme informovat“), „stranky“, „kalendare“ a „evropa_vyhled“.
+   zápasy a závody, které se konají dnes. HLAVNÍ zdroj je „vyhled_claude“: ověřený seznam dnešních
+   událostí sestavený z oficiálních webů (vláda, Hrad, parlament, ČNB, ČSÚ, ministerstva, soudy, EU,
+   sport). Zařaď z něj všechny události s celostátním či širším významem a převezmi jeho rubriku a čas.
+   Doplňkové zdroje: „cnb_dnes“, „ocekavane_deni“ (přehled ČT24), „stranky“, „kalendare“, „evropa_vyhled“.
    - Událost, která UŽ PROBĚHLA (zemětřesení, nehoda, výsledek zápasu, vítězství, zveřejněná studie,
      včerejší jednání), sem NEPATŘÍ, ani když je důležitá. Smí sem jen tehdy, když podklady výslovně
      uvádějí, co se kvůli ní děje DNES (např. „vláda dnes projedná…“, „soud dnes rozhodne…“),

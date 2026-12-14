@@ -1,0 +1,16 @@
+{
+  "_zdroj": "ČNB: Termíny zasedání bankovní rady 2026 a 2027 (cnb.cz/cs/cnb-news/aktuality). Web ČNB je z GitHubu nedostupný, proto ruční kalendář. Aktualizovat jednou ročně.",
+  "udalosti": [
+    {"datum": "2026-12-17", "cas": "14:30", "text": "Bankovní rada ČNB rozhodne o úrokových sazbách (měnověpolitické jednání); tisková konference od 15:00."},
+    {"datum": "2027-01-07", "cas": "", "text": "Jednání bankovní rady ČNB."},
+    {"datum": "2027-01-14", "cas": "", "text": "Jednání bankovní rady ČNB."},
+    {"datum": "2027-01-21", "cas": "", "text": "Jednání bankovní rady ČNB."},
+    {"datum": "2027-01-28", "cas": "", "text": "Jednání bankovní rady ČNB."},
+    {"datum": "2027-02-04", "cas": "14:30", "text": "Bankovní rada ČNB rozhodne o úrokových sazbách (měnověpolitické jednání); tisková konference od 15:00."},
+    {"datum": "2027-03-04", "cas": "15:00", "text": "Bankovní rada ČNB jedná o finanční stabilitě; rozhodnutí zveřejní v 15:00."},
+    {"datum": "2027-03-25", "cas": "14:30", "text": "Bankovní rada ČNB rozhodne o úrokových sazbách (měnověpolitické jednání); tisková konference od 15:00."},
+    {"datum": "2027-06-03", "cas": "15:00", "text": "Bankovní rada ČNB jedná o finanční stabilitě; rozhodnutí zveřejní v 15:00."},
+    {"datum": "2027-09-09", "cas": "15:00", "text": "Bankovní rada ČNB jedná o finanční stabilitě; rozhodnutí zveřejní v 15:00."},
+    {"datum": "2027-11-24", "cas": "15:00", "text": "Bankovní rada ČNB jedná o finanční stabilitě; rozhodnutí zveřejní v 15:00."}
+  ]
+}
