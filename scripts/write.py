@@ -7,6 +7,7 @@ minulých událostí pak dělá kód, ne model.
 """
 import datetime as dt
 import json
+import re
 import os
 import sys
 import time
@@ -35,7 +36,8 @@ B) „udalosti“ – CO SE TEPRVE STANE DNES (datum vydání). Jsou to plánova
    tiskové konference, soudy, summity, zveřejnění statistik, termíny a účinnost předpisů, premiéry,
    zápasy a závody, které se konají dnes. HLAVNÍ zdroj je „vyhled_claude“: ověřený seznam dnešních
    událostí sestavený z oficiálních webů (vláda, Hrad, parlament, ČNB, ČSÚ, ministerstva, soudy, EU,
-   sport). Zařaď z něj všechny události s celostátním či širším významem a převezmi jeho rubriku a čas.
+   sport). Jeho události se do vydání přidají AUTOMATICKY všechny – ty je do „udalosti“ NEZAPISUJ.
+   Do „udalosti“ dej jen další dnešní události z ostatních podkladů, které ve „vyhled_claude“ chybí.
    Doplňkové zdroje: „cnb_dnes“, „ocekavane_deni“ (přehled ČT24), „stranky“, „kalendare“, „evropa_vyhled“.
    - Událost, která UŽ PROBĚHLA (zemětřesení, nehoda, výsledek zápasu, vítězství, zveřejněná studie,
      včerejší jednání), sem NEPATŘÍ, ani když je důležitá. Smí sem jen tehdy, když podklady výslovně
@@ -131,10 +133,31 @@ def gemini(prompt: str) -> dict:
     raise RuntimeError(f"Gemini selhal: {posledni}")
 
 
-def do_rubrik(vysledek: dict) -> dict:
+def _slova(t: str) -> set:
+    return {w for w in re.findall(r"\w+", t.lower()) if len(w) > 3}
+
+
+def _duplicita(text: str, ostatni: list) -> bool:
+    a = _slova(text)
+    for b in ostatni:
+        b = _slova(b)
+        if a and b and len(a & b) / min(len(a), len(b)) >= 0.5:
+            return True
+    return False
+
+
+def do_rubrik(vysledek: dict, vyhled: list | None = None) -> dict:
     """Roztřídí události do rubrik; co se dnes neděje, vyřadí."""
     rubriky = {r: [] for r in RUBRIKY}
     vyrazeno = []
+    # 1) všechny události z výhledu od Claude, seřazené podle času
+    for u in sorted(vyhled or [], key=lambda x: (x.get("cas") or "99:99")):
+        text = (u.get("text") or "").strip()
+        if text and u.get("rubrika") in rubriky:
+            cas = (u.get("cas") or "").strip()
+            rubriky[u["rubrika"]].append(f"{cas} – {text}" if len(cas) == 5 and cas[2] == ":" else text)
+    z_vyhledu = [t for r in rubriky.values() for t in r]
+    # 2) doplňky od Gemini, pokud nejsou duplicitní
     for u in vysledek.get("udalosti") or []:
         text = (u.get("text") or "").strip()
         if not text:
@@ -142,10 +165,12 @@ def do_rubrik(vysledek: dict) -> dict:
         if not u.get("deje_se_dnes") or u.get("rubrika") not in rubriky:
             vyrazeno.append(text)
             continue
+        if _duplicita(text, z_vyhledu):
+            continue
         cas = (u.get("cas") or "").strip()
         rubriky[u["rubrika"]].append(f"{cas} – {text}" if len(cas) == 5 and cas[2] == ":" else text)
     for r in rubriky:
-        rubriky[r] = rubriky[r][:8]
+        rubriky[r] = rubriky[r][:12]
     for t in vyrazeno:
         print("Vyřazeno (neděje se dnes):", t)
     return rubriky
@@ -162,7 +187,7 @@ def nouzove(podklady: dict) -> dict:
     return {
         "predmet": "Dobré ráno, Česko – co nás dnes čeká",
         "uvod": "Noční přehled se dnes nepodařilo automaticky sestavit. Níže najdete, co nás dnes čeká.",
-        "udalosti": [dict(u, deje_se_dnes=True) for u in podklady.get("vyhled_claude") or []],
+        "udalosti": [],
         "pocasi": pocasi,
     }
 
@@ -203,7 +228,7 @@ def main():
         "datum": podklady["datum"],
         "predmet": kontrola.get("predmet"),
         "uvod": kontrola.get("uvod"),
-        **do_rubrik(kontrola),
+        **do_rubrik(kontrola, podklady.get("vyhled_claude")),
         "pocasi": kontrola.get("pocasi"),
         "pocasi_data": podklady.get("pocasi", []),
     }
