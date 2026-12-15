@@ -1,0 +1,126 @@
+{
+  "datum": "2026-12-15",
+  "sestaveno": "2026-12-15T05:14:34+01:00",
+  "udalosti": [
+    {
+      "rubrika": "domaci",
+      "cas": "14:00",
+      "text": "Sněmovna pokračuje 37. schůzí ústními interpelacemi na členy vlády.",
+      "zdroj": "https://www.psp.cz/sqw/hp.sqw"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "14:15",
+      "text": "Mimořádná schůze Sněmovny má projednat působení českých vojáků v zahraničních operacích a pobyt cizích vojsk v Česku do roku 2028. Bez rychlého schválení by podle Okamury hrozilo stažení vojáků z misí.",
+      "zdroj": "https://www.psp.cz/schuze/10/40"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "14:15",
+      "text": "Na mimořádné schůzi se poslanci vrátí také ke dvěma zákonům, které jim vrátil Senát: k novele o látkách poškozujících ozonovou vrstvu a k normě o digitální ekonomice.",
+      "zdroj": "https://www.ceskenoviny.cz/zpravy/2913169"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Statistici zveřejní údaje o pohybu obyvatelstva za první tři čtvrtletí roku a publikaci Cizinci v ČR 2026.",
+      "zdroj": "https://csu.gov.cz/produkty/newsletter-50-kalendarni-tyden-2026"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "ČSÚ vydá také data o produkci, využití a odstraňování odpadů za rok 2025.",
+      "zdroj": "https://csu.gov.cz/produkty/newsletter-50-kalendarni-tyden-2026"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "08:00",
+      "text": "Britský statistický úřad zveřejní údaje o trhu práce; analytici čekají nezaměstnanost kolem 4,6 procenta.",
+      "zdroj": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "",
+      "text": "Německý institut ZEW zveřejní prosincový index ekonomického sentimentu za Německo i eurozónu.",
+      "zdroj": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "14:30",
+      "text": "V USA vyjdou listopadové ceny výrobců; trh čeká mírný meziměsíční pokles.",
+      "zdroj": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "",
+      "text": "Maďarská centrální banka rozhodne o úrokových sazbách.",
+      "zdroj": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "",
+      "text": "Vystoupí šéf newyorského Fedu John Williams a guvernér kanadské centrální banky Tiff Macklem.",
+      "zdroj": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "12:30",
+      "text": "Europoslanci hlasují o jmenování nového prezidenta Evropské centrální banky a dvou členů její výkonné rady.",
+      "zdroj": "https://euagenda.eu/events/2026/12/14/european-parliament-plenary-session-2026-12-14"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "12:30",
+      "text": "Evropský parlament hlasuje o nových pravidlech pro platební služby na vnitřním trhu.",
+      "zdroj": "https://euagenda.eu/events/2026/12/14/european-parliament-plenary-session-2026-12-14"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "10:00",
+      "text": "Ministři pro evropské záležitosti v Bruselu připraví čtvrtečně-páteční summit EU, probírají i vztahy s Británií a zjednodušování unijních pravidel.",
+      "zdroj": "https://data.consilium.europa.eu/doc/document/CM-5286-2026-INIT/cs/pdf"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "09:00",
+      "text": "Plénum Evropského parlamentu ve Štrasburku zahájí den rozpravou o balíčku pro automobilový průmysl.",
+      "zdroj": "https://euagenda.eu/events/2026/12/14/european-parliament-plenary-session-2026-12-14"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "12:30",
+      "text": "Europoslanci hlasují mimo jiné o emisních normách pro nové dodávky, o zjednodušujících balíčcích pro automobilky a životní prostředí a o námitce k právnímu státu v Maďarsku.",
+      "zdroj": "https://euagenda.eu/events/2026/12/14/european-parliament-plenary-session-2026-12-14"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "13:30",
+      "text": "Parlament debatuje o obchodní dohodě a dohodě o ochraně investic mezi EU a Indonésií.",
+      "zdroj": "https://euagenda.eu/events/2026/12/14/european-parliament-plenary-session-2026-12-14"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "16:00",
+      "text": "Europoslanci rozprávějí o stabilitě a humanitární pomoci Libanonu a o konci mandátu mise OSN UNIFIL.",
+      "zdroj": "https://euagenda.eu/events/2026/12/14/european-parliament-plenary-session-2026-12-14"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "17:00",
+      "text": "Na programu Evropského parlamentu je debata o podpoře Ukrajiny a tlaku na Rusko kvůli útokům na civilisty.",
+      "zdroj": "https://euagenda.eu/events/2026/12/14/european-parliament-plenary-session-2026-12-14"
+    },
+    {
+      "rubrika": "technologie",
+      "cas": "12:30",
+      "text": "Evropský parlament hlasuje o přepracovaných pravidlech boje proti materiálům zachycujícím sexuální zneužívání dětí na internetu.",
+      "zdroj": "https://euagenda.eu/events/2026/12/14/european-parliament-plenary-session-2026-12-14"
+    },
+    {
+      "rubrika": "technologie",
+      "cas": "19:15",
+      "text": "Europoslanci debatují o zjednodušení pravidel pro zdravotnické prostředky a diagnostiku in vitro.",
+      "zdroj": "https://euagenda.eu/events/2026/12/14/european-parliament-plenary-session-2026-12-14"
+    }
+  ]
+}
