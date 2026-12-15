@@ -108,7 +108,7 @@ def gemini(prompt: str) -> dict:
     for model in MODELY:
         for pokus in range(3):
             try:
-                r = requests.post(API.format(model=model), json=telo, timeout=180,
+                r = requests.post(API.format(model=model), json=telo, timeout=300,
                                   headers={"x-goog-api-key": klic})
                 if r.status_code in (429, 500, 503):
                     posledni = f"{model}: HTTP {r.status_code}"
@@ -124,6 +124,10 @@ def gemini(prompt: str) -> dict:
             except (KeyError, ValueError) as ex:
                 posledni = f"{model}: nečitelná odpověď {ex}"
                 time.sleep(5)
+            except requests.RequestException as ex:  # timeout, výpadek spojení
+                posledni = f"{model}: {ex}"
+                print("Varování:", posledni)
+                time.sleep(10)
     raise RuntimeError(f"Gemini selhal: {posledni}")
 
 
@@ -141,10 +145,26 @@ def do_rubrik(vysledek: dict) -> dict:
         cas = (u.get("cas") or "").strip()
         rubriky[u["rubrika"]].append(f"{cas} – {text}" if len(cas) == 5 and cas[2] == ":" else text)
     for r in rubriky:
-        rubriky[r] = rubriky[r][:6]
+        rubriky[r] = rubriky[r][:8]
     for t in vyrazeno:
         print("Vyřazeno (neděje se dnes):", t)
     return rubriky
+
+
+def nouzove(podklady: dict) -> dict:
+    """Vydání bez jazykového modelu: výhled od Claude je už napsaný česky, počasí se složí z dat."""
+    p = podklady.get("pocasi") or []
+    pocasi = ""
+    if p:
+        mn = min(x["min"] for x in p)
+        mx = max(x["max"] for x in p)
+        pocasi = f"Teploty v Česku se dnes budou pohybovat od {mn} do {mx} °C."
+    return {
+        "predmet": "Dobré ráno, Česko – co nás dnes čeká",
+        "uvod": "Noční přehled se dnes nepodařilo automaticky sestavit. Níže najdete, co nás dnes čeká.",
+        "udalosti": [dict(u, deje_se_dnes=True) for u in podklady.get("vyhled_claude") or []],
+        "pocasi": pocasi,
+    }
 
 
 def main():
@@ -154,21 +174,30 @@ def main():
                 f"Okno noci: {podklady['okno_noci'][0]} až {podklady['okno_noci'][1]}.\n")
     data = json.dumps({k: v for k, v in podklady.items() if k != "chyby"}, ensure_ascii=False)
 
-    navrh = gemini(PRAVIDLA + "\n" + hlavicka + "\nPODKLADY (JSON):\n" + data +
-                   "\n\nNapiš vydání podle schématu.")
-
-    kontrola = gemini(
-        PRAVIDLA + "\n" + hlavicka +
-        "\nJsi kontrolor. Níže je návrh vydání a podklady. Projdi každou větu a každou událost:\n"
-        "1. Nemá-li oporu v podkladech, má špatné datum nebo čas, nebo opisuje formulaci zdroje, oprav ji nebo odstraň.\n"
-        "2. U každé události ověř, že se opravdu koná DNES a ještě neproběhla. Pokud už proběhla "
-        "(výsledek, neštěstí, zveřejněná zpráva), nastav deje_se_dnes na false.\n"
-        "3. Ověř rubriku; technologie jen pro skutečně technologická témata, jinak rubriku oprav.\n"
-        "4. Odstraň události, které jen opakují úvod.\n"
-        "Nic nového nepřidávej. Vrať opravené vydání ve stejném schématu."
-        "\n\nNÁVRH:\n" + json.dumps(navrh, ensure_ascii=False) +
-        "\n\nPODKLADY (JSON):\n" + data
-    )
+    try:
+        navrh = gemini(PRAVIDLA + "\n" + hlavicka + "\nPODKLADY (JSON):\n" + data +
+                       "\n\nNapiš vydání podle schématu.")
+    except Exception as ex:  # noqa: BLE001
+        print("CHYBA psaní, posílám nouzové vydání:", ex)
+        navrh = nouzove(podklady)
+        kontrola = navrh
+    else:
+        try:
+            kontrola = gemini(
+                PRAVIDLA + "\n" + hlavicka +
+                "\nJsi kontrolor. Níže je návrh vydání a podklady. Projdi každou větu a každou událost:\n"
+                "1. Nemá-li oporu v podkladech, má špatné datum nebo čas, nebo opisuje formulaci zdroje, oprav ji nebo odstraň.\n"
+                "2. U každé události ověř, že se opravdu koná DNES a ještě neproběhla. Pokud už proběhla "
+                "(výsledek, neštěstí, zveřejněná zpráva), nastav deje_se_dnes na false.\n"
+                "3. Ověř rubriku; technologie jen pro skutečně technologická témata, jinak rubriku oprav.\n"
+                "4. Odstraň události, které jen opakují úvod.\n"
+                "Nic nového nepřidávej. Vrať opravené vydání ve stejném schématu."
+                "\n\nNÁVRH:\n" + json.dumps(navrh, ensure_ascii=False) +
+                "\n\nPODKLADY (JSON):\n" + data
+            )
+        except Exception as ex:  # noqa: BLE001
+            print("Varování: kontrola selhala, použiji návrh bez kontroly:", ex)
+            kontrola = navrh
 
     vydani = {
         "datum": podklady["datum"],

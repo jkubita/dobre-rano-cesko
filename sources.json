@@ -40,14 +40,6 @@
     {
       "name": "France 24",
       "url": "https://www.france24.com/en/rss"
-    },
-    {
-      "name": "Reuters (přes Google News)",
-      "url": "https://news.google.com/rss/search?q=when:1d+site:reuters.com&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "name": "AP (přes Google News)",
-      "url": "https://news.google.com/rss/search?q=when:1d+site:apnews.com&hl=en-US&gl=US&ceid=US:en"
     }
   ],
   "_ctk_poznamka": "RSS ČTK jsou podle ceskenoviny.cz zdarma jen pro osobní nekomerční užití; používáme je jen jako zdroj faktů, texty nepřebíráme.",
@@ -144,19 +136,9 @@
       "rubrika": "domaci"
     },
     {
-      "name": "Pražský hrad – program prezidenta",
-      "url": "https://www.hrad.cz/cs/prezident-cr/program-prezidenta",
-      "rubrika": "domaci"
-    },
-    {
       "name": "Senát – kalendář",
       "url": "https://www.senat.cz/udalosti/kalendar.php",
       "rubrika": "domaci"
-    },
-    {
-      "name": "NKÚ – aktuality",
-      "url": "https://www.nku.cz/cz/pro-media/tiskove-zpravy/",
-      "rubrika": "ekonomika"
     }
   ],
   "_evropa_poznamka": "Weby Rady EU a Evropského parlamentu servery GitHubu blokují (403); výhled EU se proto bere z evropských zpravodajských kanálů, které o plánovaných jednáních píší předem.",
@@ -207,5 +189,6 @@
     }
   ],
   "_ekonomika_svet_poznamka": "Světový ekonomický kalendář: veřejný JSON kanál Forex Factory (neoficiální, bez API klíče).",
-  "ekonomicky_kalendar": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  "ekonomicky_kalendar": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+  "_poznamka_odebrano": "Google News (429), hrad.cz (404) a nku.cz (403) blokují servery GitHubu; tyto zdroje pokrývá výhled od Claude."
 }

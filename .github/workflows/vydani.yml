@@ -1,6 +1,9 @@
 name: Ranní vydání
 
 on:
+  push:
+    # ruční spuštění zkušebního vydání commitem souboru .github/spustit (např. když selže ranní běh)
+    paths: [".github/spustit"]
   schedule:
     # 6:00 pražského času v zimě (5:00 UTC) i v létě (4:00 UTC); skript si hlídá, aby běžel jednou denně
     - cron: "0 4,5 * * *"
