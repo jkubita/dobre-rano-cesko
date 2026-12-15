@@ -1,0 +1,86 @@
+{
+ "datum": "2026-12-15",
+ "predmet": "Dobré ráno: Bezpečnostní rada státu projedná kyberútok na vnitro",
+ "uvod": "Během noci na úterý přišly zprávy ze summitu velkých světových ekonomik G20 na Floridě, kde Spojené státy a Indie podepsaly obchodní dohodu. Ruské ministerstvo obrany oznámilo, že o vánočních svátcích mezi 24. a 26. prosincem hodlá dodržovat příměří s ukrajinskou armádou. V Thajsku na ostrově Pchúket policie vyšetřuje smrt dvaaosmdesátiletého Čecha, jehož tělo našli v moři u pobřeží. Na domácí scéně pak média přinesla hodnocení ministrů Babišovy vlády po prvním roce jejich působení v úřadu.",
+ "domaci": [
+  "14:00 – Sněmovna dnes pokračuje 37. schůzí ústními interpelacemi na členy vlády.",
+  "14:15 – Mimořádná schůze dolní komory se bude zabývat vládním návrhem zahraničních misí české armády a vráceným zákonem o digitální ekonomice.",
+  "Bezpečnostní rada státu dopoledne za účasti prezidenta Petra Pavla projedná okolnosti nedávného kybernetického útoku na ministerstvo vnitra.",
+  "Český statistický úřad zveřejní údaje o pohybu obyvatelstva za první tři čtvrtletí roku a data o produkci a odstraňování odpadů."
+ ],
+ "ekonomika": [
+  "08:00 – Britský statistický úřad dopoledne zveřejní čerstvé údaje o tamním trhu práce.",
+  "14:30 – Ve Spojených státech budou zveřejněny listopadové ceny výrobců."
+ ],
+ "zahranici": [
+  "10:00 – Ministři pro evropské záležitosti se setkají v Bruselu, kde připraví nadcházející summit Evropské unie.",
+  "Evropský parlament ve Štrasburku předá Sacharovovu cenu za svobodu myšlení a bude debatovat o situaci v automobilovém průmyslu."
+ ],
+ "technologie": [],
+ "sport": [
+  "Hokejisté Pardubic se v domácí odvetě čtvrtfinále Ligy mistrů pokusí dohnat čtyřgólovou ztrátu proti celku Eisbären Berlín."
+ ],
+ "pocasi": "V Česku se teploty budou pohybovat od minus dvou do devíti stupňů Celsia. Na většině území se očekává slabý déšť, na východě republiky slabé sněžení.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "slabý déšť",
+   "min": 5,
+   "max": 9,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 16,
+   "vychod": "07:54",
+   "zapad": "16:00"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "slabý déšť",
+   "min": 1,
+   "max": 4,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 5,
+   "vychod": "07:41",
+   "zapad": "15:55"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "slabé sněžení",
+   "min": -2,
+   "max": 4,
+   "srazky_pravdepodobnost": 58,
+   "vitr_max_kmh": 14,
+   "vychod": "07:37",
+   "zapad": "15:46"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "slabý déšť",
+   "min": 5,
+   "max": 8,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 16,
+   "vychod": "07:56",
+   "zapad": "16:06"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 8,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 10,
+   "vychod": "07:49",
+   "zapad": "16:05"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "slabý déšť",
+   "min": 1,
+   "max": 4,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 4,
+   "vychod": "07:49",
+   "zapad": "15:54"
+  }
+ ]
+}
