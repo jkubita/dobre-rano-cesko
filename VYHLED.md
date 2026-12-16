@@ -2,21 +2,39 @@
 
 Cíl: každé ráno do 5:50 uložit do repozitáře soubor `vyhled/YYYY-MM-DD.json` (dnešní datum podle
 pražského času) se seznamem událostí, které se v daný den teprve **stanou**. Pipeline ho v 6:00 použije
-jako hlavní zdroj pro rubriky Česko dnes, Ekonomika a finance, Svět dnes, Technologie a Sport.
+jako hlavní zdroj pro rubriky Česko dnes, Svět dnes, Ekonomika a finance, Technologie a Sport.
 
 ## Co hledat (jen dnešní plánované události)
 
 Prohledej weby a vyhledávání. Ber jen události, které se podle zdroje konají DNES; nic, co už proběhlo.
 
-**Česko**
-- Vláda: program dnešní schůze vlády a hlavní body (vlada.gov.cz – schůze vlády, očekávané události).
-- Prezident: program prezidenta (hrad.cz).
-- Sněmovna a Senát: schůze, hlasování, výbory s celostátním dopadem (psp.cz, senat.cz).
-- Ministerstva a úřady: tiskové konference, NKÚ, ČHMÚ, SÚJB apod.
-- Soudy: jednání v mediálně sledovaných kauzách.
-- Praha a velká města jen s celostátním významem.
+**Česko** – rubrika má být nejbohatší (cíl 8–14 událostí). Projdi systematicky:
+- Vláda: program dnešní schůze vlády a hlavní body, program premiéra a členů vlády
+  (vlada.gov.cz – schůze vlády, očekávané události, „Program předsedy vlády“).
+- Prezident: program prezidenta (hrad.cz), včetně přijetí zahraničních hostů a cest po krajích.
+- Sněmovna a Senát: schůze, hlasování, výbory s celostátním dopadem (psp.cz, senat.cz),
+  přijetí zahraničních delegací předsedy komor.
+- **Zahraniční návštěvy v Česku**: státníci, ministři, eurokomisaři, šéfové mezinárodních
+  organizací (hrad.cz, vlada.gov.cz, mzv.gov.cz – aktuality a pozvánky, mocr.army.cz, psp.cz, senat.cz)
+  a cesty českých ústavních činitelů do zahraničí.
+- Ministerstva a úřady: pozvánky pro média a tiskové konference ministerstev, NKÚ (kontrolní závěry),
+  ČHMÚ, SÚJB, ÚOHS, ČTÚ, ombudsman, policejní prezidium.
+- **Soudy a sledované kauzy**: Ústavní soud (usoud.cz – veřejná ústní jednání a vyhlašování nálezů),
+  Nejvyšší soud a Nejvyšší správní soud (nsoud.cz, nssoud.cz – plánovaná jednání a rozhodnutí pro
+  média), vrchní a krajské soudy (justice.cz – informace pro média / rozpisy jednání), Nejvyšší státní
+  zastupitelství. Hledej také předběžné zprávy z předchozího dne typu „soud v úterý projedná…“,
+  „pokračuje hlavní líčení…“, „soud vynese rozsudek…“ (ceskenoviny.cz, iROZHLAS, ČT24, Novinky, Seznam Zprávy).
+- **Regiony**: zasedání krajských zastupitelstev a velkých měst s významnými body (rozpočty, nemocnice,
+  doprava), velké stavby a jejich otevření či uzavírky (ŘSD, SŽ), stávky a protesty, oznámená
+  shromáždění v Praze, velké kulturní a společenské akce v regionech. Zdroje: weby krajů a měst,
+  regionální stanice ČRo (irozhlas.cz/zpravy-domov a regionální weby ČRo), regionální Deníky, ČT24 Regiony.
+- Odbory, zaměstnavatelé, komory, nevládní organizace: tiskové konference a akce s celostátním dopadem.
 - Kultura: významné premiéry, koncerty, výstavy, festivaly, ceny.
-- Přehled ČT24 „O čem plánujeme informovat“ (ct24.ceskatelevize.cz, téma Očekávané dění), pokud už je na dnešek venku.
+- Přehled ČT24 „O čem plánujeme informovat“ (ct24.ceskatelevize.cz, téma Očekávané dění), pokud už je
+  na dnešek venku, a ranní avíza ČTK na ceskenoviny.cz („Ve středu se…“, „Dnes…“).
+
+**Svět** (přednost EU)
+- Rada EU, Evropský parlament (plénum, výbory), Evropská komise, summity, volby, NATO, OSN, G7/G20.
 
 **Ekonomika a finance**
 - ČNB (cnb.cz/cs/cnb-news/kalendar): bankovní rada, zveřejňované statistiky a zprávy.
@@ -24,9 +42,6 @@ Prohledej weby a vyhledávání. Ber jen události, které se podle zdroje konaj
 - Ministerstvo financí (např. maximální ceny pohonných hmot), Finanční správa (daňové termíny),
   účinnost nových předpisů (e-Sbírka), burza (BCPP), výsledky velkých firem.
 - Svět: ECB, Fed, Eurostat a hlavní makrodata USA/eurozóny/Číny.
-
-**Svět** (přednost EU)
-- Rada EU, Evropský parlament (plénum, výbory), Evropská komise, summity, volby, NATO, OSN, G7/G20.
 
 **Technologie** – jen skutečně technologická témata (AI, IT, internet, vesmír, velké tech akce).
 
@@ -36,7 +51,8 @@ extraliga, NHL s Čechy, světové poháry). Žádné výsledky.
 ## Pravidla
 - Každou událost ověř aspoň v jednom zdroji, nejlépe oficiálním. Bez zdroje ji nezapisuj.
 - Piš česky, vlastními slovy, jedna až dvě krátké věty, bez odkazů v textu.
-- 15–35 událostí celkem je běžné; drobné lokální akce vynech.
+- 20–40 událostí celkem je běžné. Regionální událost zařaď, jen když má širší dopad nebo ji
+  budou sledovat celostátní média; drobné lokální akce vynech.
 - Pokud čas začátku není jistý, nech `cas` prázdný.
 
 ## Formát souboru `vyhled/YYYY-MM-DD.json`
@@ -51,7 +67,7 @@ extraliga, NHL s Čechy, světové poháry). Žádné výsledky.
 }
 ```
 
-`rubrika` je jedna z: `domaci`, `ekonomika`, `zahranici`, `technologie`, `sport`.
+`rubrika` je jedna z: `domaci`, `zahranici`, `ekonomika`, `technologie`, `sport`.
 
 ## Uložení
 Commitni jen tento jeden soubor do větve `main` se zprávou „Výhled YYYY-MM-DD“ a pushni.

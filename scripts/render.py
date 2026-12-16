@@ -29,8 +29,8 @@ BEZPATKOVE = "-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
 
 RUBRIKY = [
     ("domaci", "Česko dnes", "🇨🇿"),
-    ("ekonomika", "Ekonomika a finance", "💰"),
     ("zahranici", "Svět dnes", "🌍"),
+    ("ekonomika", "Ekonomika a finance", "💰"),
     ("technologie", "Technologie", "💡"),
     ("sport", "Sport dne", "⚽"),
 ]

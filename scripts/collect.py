@@ -73,12 +73,33 @@ def rss(zdroje, od=None, do=None, max_polozek=40, chyby=None):
     return polozky
 
 
+PROHLIZEC = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+             "(KHTML, like Gecko) Chrome/131.0 Safari/537.36", "Accept": "text/calendar,*/*"}
+
+
+def stahni_ics(url: str, rok: int) -> str:
+    """ČSÚ někdy vrací 404 na adresu bez ročníku nebo pro neznámého klienta – zkusí varianty."""
+    oddel = "&" if "?" in url else "?"
+    varianty = [url, f"{url}{oddel}rocnik={rok}", f"{url}{oddel}rocnik={rok}&jazyk=cs"]
+    posledni = None
+    for adresa in varianty:
+        for hlavicky in (UA, PROHLIZEC):
+            try:
+                r = requests.get(adresa, headers=hlavicky, timeout=TIMEOUT)
+                if r.ok and "BEGIN:VCALENDAR" in r.text:
+                    return r.text
+                posledni = f"{r.status_code} pro {adresa}"
+            except requests.RequestException as ex:
+                posledni = str(ex)
+    raise RuntimeError(f"kalendář nedostupný ({posledni})")
+
+
 def ics_dnes(zdroje, dnes: dt.date, chyby):
     """Minimalistické čtení iCal: vrátí události, které začínají dnes."""
     vysledek = []
     for z in zdroje:
         try:
-            text = stahni(z["url"]).text
+            text = stahni_ics(z["url"], dnes.year)
             text = re.sub(r"\r?\n[ \t]", "", text)  # rozbalení zalomených řádků
             for blok in text.split("BEGIN:VEVENT")[1:]:
                 pole = {}

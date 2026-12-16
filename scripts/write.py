@@ -22,7 +22,7 @@ MODELY = [m for m in os.environ.get("GEMINI_MODEL", "").split(",") if m] or [
 ]
 
 DNY = ["pondělí", "úterý", "středa", "čtvrtek", "pátek", "sobota", "neděle"]
-RUBRIKY = ["domaci", "ekonomika", "zahranici", "technologie", "sport"]
+RUBRIKY = ["domaci", "zahranici", "ekonomika", "technologie", "sport"]
 
 PRAVIDLA = """Jsi editor ranního newsletteru „Dobré ráno, Česko“. Píšeš česky, věcně, stručně, svěže,
 bez senzací a bez vlastních názorů. Čtenář má celé vydání přečíst za 3–4 minuty.
@@ -170,7 +170,7 @@ def do_rubrik(vysledek: dict, vyhled: list | None = None) -> dict:
         cas = (u.get("cas") or "").strip()
         rubriky[u["rubrika"]].append(f"{cas} – {text}" if len(cas) == 5 and cas[2] == ":" else text)
     for r in rubriky:
-        rubriky[r] = rubriky[r][:12]
+        rubriky[r] = rubriky[r][:15]
     for t in vyrazeno:
         print("Vyřazeno (neděje se dnes):", t)
     return rubriky
