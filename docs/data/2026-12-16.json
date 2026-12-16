@@ -1,0 +1,93 @@
+{
+ "datum": "2026-12-16",
+ "predmet": "Ruský útok na Kyjev a zahájení prací Daimleru v Chebu",
+ "uvod": "Ukrajinskou metropoli Kyjev v noci zasáhl ruský útok balistickými raketami, při němž zahynulo sedm lidí a deset dalších utrpělo zranění. Americký prezident Donald Trump po skončení summitu G20 v Miami prohlásil, že ruský vůdce Vladimir Putin usiluje o mírovou dohodu, zatímco Volodymyr Zelenskyj nikoli, a vyzval ukrajinského prezidenta k rezignaci. V Česku zahájila společnost Daimler Truck první terénní úpravy pro budoucí závod na výrobu nákladních automobilů v Chebu. Pražská teplárenská pak v nočních hodinách dokončila opravu havarovaného horkovodu a obnovila dodávky tepla i teplé vody pro více než 26 tisíc odběratelů v jižní části metropole.",
+ "domaci": [
+  "Senát začne projednávat důchodovou novelu, která má lidem nad 80 let přidat od ledna 500 korun měsíčně a všem důchodcům jednorázově 2000 korun. Senátoři ji podle očekávání vrátí Sněmovně, hlavně kvůli jednorázovému příspěvku.",
+  "Poslanecká sněmovna má na dnešním programu schvalování novely, která zavádí trestní postih za neoprávněné přimíchání omamných látek do jídla či nápojů."
+ ],
+ "ekonomika": [
+  "08:00 – Britský statistický úřad zveřejní listopadovou inflaci; analytici čekají mírné zrychlení na 3,7 procenta.",
+  "09:30 – Švédská centrální banka oznámí rozhodnutí o úrokových sazbách a zveřejní prosincovou měnovou zprávu.",
+  "11:00 – Vedení švédské Riksbank vysvětlí své rozhodnutí na tiskové konferenci ve Stockholmu.",
+  "14:30 – Ve Spojených státech vyjdou listopadové maloobchodní tržby; trh čeká stagnaci.",
+  "15:00 – Místopředsedkyně Fedu pro dohled Michelle Bowmanová vystoupí v New Yorku s projevem o měnové politice a regulaci bank.",
+  "15:15 – Fed zveřejní údaje o průmyslové výrobě a využití kapacit v USA za listopad.",
+  "22:45 – Nový Zéland zveřejní růst HDP za třetí čtvrtletí; čeká se zrychlení na 0,5 procenta.",
+  "Vyjdou prosincové předběžné indexy nákupních manažerů (PMI) pro hlavní světové ekonomiky."
+ ],
+ "zahranici": [
+  "Lídři EU se sejdou v Bruselu na jednodenním setkání místo zrušeného dvoudenního summitu; jednání o dlouhodobém rozpočtu se odkládají na leden. Večer povečeří s indickým premiérem Naréndrou Módím.",
+  "EU a Indie mají v Bruselu za účasti Módího formálně podepsat dohodu o volném obchodu.",
+  "Evropská rada má na setkání v Bruselu rozhodnout také o obsazení postů v Evropské centrální bance.",
+  "Evropský parlament pokračuje ve Štrasburku posledním plenárním zasedáním roku, mimo jiné k balíčkům zjednodušení pravidel pro automobilový průmysl a životní prostředí."
+ ],
+ "technologie": [],
+ "sport": [
+  "18:00 – V dohrávce 23. kola hokejové extraligy přivítá Liberec na svém ledě České Budějovice v přímém souboji o posun na čtvrtou příčku tabulky.",
+  "16:30 – Český reprezentant Adam Gawlas se v úvodním kole mistrovství světa v šipkách v Londýně utká se Severním Irem Joshem Rockem."
+ ],
+ "pocasi": "Počasí v Česku bude většinou zatažené až oblačné, ojediněle se objeví mlhy nebo slabé mrholení. Denní teploty vystoupí na 0 až 8 stupňů Celsia.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "zataženo",
+   "min": 4,
+   "max": 8,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 11,
+   "vychod": "07:55",
+   "zapad": "16:00"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "slabé mrholení",
+   "min": 4,
+   "max": 5,
+   "srazky_pravdepodobnost": 5,
+   "vitr_max_kmh": 7,
+   "vychod": "07:42",
+   "zapad": "15:55"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 7,
+   "srazky_pravdepodobnost": 5,
+   "vitr_max_kmh": 14,
+   "vychod": "07:38",
+   "zapad": "15:46"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "mlha",
+   "min": 2,
+   "max": 7,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 8,
+   "vychod": "07:57",
+   "zapad": "16:06"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "slabé mrholení",
+   "min": 0,
+   "max": 4,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 4,
+   "vychod": "07:49",
+   "zapad": "16:05"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "přeháňky",
+   "min": 2,
+   "max": 8,
+   "srazky_pravdepodobnost": 8,
+   "vitr_max_kmh": 6,
+   "vychod": "07:50",
+   "zapad": "15:54"
+  }
+ ]
+}
