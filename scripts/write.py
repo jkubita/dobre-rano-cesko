@@ -146,6 +146,17 @@ def _duplicita(text: str, ostatni: list) -> bool:
     return False
 
 
+def kalendar_dne(datum: str) -> dict:
+    """Svátek a významné dny z výhledu od Claude (nepovinné)."""
+    try:
+        data = json.loads((ROOT / "vyhled" / f"{datum}.json").read_text(encoding="utf-8"))
+        k = data.get("kalendar") or {}
+        return {"svatek": (k.get("svatek") or "").strip(),
+                "dny": [d.strip() for d in (k.get("dny") or []) if d and d.strip()][:3]}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
 def do_rubrik(vysledek: dict, vyhled: list | None = None) -> dict:
     """Roztřídí události do rubrik; co se dnes neděje, vyřadí."""
     rubriky = {r: [] for r in RUBRIKY}
@@ -231,6 +242,7 @@ def main():
         **do_rubrik(kontrola, podklady.get("vyhled_claude")),
         "pocasi": kontrola.get("pocasi"),
         "pocasi_data": podklady.get("pocasi", []),
+        "kalendar": kalendar_dne(podklady["datum"]),
     }
     (ROOT / "build/vydani.json").write_text(json.dumps(vydani, ensure_ascii=False, indent=1),
                                             encoding="utf-8")

@@ -30,6 +30,15 @@ Prohledej weby a vyhledávání. Ber jen události, které se podle zdroje konaj
   regionální stanice ČRo (irozhlas.cz/zpravy-domov a regionální weby ČRo), regionální Deníky, ČT24 Regiony.
 - Odbory, zaměstnavatelé, komory, nevládní organizace: tiskové konference a akce s celostátním dopadem.
 - Kultura: významné premiéry, koncerty, výstavy, festivaly, ceny.
+- **Civilní život, nejen politika** (cíl aspoň 3–5 bodů denně): oslavy a výročí (kulatá výročí
+  osobností a událostí, výročí měst, firem, institucí), státní a významné dny, mezinárodní dny OSN,
+  tradice a zvyky (adventní a vánoční trhy, rozsvěcení stromů, masopust, poutě, slavnosti),
+  větší regionální akce (festivaly, sportovní akce pro veřejnost, otevření nové stavby, mostu,
+  muzea, zoo, nemocnice), sbírky a dobročinné akce, zajímavosti z vědy a univerzit, změny pro
+  běžné lidi (nové jízdní řády, uzavírky, změny otevírací doby, začátek prázdnin či svátečního
+  provozu), astronomické úkazy. Zdroje: weby měst a krajů, turistické portály krajů, ceskenoviny.cz,
+  regionální ČRo a Deníky, ČT24 Regiony, kalendáře výročí (např. ČTK „výročí dne“), Wikipedie
+  (stránka dne, jen jako vodítko – ověř jinde).
 - Přehled ČT24 „O čem plánujeme informovat“ (ct24.ceskatelevize.cz, téma Očekávané dění), pokud už je
   na dnešek venku, a ranní avíza ČTK na ceskenoviny.cz („Ve středu se…“, „Dnes…“).
 
@@ -48,7 +57,13 @@ Prohledej weby a vyhledávání. Ber jen události, které se podle zdroje konaj
 **Sport** – zápasy a závody dne s českou účastí nebo světového významu (reprezentace, Liga mistrů,
 extraliga, NHL s Čechy, světové poháry). Žádné výsledky.
 
+**Kalendář dne** – do pole `kalendar` zapiš, kdo má podle českého občanského kalendáře svátek
+(jméno přesně podle kalendáře, ověř), a 0–3 významné dny: státní svátek či významný den ČR,
+mezinárodní den OSN, kulaté výročí známé osobnosti nebo události. Krátce, např.
+„Mezinárodní den migrantů“, „Před 100 lety se narodil …“.
+
 ## Pravidla
+- Na hledání máš čas do 5:40 – využij ho. Neukládej dřív, než projdeš všechny body výše.
 - Každou událost ověř aspoň v jednom zdroji, nejlépe oficiálním. Bez zdroje ji nezapisuj.
 - Piš česky, vlastními slovy, jedna až dvě krátké věty, bez odkazů v textu.
 - 20–40 událostí celkem je běžné. Regionální událost zařaď, jen když má širší dopad nebo ji
@@ -61,6 +76,7 @@ extraliga, NHL s Čechy, světové poháry). Žádné výsledky.
 {
   "datum": "2026-12-15",
   "sestaveno": "2026-12-15T05:40:00+01:00",
+  "kalendar": {"svatek": "Radana", "dny": ["Mezinárodní den…"]},
   "udalosti": [
     {"rubrika": "domaci", "cas": "10:00", "text": "Vláda projedná…", "zdroj": "https://vlada.gov.cz/…"}
   ]

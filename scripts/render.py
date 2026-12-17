@@ -57,6 +57,10 @@ def telo(v: dict, email: bool) -> str:
     if pocasi_data and pocasi_data[0].get("vychod"):
         p = pocasi_data[0]
         slunce = f"Slunce v Praze vychází v {e(p['vychod'])} a zapadá v {e(p['zapad'])}"
+    kal = v.get("kalendar") or {}
+    kal_casti = ([f"Svátek má {e(kal['svatek'])}"] if kal.get("svatek") else []) + [e(d) for d in kal.get("dny") or []]
+    kalendar = (f'<div style="font-family:{BEZPATKOVE};font-size:13px;color:#f7c548;margin-top:4px;">'
+                f'{" · ".join(kal_casti)}</div>') if kal_casti else ""
 
     casti = []
     # Hlavička – noc
@@ -65,6 +69,7 @@ def telo(v: dict, email: bool) -> str:
   <div style="font-family:{BEZPATKOVE};font-size:12px;letter-spacing:2px;color:#aab3d6;text-transform:uppercase;">{e(datum_text(d))}</div>
   <div style="font-family:{PISMO};font-size:32px;line-height:38px;color:#ffffff;margin-top:6px;">Dobré ráno, Česko</div>
   <div style="font-family:{BEZPATKOVE};font-size:13px;color:#aab3d6;margin-top:6px;">{slunce}</div>
+  {kalendar}
 </td></tr>
 <tr><td style="background:{NOC};padding:6px 28px 26px 28px;">
   <div style="font-family:{BEZPATKOVE};font-size:13px;font-weight:bold;letter-spacing:1px;color:#f7c548;text-transform:uppercase;">☾ Co se stalo, když jste spali</div>
@@ -93,7 +98,7 @@ def telo(v: dict, email: bool) -> str:
         f'{e(p["misto"])}<br><span style="font-size:16px;color:{TEXT};font-weight:bold;">{e(p["min"])}°/{e(p["max"])}°</span></td>'
         for p in pocasi_data[:6])
     casti.append(f"""
-<tr><td style="padding:22px 28px 26px 28px;">
+<tr><td style="padding:22px 28px 16px 28px;">
   <div style="background:#fdf4e3;border-radius:10px;padding:16px 18px;">
     <div style="font-family:{BEZPATKOVE};font-size:13px;font-weight:bold;letter-spacing:1px;color:{AKCENT};text-transform:uppercase;">☀ Za oknem</div>
     <div style="font-family:{PISMO};font-size:16px;line-height:25px;color:{TEXT};margin-top:8px;">{e(v.get('pocasi'))}</div>
@@ -101,13 +106,18 @@ def telo(v: dict, email: bool) -> str:
   </div>
 </td></tr>""")
 
+    casti.append(f"""
+<tr><td align="center" style="padding:4px 28px 26px 28px;font-family:{PISMO};font-size:20px;line-height:28px;color:{TEXT};">
+  Užijte si dobrý den.
+</td></tr>""")
+
     odhlaseni = ('<br><a href="{{ unsubscribe }}" style="color:#9aa0ad;">Odhlásit odběr</a>' if email else
                  f'<br><a href="{WEB}" style="color:#9aa0ad;">Archiv vydání</a>')
     casti.append(f"""
 <tr><td>{pruh_svitani()}</td></tr>
 <tr><td style="padding:18px 28px 28px 28px;font-family:{BEZPATKOVE};font-size:12px;line-height:18px;color:#9aa0ad;">
-  Dobré ráno, Česko vychází každé ráno v 6:30. Vydání sestavuje umělá inteligence z veřejných zdrojů
-  pod redakčním dohledem; odpovědný editor Jan Kubita. Počasí: Open-Meteo (CC BY 4.0).{odhlaseni}
+  Dobré ráno, Česko vychází každý den v 6:30. Vydání sestavuje s pomocí Claude AI redaktor Jan Kubita.
+  Počasí: Open-Meteo (CC BY 4.0).{odhlaseni}
 </td></tr>""")
 
     return f"""<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f3efe9;">
