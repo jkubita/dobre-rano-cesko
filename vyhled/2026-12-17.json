@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-17",
-  "sestaveno": "2026-12-17T04:55:37+01:00",
+  "sestaveno": "2026-12-17T04:56:41+01:00",
   "udalosti": [
     {
       "rubrika": "domaci",
@@ -31,6 +31,24 @@
       "cas": "",
       "text": "Meteorologové varují před mlhami, mrznoucím mrholením a náledím na silnicích hlavně v ranních hodinách; přes den 3 až 8 stupňů.",
       "zdroj": "https://pocasi.blesk.cz/clanek/zpravy-pocasi/855119/zradna-noc-na-silnicich-meteorologove-varuji-pred-neviditelnou-hrozbou-ranni-cesta-muze-prekvapit"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Ministr kultury Oto Klempíř a premiér Babiš se sejdou se zástupci kulturních organizací, které žádají ministrovo odvolání.",
+      "zdroj": "https://ct24.ceskatelevize.cz/clanek/domaci/opozice-si-me-vybrala-k-destabilizaci-vlady-mini-klempir-rezignaci-odmita-380513"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "",
+      "text": "Evropský parlament ve Štrasburku zakončí poslední plenární zasedání roku.",
+      "zdroj": "https://via.tt.se/pressmeddelande/4686127/oversikt-av-plenarsammantradet-14-17-december-i-strasbourg?publisherId=3236067"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "",
+      "text": "Ukrajinský prezident Zelenskyj se v Bruselu sejde s předsedou Evropské rady Costou a šéfkou Komise von der Leyenovou.",
+      "zdroj": "https://www.ceskenoviny.cz/zpravy/summit-eu-v-bruselu-skoncil-po-kratkem-jednani-o-ukrajine/2916687"
     },
     {
       "rubrika": "ekonomika",
@@ -81,10 +99,10 @@
       "zdroj": "https://thriveinmarkets.com/market-insights/week-ahead-2026-12-14/"
     },
     {
-      "rubrika": "zahranici",
+      "rubrika": "ekonomika",
       "cas": "",
-      "text": "Evropský parlament ve Štrasburku zakončí poslední plenární zasedání roku.",
-      "zdroj": "https://via.tt.se/pressmeddelande/4686127/oversikt-av-plenarsammantradet-14-17-december-i-strasbourg?publisherId=3236067"
+      "text": "Český statistický úřad zveřejní analýzu vývoje české ekonomiky ve třetím čtvrtletí.",
+      "zdroj": "https://csu.gov.cz/produkty/newsletter-50-kalendarni-tyden-2026"
     },
     {
       "rubrika": "technologie",
