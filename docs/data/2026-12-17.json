@@ -1,0 +1,101 @@
+{
+ "datum": "2026-12-17",
+ "predmet": "Noční dohoda EU o Ukrajině a dnešní verdikt ČNB o sazbách",
+ "uvod": "Summit Evropské unie v noci schválil otevření závěrečných vyjednávacích bloků o vstupu Ukrajiny do konce roku, k čemuž dopomohlo stažení maďarského veta, a lídři přislíbili Kyjevu další pomoc. Senát Spojených států jednomyslně přijal návrh zákona, jenž může do roku 2042 zakázat prodej čínských automobilů v zemi. Při izraelském ostřelování pozice OSN na jihu Sýrie zahynuli čtyři nepálští mírotvorci. Rada bezpečnosti OSN ani na jedenáctý pokus nevybrala nástupce generálního tajemníka Antónia Guterrese. V Kalifornii policie zajistila ukradené čipy Nvidia za 200 milionů dolarů a Google se v USA dohodl na miliardovém urovnání sporu o ochranu soukromí dětí.",
+ "domaci": [
+  "13:00 – Premiér Andrej Babiš s ministry Schillerovou, Juchelkou a Metnarem představí na ministerstvu financí výsledky projektu KOBRA 26 zaměřeného proti nelegální práci.",
+  "Krajský soud v Praze má vynést rozsudek ve sporu Seznamu s premiérem Babišem, po kterém firma požaduje veřejnou omluvu.",
+  "Prezident Petr Pavel se z Generálního štábu spojí přes videohovor s vojáky v zahraničních misích.",
+  "Nová vědecká rada, kterou si po zrušení té dosavadní sestavil ministr Červený, se poprvé sejde ve Sněmovně; ministerstvo zveřejní seznam jejích členů.",
+  "Meteorologové varují před mlhami, mrznoucím mrholením a náledím na silnicích hlavně v ranních hodinách; přes den 3 až 8 stupňů.",
+  "Ministr kultury Oto Klempíř a premiér Babiš se sejdou se zástupci kulturních organizací, které žádají ministrovo odvolání.",
+  "Předseda hnutí STAN Vít Rakušan vystoupí v online debatě Deníku k zhodnocení dosavadního působení vládního kabinetu."
+ ],
+ "zahranici": [
+  "Evropský parlament ve Štrasburku zakončí poslední plenární zasedání roku.",
+  "Ukrajinský prezident Zelenskyj se v Bruselu sejde s předsedou Evropské rady Costou a šéfkou Komise von der Leyenovou."
+ ],
+ "ekonomika": [
+  "13:00 – Bank of England rozhodne o sazbách; trh většinově čeká zvýšení na 4,25 procenta, část ekonomů ale počítá s jejich udržením.",
+  "14:15 – Evropská centrální banka oznámí měnové rozhodnutí; ekonomové čekají zvýšení depozitní sazby o čtvrt bodu na 2,75 procenta. Lagardeová vystoupí v 14:45.",
+  "14:30 – Bankovní rada ČNB oznámí poslední měnové rozhodnutí roku; analytici čekají, že základní sazba zůstane na 4 procentech. Tisková konference začne v 15:00.",
+  "14:30 – V USA vyjdou týdenní žádosti o podporu v nezaměstnanosti a index podnikatelské nálady Fedu z Filadelfie.",
+  "Maximální ceny pohonných hmot klesnou: benzin na 38,80 a nafta na 40,27 koruny za litr.",
+  "Ve Spojených státech vyjdou listopadová data o zahájených stavbách domů.",
+  "Mexická centrální banka rozhodne o sazbách; čeká se jejich ponechání na 6,25 procenta.",
+  "Hospodářské výsledky zveřejní Accenture před otevřením burzy, po jejím uzavření pak Micron a Nike.",
+  "Český statistický úřad zveřejní analýzu vývoje české ekonomiky ve třetím čtvrtletí."
+ ],
+ "technologie": [
+  "Americký ministr obchodu Howard Lutnick bude před bankovním výborem Senátu vypovídat o exportních kontrolách a byznysu Nvidie v Číně."
+ ],
+ "sport": [
+  "14:30 – Biatlonistka Markéta Davidová se po operaci vrací do závodů sprintem v IBU Cupu v Obertilliachu.",
+  "21:00 – Fotbalisté Jablonce v posledním kole ligové fáze Konferenční ligy hostí Iberii Tbilisi; výhra jim zajistí postup do play off.",
+  "V NHL se večer místního času hraje mimo jiné Toronto v New Jersey a Carolina v Utahu (u nás v noci na pátek).",
+  "Hokejová extraliga dnes nabídne dvě předehrávky 27. kola, ve kterých Vítkovice pod vedením trenéra Miloše Holaně přivítají Kladno a Třinec se představí proti Pardubicím."
+ ],
+ "pocasi": "Dnes bude zataženo až mlhavo, místy se vyskytne slabý déšť nebo mrznoucí mrholení s možností vzniku náledí. Teploty se budou pohybovat v rozmezí od -2 do 6 °C.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "mlha",
+   "min": 2,
+   "max": 6,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 7,
+   "vychod": "07:55",
+   "zapad": "16:00"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 5,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 8,
+   "vychod": "07:43",
+   "zapad": "15:56"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "zataženo",
+   "min": 3,
+   "max": 5,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 19,
+   "vychod": "07:39",
+   "zapad": "15:46"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "mlha",
+   "min": 1,
+   "max": 6,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 6,
+   "vychod": "07:58",
+   "zapad": "16:06"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "mrznoucí mrholení",
+   "min": -2,
+   "max": 3,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 6,
+   "vychod": "07:50",
+   "zapad": "16:05"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "mlha",
+   "min": 1,
+   "max": 5,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 6,
+   "vychod": "07:50",
+   "zapad": "15:54"
+  }
+ ]
+}
