@@ -29,8 +29,11 @@ bez senzací a bez vlastních názorů. Čtenář má celé vydání přečíst 
 
 Vydání má dvě zcela oddělené části:
 
-A) „uvod“ – CO SE STALO v noci mezi 23:00 a 6:00. Souvislý text 70–120 slov, jen z podkladů „noc“,
-   od nejdůležitějšího. Když se v noci nic podstatného nestalo, napiš to krátce a klidně.
+A) „uvod“ – CO SE STALO v noci mezi 23:00 a 6:00. Stroze a zpravodajsky: 3–5 krátkých vět,
+   celkem 40–70 slov, jen z podkladů „noc“, od nejdůležitějšího. Každá věta = jedna zpráva
+   (kdo, co, výsledek). Žádný úvod typu „V noci se odehrálo několik událostí“, žádné spojky
+   „mezitím“, „na mezinárodním poli“, žádné hodnocení ani přívlastky navíc.
+   Když se v noci nic podstatného nestalo, napiš to jednou větou.
 
 B) „udalosti“ – CO SE TEPRVE STANE DNES (datum vydání). Jsou to plánovaná jednání, zasedání, hlasování,
    tiskové konference, soudy, summity, zveřejnění statistik, termíny a účinnost předpisů, premiéry,
@@ -96,14 +99,14 @@ SCHEMA = {
 }
 
 
-def gemini(prompt: str) -> dict:
+def gemini(prompt: str, schema: dict | None = None) -> dict:
     klic = os.environ["GEMINI_API_KEY"]
     telo = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
             "temperature": 0.2,
             "responseMimeType": "application/json",
-            "responseSchema": SCHEMA,
+            "responseSchema": schema or SCHEMA,
         },
     }
     posledni = None
@@ -144,6 +147,41 @@ def _duplicita(text: str, ostatni: list) -> bool:
         if a and b and len(a & b) / min(len(a), len(b)) >= 0.5:
             return True
     return False
+
+
+POCASI_RE = re.compile(r"°C|předpověď počasí|\bpočasí\b|zataženo|zatažený|polojasn|mrznoucí|srážk|"
+                       r"sněžen|náledí|nárazech", re.I)
+SCHEMA_RUBRIKY = {"type": "OBJECT", "properties": {r: {"type": "ARRAY", "items": {"type": "STRING"}}
+                                                    for r in RUBRIKY}, "required": RUBRIKY}
+
+
+def bez_pocasi(rubriky: dict) -> dict:
+    """Počasí má vlastní blok na konci – z rubrik ho vyřadí."""
+    return {r: [t for t in body if len(POCASI_RE.findall(t)) < 2 and "°C" not in t]
+            for r, body in rubriky.items()}
+
+
+def sloucit_temata(rubriky: dict) -> dict:
+    """Jedno téma = jeden bod. Když se nepodaří, vrátí rubriky beze změny."""
+    try:
+        vysledek = gemini(
+            "Jsi editor ranního newsletteru. Níže jsou body v rubrikách (JSON). Uprav je takto:\n"
+            "- Každé téma smí být v CELÉM vydání jen jednou. Body o stejné osobě, výročí, kauze, akci "
+            "nebo jednání (i napříč rubrikami) sluč do jednoho bodu v nejvhodnější rubrice, nejvýš dvě věty. "
+            "Čas ponech na začátku ve tvaru „HH:MM – “ (u sloučeného bodu čas první akce, nebo žádný).\n"
+            "- Body o počasí vynech úplně.\n"
+            "- Nic nepřidávej a nevymýšlej, fakta, jména, čísla a časy přebírej přesně. Pořadí jinak neměň.\n\n"
+            + json.dumps(rubriky, ensure_ascii=False), SCHEMA_RUBRIKY)
+        puvodne = sum(len(v) for v in rubriky.values())
+        nove = sum(len(vysledek.get(r) or []) for r in RUBRIKY)
+        if not nove or nove < puvodne * 0.4:
+            print(f"Varování: slučování vrátilo podezřele málo bodů ({nove}/{puvodne}), ponechávám původní.")
+            return rubriky
+        print(f"Slučování témat: {puvodne} → {nove} bodů")
+        return {r: [t.strip() for t in (vysledek.get(r) or []) if t and t.strip()][:15] for r in RUBRIKY}
+    except Exception as ex:  # noqa: BLE001
+        print("Varování: slučování témat selhalo:", ex)
+        return rubriky
 
 
 def kalendar_dne(datum: str) -> dict:
@@ -239,7 +277,7 @@ def main():
         "datum": podklady["datum"],
         "predmet": kontrola.get("predmet"),
         "uvod": kontrola.get("uvod"),
-        **do_rubrik(kontrola, podklady.get("vyhled_claude")),
+        **bez_pocasi(sloucit_temata(bez_pocasi(do_rubrik(kontrola, podklady.get("vyhled_claude"))))),
         "pocasi": kontrola.get("pocasi"),
         "pocasi_data": podklady.get("pocasi", []),
         "kalendar": kalendar_dne(podklady["datum"]),

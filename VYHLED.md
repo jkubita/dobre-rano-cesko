@@ -2,7 +2,7 @@
 
 Cíl: každé ráno do 5:50 uložit do repozitáře soubor `vyhled/YYYY-MM-DD.json` (dnešní datum podle
 pražského času) se seznamem událostí, které se v daný den teprve **stanou**. Pipeline ho v 6:00 použije
-jako hlavní zdroj pro rubriky Česko dnes, Svět dnes, Ekonomika a finance, Technologie a Sport.
+jako hlavní zdroj pro rubriky Česko, Svět, Ekonomika a finance, Technologie a Sport.
 
 ## Co hledat (jen dnešní plánované události)
 
@@ -63,6 +63,10 @@ mezinárodní den OSN, kulaté výročí známé osobnosti nebo události. Krát
 „Mezinárodní den migrantů“, „Před 100 lety se narodil …“.
 
 ## Pravidla
+- **Jedno téma = jeden bod.** Více akcí ke stejné osobě, výročí, kauze nebo události sluč do jednoho
+  bodu (např. „Výročí úmrtí Václava Havla připomenou pietní akt na Vinohradském hřbitově, akce
+  v Praze, Hradci Králové a premiéra v Brně.“). Žádné téma se nesmí opakovat ani napříč rubrikami.
+- **Počasí nezapisuj** – má ve vydání vlastní blok.
 - Na hledání máš čas do 5:40 – využij ho. Neukládej dřív, než projdeš všechny body výše.
 - Každou událost ověř aspoň v jednom zdroji, nejlépe oficiálním. Bez zdroje ji nezapisuj.
 - Piš česky, vlastními slovy, jedna až dvě krátké věty, bez odkazů v textu.
