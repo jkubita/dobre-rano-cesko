@@ -1,0 +1,107 @@
+{
+ "datum": "2026-12-18",
+ "predmet": "Dobré ráno: Sněmovna pokračuje, fotbalový Jablonec slaví postup",
+ "uvod": "V noci na pátek se na tuzemské i mezinárodní scéně odehrálo několik významných událostí. Poslanecká sněmovna v nočních hodinách přerušila úvodní debatu o sporné novele trestního řádu, jež má omezit pravomoci odvolacích soudů. Na mezinárodním poli Evropská unie uzavřela s Indií dohodu o volném obchodu po téměř dvaceti letech vyjednávání. Americký Kongres pak drtivou většinou přehlasoval veto prezidenta Donalda Trumpa ohledně zveřejnění zbývajících spisů v kauze Jeffreyho Epsteina. V evropských fotbalových pohárech mezitím jablonecký tým porazil Iberii Tbilisi 1:0 a poprvé ve své historii slaví postup do jarní vyřazovací fáze Konferenční ligy.",
+ "domaci": [
+  "09:00 – Sněmovna se sejde k poslednímu jednacímu dni letošního roku. Úvodní debatu o sporné novele trestního řádu, která má zúžit pravomoci odvolacích soudů, v noci přerušila až do ledna.",
+  "11:00 – V parku Šabachov v pražských Dejvicích se rozsvítí srdce ze svíček v rámci projektu Havel 90; hořet má po celý víkend.",
+  "14:00 – V hotelu Havlov u Žďáru na Brněnsku odhalí pamětní místo připomínající pobyty rodiny Havlových, včetně sochy prarodičů Vavrečkových s malými Václavem a Ivanem.",
+  "16:00 – V Hradci Králové se lidé sejdou u lavičky Václava Havla před městskou knihovnou, večer v 18:00 se v pražské kavárně Kaaba čtou Havlovy texty.",
+  "19:00 – Brněnské Divadlo Husa na provázku uvede premiéru inscenace Dálkový výslech podle knižního rozhovoru Václava Havla s Karlem Hvížďalou.",
+  "Uplyne 15 let od smrti Václava Havla. Dopoledne se u jeho hrobu na Vinohradském hřbitově uskuteční pietní akt za účasti předsedy Senátu Miloše Vystrčila, senátoři pak položí květiny k Havlově pamětní desce ve Valdštejnské zahradě.",
+  "Lyžařskou sezonu zahájí Mladé Buky v Krkonoších a podle plánu i Kohútka na Zlínsku; další sjezdovky se otevírají mimo jiné na Dolní Moravě, Vysočině a v Jeseníkách.",
+  "Česko čeká převážně zatažený den s mrznoucími mlhami a ráno místy s náledím. V Čechách bude kolem 1 až 6 °C, na Moravě až 10 °C, na severu a východě Čech vítr v nárazech až 70 km/h."
+ ],
+ "zahranici": [
+  "Svět si připomíná Mezinárodní den migrantů vyhlášený OSN.",
+  "Německá Spolková rada bude hlasovat o zřízení pracovní skupiny, která prověří možnost zákazu strany Alternativa pro Německo."
+ ],
+ "ekonomika": [
+  "08:00 – Britský statistický úřad zveřejní maloobchodní tržby za listopad.",
+  "08:00 – Institut GfK zveřejní index spotřebitelské důvěry v Německu na leden.",
+  "11:30 – Ruská centrální banka oznámí rozhodnutí o klíčové úrokové sazbě, odpoledne vystoupí guvernérka na tiskové konferenci.",
+  "16:00 – Michiganská univerzita zveřejní konečný údaj o spotřebitelské náladě v USA za prosinec; vyjde i index předstihových ukazatelů.",
+  "Japonská centrální banka zakončí dvoudenní zasedání. Ekonomové jednomyslně čekají zvýšení sazby o čtvrt bodu na 1,5 procenta, nejvýš za 31 let; následuje tisková konference guvernéra Uedy.",
+  "Na amerických trzích vyprší najednou opce a futures na akcie a indexy (takzvané čtyřnásobné čarodějnice), což obvykle zvyšuje objem obchodů."
+ ],
+ "technologie": [
+  "SpaceX chce poprvé natankovat pohonné látky do prvního supertěžkého boosteru Starship postaveného na floridské rampě 39A; první start z Floridy plánuje na začátek roku 2027."
+ ],
+ "sport": [
+  "12:00 – Alpští lyžaři pojedou ve Val Gardeně super-G Světového poháru, v sobotu následuje sjezd.",
+  "17:30 – Hokejová extraliga pokračuje 27. kolem: v 17:30 hrají České Budějovice s Mladou Boleslaví a Plzeň s Libercem.",
+  "18:00 – Od 18:00 vrcholí kolo východočeským derby Pardubice – Hradec Králové, hrají také Olomouc se Spartou a Brno s Litvínovem.",
+  "19:00 – V NHL je na programu osm zápasů; první, Chicago proti Ottawě, začíná v 19:00 našeho času, ostatní v noci na sobotu.",
+  "18:00 – Východočeské derby mezi Pardubicemi a Hradcem Králové bude hlavním tahákem večerního programu hokejové extraligy."
+ ],
+ "pocasi": "V Česku bude převážně zataženo s mrznoucími mlhami a ranním náledím. Denní teploty se budou pohybovat od 0 do 6 °C v Čechách a na Moravě vystoupají až k 10 °C.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "slabý déšť",
+   "min": 0,
+   "max": 4,
+   "srazky_pravdepodobnost": 20,
+   "vitr_max_kmh": 8,
+   "vychod": "07:56",
+   "zapad": "16:01"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 8,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 10,
+   "vychod": "07:43",
+   "zapad": "15:56"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "zataženo",
+   "min": 3,
+   "max": 9,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 11,
+   "vychod": "07:40",
+   "zapad": "15:46"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "slabý déšť",
+   "min": 0,
+   "max": 2,
+   "srazky_pravdepodobnost": 30,
+   "vitr_max_kmh": 8,
+   "vychod": "07:59",
+   "zapad": "16:06"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "mlha",
+   "min": 0,
+   "max": 2,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 12,
+   "vychod": "07:51",
+   "zapad": "16:06"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "zataženo",
+   "min": 2,
+   "max": 5,
+   "srazky_pravdepodobnost": 3,
+   "vitr_max_kmh": 10,
+   "vychod": "07:51",
+   "zapad": "15:54"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Miloslav",
+  "dny": [
+   "Mezinárodní den migrantů",
+   "Před 15 lety zemřel Václav Havel"
+  ]
+ }
+}
