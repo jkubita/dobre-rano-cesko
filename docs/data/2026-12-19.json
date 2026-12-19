@@ -1,0 +1,100 @@
+{
+ "datum": "2026-12-19",
+ "predmet": "Mangione odsouzen na 35 let a večer vyhlásí Sportovce roku",
+ "uvod": "Federální soud v New Yorku poslal Luigiho Mangioneho na více než 35 let do vězení za vraždu ředitele pojišťovny UnitedHealthcare. Japonsko schválilo rekordní zvýšení obranného rozpočtu a označilo Čínu za svou největší bezpečnostní výzvu. Americký prezident Donald Trump ohlásil plán setkat se v příštím roce se severokorejským vůdcem Kim Čong-unem. Ostrovní stát Fidži prodloužil stav katastrofy kvůli pokračujícímu ničivému suchu.",
+ "domaci": [
+  "10:00 – V pražské Tržnici Holešovice začíná dvoudenní zimní veletrh nezávislých nakladatelů Knihex, otevřeno je do 20:00.",
+  "10:00 – Pražský hrad zve na bezplatné Vánoční putování včetně vánočního labyrintu v Císařské konírně, o víkendu je otevřeno do 18:00.",
+  "15:00 – Kutnohorský hudební advent na Palackého náměstí v Kutné Hoře vyvrcholí koncertem, na kterém vystoupí mimo jiné kytarista Michal Pavlíček.",
+  "18:00 – Divadlo RockOpera Praha v Holešovicích uvede rockovou operu Maria Madonna.",
+  "Skauti a dobrovolníci začnou brzy ráno rozvážet betlémské světlo vlaky z Brna do celé republiky. Do Prahy dorazí v 8:56, po městě ho rozvezou historické tramvaje na dvou okružních trasách s 16 zastávkami a od poledne si ho lidé mohou připálit u Muzea MHD ve vozovně Střešovice.",
+  "Poslední předvánoční víkend vrcholí adventní trhy, mimo jiné Václavské Vánoce v parku za Staroměstskou radnicí v Praze."
+ ],
+ "zahranici": [
+  "10:00 – Ghanská vládní strana NDC volí na sjezdu v Akkře nové celostátní vedení; přes 9000 delegátů promluví i prezident John Mahama.",
+  "V Paříži platí zákaz sobotní demonstrace odborů CGT, studentů a žlutých vest z náměstí Republiky na náměstí Nation; správní soud zákaz potvrdil kvůli obavám z výtržností. Úřady nabízejí jen statické shromáždění na Cours de Vincennes."
+ ],
+ "ekonomika": [
+  "Maximální ceny pohonných hmot o víkendu mírně vzrostou: litr nafty smí stát nejvýše 40,30 Kč, benzinu Natural 95 nejvýše 38,73 Kč."
+ ],
+ "technologie": [
+  "09:53 – Raketa Falcon 9 má z Floridy vynést 24 družic Amazon Leo pro satelitní internet; odpoledne odstartuje z Kalifornie další várka Starlinků."
+ ],
+ "sport": [
+  "12:00 – Muži pojedou slavný sjezd Světového poháru na trati Saslong ve Val Gardeně.",
+  "18:30 – Vrcholem kola anglické Premier League je zápas Liverpool – Tottenham; den otevře v 13:30 duel Brentford – Newcastle.",
+  "Ve Svatém Mořici je na programu další superobří slalom Světového poháru žen; start chystá i Ester Ledecká, která v pátečním závodě nemocná dojela jednadvacátá.",
+  "V NHL se hraje devět zápasů, v podvečer našeho času začíná utkání New Jersey – Boston.",
+  "21:20 – V karlovarských Císařských lázních se uskuteční slavnostní vyhlášení novinářské ankety Sportovec roku 2026.",
+  "Český MMA zápasník Josef Štummer nastoupí v polských Gliwicích k titulovému souboji organizace KSW."
+ ],
+ "pocasi": "Počasí v Česku zůstane teplotně rozdělené. V Čechách bude většinou mlhavo s teplotami mezi -1 a 4 °C, na Moravě a ve Slezsku bude zataženo s maximy od 6 do 12 °C.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "mlha",
+   "min": 1,
+   "max": 4,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 7,
+   "vychod": "07:57",
+   "zapad": "16:01"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "zataženo",
+   "min": 6,
+   "max": 11,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 12,
+   "vychod": "07:44",
+   "zapad": "15:56"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "zataženo",
+   "min": 8,
+   "max": 12,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 20,
+   "vychod": "07:40",
+   "zapad": "15:47"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "mlha",
+   "min": 0,
+   "max": 3,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 6,
+   "vychod": "07:59",
+   "zapad": "16:07"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "mlha",
+   "min": -1,
+   "max": 4,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 4,
+   "vychod": "07:52",
+   "zapad": "16:06"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "mlha",
+   "min": 3,
+   "max": 9,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 11,
+   "vychod": "07:52",
+   "zapad": "15:55"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Ester",
+  "dny": [
+   "Před 120 lety se narodil sovětský vůdce Leonid Brežněv"
+  ]
+ }
+}
