@@ -1,0 +1,115 @@
+{
+  "datum": "2026-12-20",
+  "sestaveno": "2026-12-20T04:55:12+01:00",
+  "kalendar": {
+    "svatek": "Dagmar",
+    "dny": [
+      "Mezinárodní den lidské solidarity",
+      "Čtvrtá, tzv. zlatá adventní neděle"
+    ]
+  },
+  "udalosti": [
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Na zlatou adventní neděli vrcholí předvánoční program po celé zemi: skanzen v Kouřimi chystá ukázky vánočních zvyků, Jeseník adventní trh s hudbou a tancem na Masarykově náměstí a v Karlštejně se jde Andělská stezka.",
+      "zdroj": "https://www.kudyznudy.cz/aktuality/15-tipu-jak-si-uzit-zlatou-adventni-nedeli"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "10:00",
+      "text": "V Olomouci předá arcibiskup Josef Nuzík při mši v katedrále sv. Václava betlémské světlo; kolem půl dvanácté ho po městě rozveze historická tramvaj a lidé si ho mohou vyzvednout na zastávkách U Kapličky, Nová Ulice a Neředín.",
+      "zdroj": "https://olomoucky.denik.cz/zpravy-region/betlemske-svetlo-olomouc-tramvaj-dpmo/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "V českobudějovické MHD budou dopoledne na vybraných autobusových a trolejbusových linkách hrát studenti hudebního gymnázia a ZUŠ.",
+      "zdroj": "https://ceskobudejovicky.denik.cz/zpravy-region/zlata-nedele-ceske-budejovice-mhd-vanocni-hudba-2026/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "17:00",
+      "text": "Chebský advent uzavře koncert Kamila Střihavky se skupinou The Leaders!; nedělní sbírka podpoří Hospic sv. Jiří a nadační fond Světlo naděje.",
+      "zdroj": "https://www.karlovarky.cz/cheb-advent-meky-strihavka-kluziste-19-20-prosince-2026/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "15:00",
+      "text": "Vánoce v Přerově nabídnou na Masarykově náměstí živý betlém a koncert Zuzany Lapčíkové; v 17:30 odtud vyrazí tradiční vánoční jízda hasičů městem.",
+      "zdroj": "https://prerovsky.denik.cz/volny-cas/vikend-na-prerovsku-koncerty-folklor-i-vanocni-jizda-hasicu-mestem/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Osmdesát let slaví herečka, moderátorka a pedagožka Valerie Chmelová.",
+      "zdroj": "https://filmovyprehled.cz/en/person/126056/valerie-chmelova"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "19:00",
+      "text": "V ostravské aule Gong v Dolních Vítkovicích vystoupí Petr Tomeček s vánočním koncertem; po městě o adventní neděli jezdí i vánoční tramvaj Barborka.",
+      "zdroj": "https://moravskoslezsky.denik.cz/volny-cas/vanoce-tipy-advent-program-ostravsko-loutkova-carodejnice-koncert-v-gongu-i-stredovek/"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "",
+      "text": "Do pondělní půlnoci platí víkendové cenové stropy pohonných hmot: litr benzinu Natural 95 smí stát nejvýše 38,73 Kč, nafty 40,30 Kč.",
+      "zdroj": "https://www.mesec.cz/aktuality/maximalni-ceny-paliv-na-vikend-a-na-pondeli-21-prosince/"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "",
+      "text": "V Británii stávkují průvodčí dopravce TransPennine Express z odborů RMT; na tratích mezi Liverpoolem, Manchesterem, Leedsem, Yorkem, Newcastlem a Edinburghem pojede jen omezený počet vlaků.",
+      "zdroj": "https://trainsnews.com/train-strikes-december-2026"
+    },
+    {
+      "rubrika": "technologie",
+      "cas": "22:00",
+      "text": "SpaceX má z texaského Starbase vypustit Starship při 16. zkušebním letu; poprvé se pokusí zachytit zpět na rampě obě části rakety a vynese 24 družic Starlink třetí generace. Záložní termíny jsou pondělí a úterý.",
+      "zdroj": "https://spacepolicyonline.com/events/spacex-starship-ift-16-dec-20-2026-starbase-tx-window-opens-400-pm-et/"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "18:00",
+      "text": "Ve finále mistrovství Evropy házenkářek v Katovicích se utkají Německo a Francie; Němky jsou ve finále poprvé po 32 letech.",
+      "zdroj": "https://deutschland.de/en/news/german-womens-handball-team-competes-for-euro-2026-title"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "14:00",
+      "text": "NHL v Düsseldorfu: Chicago a Ottawa sehrají druhý zápas série Global Series Germany, první vyhráli Blackhawks 5:1.",
+      "zdroj": "https://www.nhl.com/events/international/2026-27/germany"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "10:30",
+      "text": "Muži pojedou v Alta Badii obří slalom Světového poháru na Gran Risa, druhé kolo začíná ve 13:30.",
+      "zdroj": "https://www.horydoly.cz/lyzari/gran-risa-se-v-noci-rozsviti-startuje-svetovy-pohar-na-lyzich-v-alta-badia.html"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "",
+      "text": "Ženy uzavřou program Světového poháru ve Svatém Mořici obřím slalomem; nemocná Ester Ledecká v pondělí podstoupí vyšetření.",
+      "zdroj": "https://www.ruik.cz/nemocna-ledecka-vynechala-super-g-ve-svatem-morici-zavod-nakonec-zrusilo-pocasi/"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "16:00",
+      "text": "Hokejová extraliga hraje 28. kolo, mimo jiné Sparta – Kladno a Hradec Králové – České Budějovice; Třinec s Kometou a Litvínov s Pardubicemi začínají v 15:00.",
+      "zdroj": "https://www.hokej.cz/zapas/2928445"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "17:30",
+      "text": "V anglické Premier League vyvrcholí neděle šlágrem Arsenal – Manchester United; od 15:00 se hrají tři zápasy včetně Nottingham – Everton.",
+      "zdroj": "https://www.sport-flash.com/sports/football/ca/calendar/2026-12-20/premier-league-2026-2027"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "13:30",
+      "text": "V londýnském Alexandra Palace začíná druhé kolo mistrovství světa v šipkách.",
+      "zdroj": "https://www.flashscore.com/news/pdc-world-darts-championship-2027-schedule-results-and-where-to-watch/C6v56zjB/"
+    }
+  ]
+}
