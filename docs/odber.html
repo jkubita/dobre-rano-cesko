@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Přihlásit k odběru – Dobré ráno, Česko</title>
+<meta name="description" content="Ranní newsletter zdarma. Každé ráno v 6:30: co se stalo v noci a co vás dnes čeká.">
+<meta name="theme-color" content="#18213d">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jkubita.github.io/dobre-rano-cesko/odber.html">
+<meta property="og:title" content="Dobré ráno, Česko – ranní newsletter zdarma">
+<meta property="og:description" content="Každé ráno v 6:30: co se stalo, když jste spali, a co vás dnes čeká.">
+<meta property="og:image" content="https://jkubita.github.io/dobre-rano-cesko/sdileni.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:F;font-weight:600;font-display:swap;src:url(fonts/fraunces-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:F;font-weight:600;font-display:swap;src:url(fonts/fraunces-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:F;font-weight:400;font-display:swap;src:url(fonts/fraunces-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:F;font-weight:400;font-display:swap;src:url(fonts/fraunces-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:I;font-weight:400;font-display:swap;src:url(fonts/inter-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:I;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:I;font-weight:600;font-display:swap;src:url(fonts/inter-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:I;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;font-family:I,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;
+  background:linear-gradient(180deg,#0f1630 0%,#18213d 35%,#3b2f63 58%,#8a3f6b 74%,#d9634a 88%,#f29a3f 96%,#f7c548 100%);
+  display:flex;flex-direction:column}
+main{flex:1;width:100%;max-width:560px;margin:0 auto;padding:12vh 24px 40px;position:relative;z-index:1}
+.stitek{font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#f7c548}
+h1{font-family:F,Georgia,serif;font-weight:600;font-size:clamp(44px,11vw,72px);line-height:1.02;margin:14px 0 0}
+.pod{font-family:F,Georgia,serif;font-size:clamp(20px,5vw,24px);line-height:1.35;color:#eef0f8;margin:20px 0 0}
+ul{list-style:none;padding:0;margin:26px 0 0;color:#d8dcef;font-size:15px;line-height:1.6}
+ul li::before{content:"☀ ";color:#f7c548}
+form{margin-top:32px;display:flex;gap:10px;flex-wrap:wrap}
+input[type=email]{flex:1 1 240px;min-width:0;font:inherit;font-size:17px;padding:15px 18px;border-radius:999px;border:0;outline:none;color:#1f2430}
+input[type=email]:focus{box-shadow:0 0 0 3px #f7c548}
+button{font:inherit;font-weight:600;font-size:17px;padding:15px 24px;border-radius:999px;border:0;background:#f7c548;color:#18213d;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+.skryte{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.zprava{margin-top:18px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.12);font-size:16px;line-height:1.5;display:none}
+.zprava.ok{display:block;background:rgba(255,255,255,.95);color:#1f2430}
+.zprava.chyba{display:block;background:#ffeded;color:#661d1d}
+.drobne{margin-top:20px;font-size:12.5px;line-height:1.55;color:#c9cde3}
+.drobne a,footer a{color:#fff}
+footer{position:relative;z-index:1;text-align:center;padding:18px;font-size:13px;color:#18213d}
+footer a{color:#18213d}
+.mesic{position:fixed;top:6vh;right:9vw;width:56px;height:56px;border-radius:50%;box-shadow:inset -13px -4px 0 0 #f4ecd4;opacity:.9}
+</style>
+</head>
+<body>
+<div class="mesic" aria-hidden="true"></div>
+<main>
+  <div class="stitek">Ranní newsletter · zdarma</div>
+  <h1>Dobré ráno, Česko</h1>
+  <p class="pod">Co se stalo, když jste spali. A co vás dnes čeká.</p>
+  <ul>
+    <li>každé ráno v 6:30 ve vaší e-mailové schránce</li>
+    <li>noční zprávy v pár větách, pak plán dne: Česko, svět, ekonomika, sport</li>
+    <li>krátké a věcné, přečtete za pár minut</li>
+  </ul>
+
+  <form id="form" method="POST" target="odeslani"
+        action="https://b95e4e46.sibforms.com/serve/MUIFAPJIlvSPdN_BgXgnOWFM6P3BTPoje-5fjfN6UZnFytbMoPQe2MWFhPgPavSMYxWUBii45Na0ZTI2ZtfmOQ9SnA3oQnqBLiEkbQWXy0Hi397CdVLRZBrGHEm-VG39cZ_6hazVpLUEFnpoF-YbT61dPLvP8F6grC_pGJCi4fm8qOxRRswRTN8-SkKvKYGVdh_dgQumrjyrEtR6AA==">
+    <label for="EMAIL" class="skryte">Váš e-mail</label>
+    <input type="email" id="EMAIL" name="EMAIL" autocomplete="email" placeholder="váš@e-mail.cz" required>
+    <input type="text" name="email_address_check" value="" class="skryte" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="hidden" name="locale" value="cs">
+    <input type="hidden" name="html_type" value="simple">
+    <button type="submit" id="tlacitko">Přihlásit k odběru</button>
+  </form>
+  <iframe name="odeslani" id="odeslani" class="skryte" title="odeslání formuláře"></iframe>
+  <div id="zprava" class="zprava" role="status" aria-live="polite"></div>
+
+  <p class="drobne">Po odeslání vám přijde e-mail s odkazem – odběr začne platit až po jeho potvrzení.
+  Adresu použijeme jen k rozesílání newsletteru přes službu Brevo. Odhlásit se můžete kdykoli
+  jedním kliknutím v patičce každého vydání. Newsletter sestavuje s pomocí Claude AI redaktor Jan Kubita.</p>
+</main>
+<footer><a href="./">Archiv vydání</a></footer>
+<script>
+const form=document.getElementById('form'), btn=document.getElementById('tlacitko'),
+      zprava=document.getElementById('zprava'), frame=document.getElementById('odeslani');
+let odeslano=false;
+form.addEventListener('submit',()=>{
+  if(!form.EMAIL.checkValidity()) return;
+  odeslano=true; btn.disabled=true; btn.textContent='Odesílám…'; zprava.className='zprava'; zprava.textContent='';
+  setTimeout(()=>{ if(odeslano) hotovo(); }, 8000);
+});
+frame.addEventListener('load',()=>{ if(odeslano) hotovo(); });
+function hotovo(){
+  odeslano=false;
+  form.style.display='none';
+  zprava.className='zprava ok';
+  zprava.innerHTML='<strong>Děkujeme!</strong> Poslali jsme vám e-mail. Přihlášku potvrďte kliknutím na tlačítko v něm. '
+    +'Když ho nenajdete, podívejte se i do složky Hromadné nebo Spam.';
+}
+</script>
+</body>
+</html>

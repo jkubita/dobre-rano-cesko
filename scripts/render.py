@@ -112,7 +112,8 @@ def telo(v: dict, email: bool) -> str:
 </td></tr>""")
 
     odhlaseni = ('<br><a href="{{ unsubscribe }}" style="color:#9aa0ad;">Odhlásit odběr</a>' if email else
-                 f'<br><a href="{WEB}" style="color:#9aa0ad;">Archiv vydání</a>')
+                 f'<br><a href="{WEB}odber.html" style="color:{AKCENT};font-weight:bold;">Přihlásit k odběru</a>'
+                 f' · <a href="{WEB}" style="color:#9aa0ad;">Archiv vydání</a>')
     casti.append(f"""
 <tr><td>{pruh_svitani()}</td></tr>
 <tr><td style="padding:18px 28px 28px 28px;font-family:{BEZPATKOVE};font-size:12px;line-height:18px;color:#9aa0ad;">
@@ -135,6 +136,10 @@ def stranka(v: dict, email: bool, archiv_html: str = "") -> str:
 <title>Dobré ráno, Česko – {e(datum_text(d))}</title>
 <meta name="description" content="{e(v.get('predmet'))}">
 <meta name="theme-color" content="{NOC}">
+<meta property="og:title" content="Dobré ráno, Česko">
+<meta property="og:description" content="Každé ráno v 6:30: co se stalo v noci a co vás dnes čeká.">
+<meta property="og:image" content="{WEB}sdileni.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Dobré ráno, Česko" href="{WEB}feed.xml">
 </head><body style="margin:0;padding:0;background:#f3efe9;">
 {telo(v, email)}
