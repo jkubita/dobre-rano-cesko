@@ -1,10 +1,11 @@
 {
   "datum": "2026-12-21",
-  "sestaveno": "2026-12-21T04:58:29+01:00",
+  "sestaveno": "2026-12-21T05:00:34+01:00",
   "kalendar": {
     "svatek": "Natálie",
     "dny": [
-      "Zimní slunovrat – začíná astronomická zima"
+      "Zimní slunovrat – začíná astronomická zima",
+      "Tři roky od střelby na Filozofické fakultě UK"
     ]
   },
   "udalosti": [
@@ -55,6 +56,18 @@
       "cas": "",
       "text": "Operátor SledováníTV odemyká všem zákazníkům bez příplatku 23 placených stanic, mimo jiné sportovní a filmové kanály, a to až do 4. ledna.",
       "zdroj": "https://www.lupa.cz/aktuality/sledovanitv-pred-vanoci-odemkne-23-stanic-antik-tv-jich-uz-zpristupnila-pres-30/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "16:30",
+      "text": "Tři roky od střelby na Filozofické fakultě UK připomene tichý pietní akt u památníku na náměstí Jana Palacha; od 15:00 se v kostele U Salvátora koná benefiční koncert „3. rok poté“ a pietní místo je otevřené i před filozofickou fakultou v Hradci Králové.",
+      "zdroj": "https://www.ff.cuni.cz/2026/12/modlitba-koncert-ticha-pieta-vzpominkove-udalosti-tri-roky-po-tragedii/"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "",
+      "text": "Rada bezpečnosti OSN se znovu pokusí doporučit dočasného generálního tajemníka, protože mandát Antónia Guterrese končí 31. prosince a na nástupci se stálí členové neshodnou; favoritkou na prozatímní funkci je Catherine Pollardová z Guyany.",
+      "zdroj": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know"
     },
     {
       "rubrika": "ekonomika",
