@@ -1,0 +1,100 @@
+{
+ "datum": "2026-12-21",
+ "predmet": "Vláda projedná pohonné hmoty, Třinec hraje předehrávku s Plzní",
+ "uvod": "Podle tvrzení ruských ozbrojených sil zaútočila Ukrajina na Moskvu mimo jiné balistickými raketami.",
+ "domaci": [
+  "16:00 – Premiér Andrej Babiš na koaliční radě představí partnerům z SPD a Motoristů svůj pozměňovací návrh k zákonu o zrušení poplatků pro Českou televizi a Český rozhlas.",
+  "16:30 – Tři roky od střelby na Filozofické fakultě UK připomene tichý pietní akt u památníku na náměstí Jana Palacha; od 15:00 se v kostele U Salvátora koná benefiční koncert „3. rok poté“ a pietní místo je otevřené i před filozofickou fakultou v Hradci Králové.",
+  "18:00 – Studenti HAMU uvedou v Sále Bohuslava Martinů na Malostranském náměstí v Praze Českou mši vánoční Jakuba Jana Ryby pod taktovkou Michaela Housy.",
+  "Vláda se sejde k poslední letošní schůzi. Rozhodne o případném prodloužení maximálních cen pohonných hmot a úlevy na spotřební dani z nafty, projedná dohru kyberútoku na systémy ministerstva vnitra, velkou novelu katastrálního zákona, zvýšení služebního příjmu vojáků o 1300 korun i nákup letounu L-410 NG pro přepravu ústavních činitelů.",
+  "Ve všech pěti nemocnicích Pardubického kraje začíná kvůli chřipce, covidu a dalším respiračním infekcím plošný zákaz návštěv; výjimky povolí jen ošetřující lékař, například u dětí, porodů nebo umírajících.",
+  "Cestující mezi Plzní a Domažlicemi musí u pěti spojů Leo Expressu počítat s náhradními autobusy, protože německý dopravce Länderbahn od dneška kvůli technickému stavu nepřebírá vozy Leo Expressu na území Německa.",
+  "Vojtěch Dyk vystoupí v pražském O2 universu s vánočním koncertem Dyk sou Vánoce, doprovodí ho Janáčkova filharmonie Ostrava a hostem bude Celinde Schoenmaker.",
+  "Operátor SledováníTV odemyká všem zákazníkům bez příplatku 23 placených stanic, mimo jiné sportovní a filmové kanály, a to až do 4. ledna."
+ ],
+ "zahranici": [
+  "Rada bezpečnosti OSN se znovu pokusí doporučit dočasného generálního tajemníka, protože mandát Antónia Guterrese končí 31. prosince a na nástupci se stálí členové neshodnou; favoritkou na prozatímní funkci je Catherine Pollardová z Guyany."
+ ],
+ "ekonomika": [
+  "Český statistický úřad zveřejní listopadové indexy cen průmyslových výrobců a vydá letošní statistické ročenky všech 14 krajů.",
+  "Čínská centrální banka oznámí prosincové základní úrokové sazby z úvěrů (LPR); trh čeká, že jednoletou ponechá na 3 % a pětiletou na 3,5 %.",
+  "Na trzích začíná zkrácený sváteční týden; dnes vystoupí hlavní ekonom ECB Philip Lane, klíčová americká data o inflaci PCE a HDP přijdou ve středu."
+ ],
+ "technologie": [
+  "22:00 – SpaceX po nedělním odkladu znovu zkusí vypustit Starship při 16. letu; poprvé chce na rampě zachytit nosič Super Heavy i horní stupeň a vynést 24 družic Starlink nové generace."
+ ],
+ "sport": [
+  "03:00 – V noci na úterý se v NHL utkají Utah s brankářem Karlem Vejmelkou a Vancouver s obráncem Filipem Hronkem.",
+  "17:45 – Světový pohár ve sjezdovém lyžování pokračuje nočním slalomem mužů v Alta Badii; druhé kolo začne ve 21:00."
+ ],
+ "pocasi": "V Česku bude převážně zataženo s občasným deštěm nebo přeháňkami. Denní teploty se budou pohybovat od 0 do 14 stupňů Celsia.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 6,
+   "srazky_pravdepodobnost": 38,
+   "vitr_max_kmh": 7,
+   "vychod": "07:58",
+   "zapad": "16:02"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 10,
+   "srazky_pravdepodobnost": 55,
+   "vitr_max_kmh": 9,
+   "vychod": "07:45",
+   "zapad": "15:57"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "přeháňky",
+   "min": 7,
+   "max": 14,
+   "srazky_pravdepodobnost": 90,
+   "vitr_max_kmh": 14,
+   "vychod": "07:41",
+   "zapad": "15:48"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "přeháňky",
+   "min": 2,
+   "max": 5,
+   "srazky_pravdepodobnost": 43,
+   "vitr_max_kmh": 7,
+   "vychod": "08:01",
+   "zapad": "16:08"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "slabý déšť",
+   "min": 0,
+   "max": 5,
+   "srazky_pravdepodobnost": 20,
+   "vitr_max_kmh": 5,
+   "vychod": "07:53",
+   "zapad": "16:07"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 6,
+   "srazky_pravdepodobnost": 58,
+   "vitr_max_kmh": 12,
+   "vychod": "07:53",
+   "zapad": "15:56"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Natálie",
+  "dny": [
+   "Zimní slunovrat – začíná astronomická zima",
+   "Tři roky od střelby na Filozofické fakultě UK"
+  ]
+ }
+}
