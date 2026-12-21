@@ -21,8 +21,10 @@ ODESILATEL = {"name": "Dobré ráno, Česko", "email": "rano@novinarna.cz"}
 
 def main():
     rezim = os.environ.get("REZIM", "test")
-    list_id = int(os.environ.get("BREVO_LIST_ID", "3") if rezim == "ostry"
-                  else os.environ.get("BREVO_TEST_LIST_ID", "2"))
+    test_list = int(os.environ.get("BREVO_TEST_LIST_ID", "2"))
+    # V ostrém režimu jde vydání odběratelům i editorovi (testovací seznam); Brevo duplicity sloučí.
+    list_ids = [int(os.environ.get("BREVO_LIST_ID", "3")), test_list] if rezim == "ostry" else [test_list]
+    list_id = ",".join(map(str, list_ids))
     v = json.loads((ROOT / "build/vydani.json").read_text(encoding="utf-8"))
     html = (ROOT / "build/email.html").read_text(encoding="utf-8")
     hlavicky = {"api-key": os.environ["BREVO_API_KEY"], "accept": "application/json",
@@ -39,7 +41,7 @@ def main():
         "subject": predmet,
         "sender": ODESILATEL,
         "htmlContent": html,
-        "recipients": {"listIds": [list_id]},
+        "recipients": {"listIds": list_ids},
         "inlineImageActivation": False,
     }
     naplanovat = ted < odeslat_v - dt.timedelta(minutes=3)
