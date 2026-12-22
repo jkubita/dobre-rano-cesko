@@ -1,0 +1,95 @@
+{
+ "datum": "2026-12-22",
+ "predmet": "Kongres omezil vývoz AI čipů, SpaceX zachytila nosič Starship",
+ "uvod": "Americký Kongres schválil přísná omezení na vývoz čipů pro umělou inteligenci do Číny v reakci na skandál společnosti Nvidia. Rada bezpečnosti OSN doporučila guyanskou diplomatku Catherine Pollardovou na post dočasné generální tajemnice organizace. Společnost SpaceX při testovacím letu lodi Starship úspěšně zachytila vracející se nosič Super Heavy mechanickými rameny. Americký soud uznal bělošského střelce, jenž v supermarketu zabil deset lidí, vinným ze zločinů z rasové nenávisti.",
+ "domaci": [
+  "16:00 – Symfonický orchestr FOK uvede ve Smetanově síni Obecního domu Rybovu mši v pojetí Matěje Formana a Divadla bratří Formanů „Kouzelná Rybovka“; druhé představení začíná v 19:30.",
+  "Řidiči by se měli dočkat dalšího úseku dálnice D35: 7,6 kilometru mezi Džbánovem u Vysokého Mýta a Litomyšlí se podle ŘSD otevře, pokud nenastanou komplikace; viadukt přes Končinský potok zatím pojede jen v jednom pruhu. Ve stejný den má začít i stavba posledního chybějícího úseku Svitavy–Mohelnice.",
+  "Pro školáky je to poslední školní den roku; vánoční prázdniny začínají ve středu a potrvají do neděle 3. ledna, vyučování se vrací v pondělí 4. ledna.",
+  "Ústavní soud vyhlásí rozhodnutí o stížnosti Tomáše Jiřikovského, hlavního aktéra bitcoinové kauzy, proti dřívějšímu přemístění z brněnské vazební věznice do Prahy."
+ ],
+ "zahranici": [
+  "Nový izraelský premiér Gadi Eisenkot se odpoledne amerického času sejde s prezidentem Donaldem Trumpem v jeho sídle Mar-a-Lago na Floridě; jde o jejich první setkání od nástupu Eisenkotovy vlády."
+ ],
+ "ekonomika": [
+  "08:00 – Britský statistický úřad zveřejní finální odhad HDP za třetí čtvrtletí (čeká se růst o 0,7 procenta) a údaje o listopadovém schodku veřejných financí.",
+  "Maximální ceny paliv opět rostou: litr benzinu smí stát nejvýš 38,97 Kč (o 24 haléřů víc než v pondělí), nafta 40,60 Kč (plus 30 haléřů). Vláda v pondělí rozhodla, že regulace cen i snížená daň z nafty skončí 31. prosince.",
+  "V USA vyjde prosincový index spotřebitelské důvěry Conference Board; analytici očekávají další zlepšení nálady.",
+  "Výsledky za čtvrtletí zveřejní mzdová a personální firma Paychex (před otevřením Wall Street) a stavební společnost KB Home (po uzavření trhu, konferenční hovor ve 23:00 našeho času)."
+ ],
+ "technologie": [
+  "21:16 – SpaceX má z kalifornské základny Vandenberg vynést raketou Falcon 9 další várku družic Starlink."
+ ],
+ "sport": [
+  "13:30 – Mistrovství světa v šipkách v londýnské Alexandra Palace pokračuje; ve večerním bloku od 20:00 nastoupí mimo jiné Gary Anderson proti Michaelu Smithovi a Raymond van Barneveld proti Dirku van Duijvenbodemu.",
+  "17:30 – Hokejová extraliga pokračuje 29. kolem: České Budějovice–Olomouc a Vítkovice–Litvínov (17:30), Liberec–Kladno, Brno–Hradec Králové a vedoucí Pardubice–Karlovy Vary (18:00), Sparta–Mladá Boleslav (18:30).",
+  "V NHL se v noci na středu hraje 11 zápasů, od 1:00 našeho času mimo jiné Boston s Davidem Pastrňákem na ledě New York Islanders a Vegas s Tomášem Hertlem v Anaheimu (3:30)."
+ ],
+ "pocasi": "V úterý bude převážně oblačno až zataženo s dešťovými přeháňkami nebo slabým deštěm. Denní teploty se budou pohybovat v rozmezí 1 až 8 °C.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "přeháňky",
+   "min": 3,
+   "max": 4,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 6,
+   "vychod": "07:58",
+   "zapad": "16:02"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "přeháňky",
+   "min": 5,
+   "max": 8,
+   "srazky_pravdepodobnost": 13,
+   "vitr_max_kmh": 11,
+   "vychod": "07:46",
+   "zapad": "15:58"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "slabý déšť",
+   "min": 5,
+   "max": 7,
+   "srazky_pravdepodobnost": 88,
+   "vitr_max_kmh": 10,
+   "vychod": "07:42",
+   "zapad": "15:48"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "přeháňky",
+   "min": 2,
+   "max": 4,
+   "srazky_pravdepodobnost": 15,
+   "vitr_max_kmh": 7,
+   "vychod": "08:01",
+   "zapad": "16:08"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "přeháňky",
+   "min": 1,
+   "max": 3,
+   "srazky_pravdepodobnost": 28,
+   "vitr_max_kmh": 7,
+   "vychod": "07:53",
+   "zapad": "16:07"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "slabé mrholení",
+   "min": 3,
+   "max": 5,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 9,
+   "vychod": "07:54",
+   "zapad": "15:56"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Šimon",
+  "dny": []
+ }
+}
