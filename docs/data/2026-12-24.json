@@ -1,0 +1,97 @@
+{
+ "datum": "2026-12-24",
+ "predmet": "Dnes je Štědrý den: obchody zavírají v poledne, na Ukrajině platí příměří",
+ "uvod": "Mezi Ruskem a Ukrajinou začalo 48hodinové vánoční příměří. Spojené státy a Čína se dohodly na šestiměsíčním prodloužení obchodního příměří. Valné shromáždění OSN schválilo jmenování guyanské diplomatky Catherine Pollardové prozatímní generální tajemnicí od prvního ledna. Ve věku šestadevadesáti let zemřel herec a režisér Clint Eastwood.",
+ "domaci": [
+  "12:00 – Obchody nad 200 metrů čtverečních musí na Štědrý den v poledne zavřít. Výjimku mají čerpací stanice, lékárny a prodejny na letištích a nádražích.",
+  "15:00 – Lidé, kteří by byli na Štědrý večer sami, mohou přijít na bezplatnou sváteční večeři, kterou v pražském Westfieldu Chodov pořádá Klub svobodných matek; potrvá do 18 hodin.",
+  "18:00 – Pražská MHD přejde v podvečer na sobotní řád a denní tramvaje s autobusy ukončí provoz kolem osmé hodiny večer. Metro pojede ve dvacetiminutových intervalech, poslední spoje z konečných kolem 23:45.",
+  "18:00 – České dráhy začnou v téže době výrazně omezovat regionální spoje a dálkové vlaky. Poslední rychlík z Prahy do Plzně odjede v 18:35, do Českých Budějovic ve 20:30.",
+  "19:00 – Česká televize uvede na Štědrý večer premiéru nové pohádky Krakonoš a básník režiséra Petera Bebjaka s Davidem Švehlíkem v roli Krakonoše. Na ČT2 bude mít premiéru pohádka ve znakovém jazyce Poslední sudička.",
+  "21:00 – Na Staroměstském náměstí zazní pod širým nebem Rybova Česká mše vánoční v podání sboru Vox Pragae a orchestru Praga Sinfonietta, vstup je zdarma.",
+  "24:00 – Půlnoční mši ve svatovítské katedrále slouží pražský arcibiskup Stanislav Přibyl, katedrála se otevře ve 23:30. V kostele Nejsvětějšího Salvátora slouží půlnoční Tomáš Halík, bohoslužby budou i v dalších katedrálách v Brně, Ostravě, Olomouci či Plzni.",
+  "V Praze bude dopoledne a odpoledne otevřena řada památek a zahrad: zoo do 14 hodin, kdy děti do 15 let zaplatí symbolickou korunu, venkovní botanická zahrada, věž Staroměstské radnice, Petřínská rozhledna či Loreta. Národní muzeum a Národní galerie mají zavřeno.",
+  "Skauti rozdávají Betlémské světlo posledním dnem na místních výdejních místech po celé zemi, jejich seznam je na webu betlemskesvetlo.cz."
+ ],
+ "zahranici": [
+  "22:00 – Papež Lev XIV. slouží ve svatopetrské bazilice ve Vatikánu mši ze Slavnosti Narození Páně.",
+  "Na Ukrajině začala vyhlášená vánoční pauza v bojích, která má platit 48 hodin do prvních minut 26. prosince. Rusko podmiňuje klid zbraní tím, že útoky zastaví i Kyjev; Ukrajina žádá nepřerušené příměří až do 8. ledna.",
+  "Severoamerické velitelství protivzdušné obrany NORAD už po jednasedmdesáté sleduje na webu a po telefonu cestu Santa Clause kolem světa."
+ ],
+ "ekonomika": [
+  "19:00 – Americké burzy NYSE a Nasdaq ukončí dnešní obchodování v zkráceném režimu v devatenáct hodin našeho času, dluhopisový trh o hodinu později; v pátek budou zavřené. Pražská burza a některé evropské trhy, jako německá Xetra a burza v Miláně, zůstávají zcela uzavřeny, Londýn a Euronext obchodují do poledne."
+ ],
+ "technologie": [],
+ "sport": [
+  "Zámořská NHL má vánoční přestávku, od dneška do soboty se nehraje."
+ ],
+ "pocasi": "Na Štědrý den bude na území celé republiky převážně zataženo s přeháňkami nebo slabým deštěm. Denní teploty vystoupí na pět až devět stupňů Celsia a na západě Čech bude dopoledne foukat silnější vítr.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "přeháňky",
+   "min": 4,
+   "max": 8,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 21,
+   "vychod": "07:59",
+   "zapad": "16:03"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 7,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 10,
+   "vychod": "07:47",
+   "zapad": "15:59"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 5,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 19,
+   "vychod": "07:43",
+   "zapad": "15:49"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "přeháňky",
+   "min": 4,
+   "max": 9,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 21,
+   "vychod": "08:02",
+   "zapad": "16:09"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 8,
+   "srazky_pravdepodobnost": 90,
+   "vitr_max_kmh": 21,
+   "vychod": "07:54",
+   "zapad": "16:08"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "přeháňky",
+   "min": 4,
+   "max": 8,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 20,
+   "vychod": "07:54",
+   "zapad": "15:57"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Adam a Eva",
+  "dny": [
+   "Štědrý den"
+  ]
+ }
+}
