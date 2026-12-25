@@ -1,0 +1,96 @@
+{
+ "datum": "2026-12-25",
+ "predmet": "Vánoční příměří na Ukrajině drží, Trump nevyloučil zásah na Kubě",
+ "uvod": "Papež Lev XIV. odsloužil ve Vatikánu štědrovečerní mši a vyzval k celosvětovému míru. Dvoudenní vánoční příměří mezi Ruskem a Ukrajinou se v zásadě dodržuje. Americký prezident Donald Trump nevyloučil vojenskou akci proti Kubě, Havana pohrozila tvrdou odpovědí. V Libyi po dvanácti letech znovu otevřeli mezinárodní letiště v Tripolisu. Pásmo bouří na východě Spojených států způsobilo záplavy a rozsáhlé rušení letů.",
+ "domaci": [
+  "19:30 – V brněnské katedrále na Petrově zazní večer Česká mše vánoční Jakuba Jana Ryby.",
+  "20:10 – Sváteční večer v televizi: ČT1 uvede pohádku Anděl Páně 2, Nova film Největší dar a Prima komedii Sám doma 2. Přes den vysílají stanice klasické české pohádky, HBO od 9 hodin pustí první dva díly nového seriálu Harry Potter.",
+  "Na Boží hod i na Štěpána mají obchody s prodejní plochou nad 200 metrů čtverečních celý den zavřeno. Otevřeno smějí mít čerpací stanice, lékárny a prodejny na letištích a nádražích, dodržování hlídá obchodní inspekce.",
+  "V Praze bude na Boží hod otevřena řada míst: zoo a venkovní botanická zahrada od 9 do 16 hodin, Národní muzeum od 10 do 18 hodin a Pražským hradem provede zdarma Vánoční putování. Národní galerie má zavřeno."
+ ],
+ "zahranici": [
+  "12:00 – Papež Lev XIV. pronese z lodžie Svatopetrské baziliky vánoční poselství a udělí požehnání Urbi et orbi. Předtím v 10 hodin slouží v bazilice slavnostní mši.",
+  "16:00 – Britský král Karel III. promluví v tradičním předtočeném vánočním poselství, které vysílá BBC, ITV i Sky."
+ ],
+ "ekonomika": [
+  "Pražská burza má kvůli svátku zavřeno, stejně jako na Štědrý den. Svátek drží i většina hlavních světových trhů."
+ ],
+ "technologie": [
+  "Uplyne pět let od startu Vesmírného dalekohledu Jamese Webba, který na Boží hod 2021 vynesla raketa Ariane 5 z Francouzské Guyany."
+ ],
+ "sport": [
+  "18:00 – Basketbalová NBA nabídne tradiční vánoční program s pěti zápasy, začíná repríza loňského finále San Antonio – New York. Dále hrají Boston s Miami, Lakers s Philadelphií, Minnesota s Oklahomou a Golden State s Denverem (v noci do 4:30).",
+  "V americké NFL se hraje na Boží hod, na programu je mimo jiné souboj Seattlu s Los Angeles Rams.",
+  "V jihokorejském Inčchonu začíná exhibiční turnaj šesti nejlepších tenistek The Six, ve čtvrtfinále se utkají Sabalenková s Ósakaovou a Šwiateková s Paoliniovou. Rybakinová a Andrejevová mají volno do semifinále."
+ ],
+ "pocasi": "Na Boží hod bude většinou zataženo s občasným deštěm na většině území. Nejvyšší denní teploty vystoupají na 6 až 8 °C, ranní minima klesnou na 0 až 7 °C.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "slabý déšť",
+   "min": 6,
+   "max": 8,
+   "srazky_pravdepodobnost": 75,
+   "vitr_max_kmh": 7,
+   "vychod": "08:00",
+   "zapad": "16:04"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "zataženo",
+   "min": 0,
+   "max": 8,
+   "srazky_pravdepodobnost": 3,
+   "vitr_max_kmh": 12,
+   "vychod": "07:47",
+   "zapad": "15:59"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 6,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 11,
+   "vychod": "07:43",
+   "zapad": "15:50"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "slabý déšť",
+   "min": 7,
+   "max": 8,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 7,
+   "vychod": "08:02",
+   "zapad": "16:10"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 6,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 8,
+   "vychod": "07:55",
+   "zapad": "16:09"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 7,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 10,
+   "vychod": "07:55",
+   "zapad": "15:58"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Boží hod vánoční",
+  "dny": [
+   "Boží hod vánoční (1. svátek vánoční) – státní svátek",
+   "Před 35 lety odstoupil Michail Gorbačov z funkce prezidenta SSSR"
+  ]
+ }
+}
