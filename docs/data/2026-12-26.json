@@ -1,0 +1,94 @@
+{
+ "datum": "2026-12-26",
+ "predmet": "Noční údery na Kyjev a večerní projev premiéra",
+ "uvod": "Ruské útoky po skončení vánočního příměří zasáhly Kyjev, zranily nejméně jedenáct lidí a odřízly východní část města od dodávek vody. Sesuvy půdy způsobené přívalovými dešti v ekvádorské provincii Esmeraldas usmrtily nejméně sedmnáct lidí. Při výbuchu v nelegálním uhelném dole v indickém státě Meghálaj zahynulo nejméně osm dělníků.",
+ "domaci": [
+  "10:00 – Turisté se v Jizerských horách sejdou na 29. ročníku setkání Na Štěpána na Štěpánku u rozhledny Štěpánka v Kořenově, pěšky nebo při dostatku sněhu na běžkách.",
+  "11:00 – U Slovanského ostrova v Praze se koná 80. ročník Memoriálu Alfreda Nikodéma, nejstaršího otužileckého závodu v Česku. Plavci poplavou ve Vltavě tratě 100, 300 a 750 metrů ke Střeleckému ostrovu a zpět.",
+  "13:00 – Valašské muzeum v přírodě v Rožnově pod Radhoštěm zve na Štěpánskou koledu: v kostele svaté Anny v Dřevěném městečku vystoupí ve 13 a v 15 hodin soubor Mezříčan.",
+  "16:30 – Ve velehradské bazilice zazní tradiční Svatoštěpánský koncert, který pořádá místní farnost s obcí.",
+  "20:05 – Sváteční večer v televizi: ČT1 uvede pohádku O vánoční hvězdě, Nova Čertovu nevěstu, Prima S čerty nejsou žerty a TV Seznam film Tři veteráni.",
+  "Na svatého Štěpána mají obchody s prodejní plochou nad 200 metrů čtverečních ze zákona zavřeno, otevřeno smějí mít lékárny, čerpací stanice a prodejny na letištích a nádražích. Online supermarkety Rohlík.cz a Košík.cz po sváteční přestávce znovu doručují.",
+  "Praha nabízí o svátcích řadu akcí: Vánoční putování Pražským hradem, výstavy betlémů, vánoční výstavu v Botanické zahradě Přírodovědecké fakulty UK a kluziště na Václavském náměstí. Rybovu Českou mši vánoční uvede ve 14 hodin Divadlo Hybernia.",
+  "Premiér Andrej Babiš vystoupí večer v televizním vysílání s tradičním vánočním projevem."
+ ],
+ "zahranici": [],
+ "ekonomika": [],
+ "technologie": [],
+ "sport": [
+  "13:30 – Anglická Premier League hraje tradiční Boxing Day se sedmi zápasy. Den otevře Aston Villa s Leedsem, večer hraje Hull s Liverpoolem (18:30) a vrcholem je duel Newcastle – Manchester City od 21 hodin.",
+  "15:10 – V Davosu začíná 98. ročník Spenglerova poháru, úvodní den nabídne zápasy SCL Tigers – Adler Mannheim a Frölunda – U.S. Collegiate Selects (20:15). Turnaj vyvrcholí 31. prosince.",
+  "19:00 – Hokejoví junioři vstoupí do mistrovství světa do 20 let v Kanadě zápasem skupiny B proti Norsku v Edmontonu. Turnaj potrvá do 5. ledna.",
+  "Hokejová Tipsport extraliga pokračuje kompletním 30. kolem se sedmi zápasy, vedoucí Pardubice se představí na ledě Mladé Boleslavi."
+ ],
+ "pocasi": "V Česku bude převážně zataženo, v Čechách se místy objeví mlhy nebo slabý déšť. Denní teploty dosáhnou 2 až 10 °C a povane jen mírný vítr.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "zataženo",
+   "min": 6,
+   "max": 10,
+   "srazky_pravdepodobnost": 23,
+   "vitr_max_kmh": 6,
+   "vychod": "08:00",
+   "zapad": "16:05"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "zataženo",
+   "min": 2,
+   "max": 6,
+   "srazky_pravdepodobnost": 3,
+   "vitr_max_kmh": 5,
+   "vychod": "07:47",
+   "zapad": "16:00"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "zataženo",
+   "min": 2,
+   "max": 4,
+   "srazky_pravdepodobnost": 0,
+   "vitr_max_kmh": 7,
+   "vychod": "07:43",
+   "zapad": "15:51"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "mlha",
+   "min": 7,
+   "max": 10,
+   "srazky_pravdepodobnost": 40,
+   "vitr_max_kmh": 10,
+   "vychod": "08:03",
+   "zapad": "16:11"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "slabý déšť",
+   "min": 5,
+   "max": 9,
+   "srazky_pravdepodobnost": 80,
+   "vitr_max_kmh": 8,
+   "vychod": "07:55",
+   "zapad": "16:10"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 6,
+   "srazky_pravdepodobnost": 8,
+   "vitr_max_kmh": 4,
+   "vychod": "07:55",
+   "zapad": "15:59"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Štěpán",
+  "dny": [
+   "Svátek svatého Štěpána (2. svátek vánoční) – státní svátek",
+   "Před 35 lety se formálně rozpadl Sovětský svaz"
+  ]
+ }
+}
