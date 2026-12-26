@@ -1,0 +1,18 @@
+{
+  "datum": "2026-12-26",
+  "sestaveno": "2026-12-26T04:55:00+01:00",
+  "kalendar": {"svatek": "Štěpán", "dny": ["Svátek svatého Štěpána (2. svátek vánoční) – státní svátek", "Před 35 lety se formálně rozpadl Sovětský svaz"]},
+  "udalosti": [
+    {"rubrika": "domaci", "cas": "", "text": "Na svatého Štěpána mají obchody s prodejní plochou nad 200 metrů čtverečních ze zákona zavřeno, otevřeno smějí mít lékárny, čerpací stanice a prodejny na letištích a nádražích. Online supermarkety Rohlík.cz a Košík.cz po sváteční přestávce znovu doručují.", "zdroj": "https://www.ceskenoviny.cz/zpravy/2919177"},
+    {"rubrika": "domaci", "cas": "11:00", "text": "U Slovanského ostrova v Praze se koná 80. ročník Memoriálu Alfreda Nikodéma, nejstaršího otužileckého závodu v Česku. Plavci poplavou ve Vltavě tratě 100, 300 a 750 metrů ke Střeleckému ostrovu a zpět.", "zdroj": "https://www.kudyznudy.cz/aktuality/praha-si-pripomina-90-let-od-prvni-otuzilecke-plav"},
+    {"rubrika": "domaci", "cas": "16:30", "text": "Ve velehradské bazilice zazní tradiční Svatoštěpánský koncert, který pořádá místní farnost s obcí.", "zdroj": "https://www.kudyznudy.cz/akce/svatostepansky-koncert-hradistanu"},
+    {"rubrika": "domaci", "cas": "13:00", "text": "Valašské muzeum v přírodě v Rožnově pod Radhoštěm zve na Štěpánskou koledu: v kostele svaté Anny v Dřevěném městečku vystoupí ve 13 a v 15 hodin soubor Mezříčan.", "zdroj": "https://www.kudyznudy.cz/akce/stepanska-koleda"},
+    {"rubrika": "domaci", "cas": "10:00", "text": "Turisté se v Jizerských horách sejdou na 29. ročníku setkání Na Štěpána na Štěpánku u rozhledny Štěpánka v Kořenově, pěšky nebo při dostatku sněhu na běžkách.", "zdroj": "https://www.kudyznudy.cz/akce/novorocni-vystup-na-stepanku"},
+    {"rubrika": "domaci", "cas": "", "text": "Na horách se přes oblevu lyžuje hlavně v Krkonoších, Orlických a Jizerských horách, na Klínovci, Šumavě a v Jeseníkách. Na Štěpána nově zahajuje Bukovská hora a po přestávce se má otevřít i Šibeniční vrch v Mnichovicích, Beskydy jsou převážně zavřené.", "zdroj": "https://www.ceskenoviny.cz/zpravy/2918948"},
+    {"rubrika": "domaci", "cas": "", "text": "Praha nabízí o svátcích řadu akcí: Vánoční putování Pražským hradem, výstavy betlémů, vánoční výstavu v Botanické zahradě Přírodovědecké fakulty UK a kluziště na Václavském náměstí. Rybovu Českou mši vánoční uvede ve 14 hodin Divadlo Hybernia.", "zdroj": "https://prague.eu/cs/vanocni-akce/"},
+    {"rubrika": "domaci", "cas": "20:05", "text": "Sváteční večer v televizi: ČT1 uvede pohádku O vánoční hvězdě, Nova Čertovu nevěstu, Prima S čerty nejsou žerty a TV Seznam film Tři veteráni.", "zdroj": "https://www.seznamzpravy.cz/clanek/magazin-vanoce-2026-program-tv-320973"},
+    {"rubrika": "sport", "cas": "19:00", "text": "Hokejoví junioři vstoupí do mistrovství světa do 20 let v Kanadě zápasem skupiny B proti Norsku v Edmontonu. Turnaj potrvá do 5. ledna.", "zdroj": "https://www.seznamzpravy.cz/clanek/sport-hokej-ms-v-hokeji-2027-u20-program-vysledky-321952"},
+    {"rubrika": "sport", "cas": "15:10", "text": "V Davosu začíná 98. ročník Spenglerova poháru, úvodní den nabídne zápasy SCL Tigers – Adler Mannheim a Frölunda – U.S. Collegiate Selects (20:15). Turnaj vyvrcholí 31. prosince.", "zdroj": "https://www.tio.ch/sport/hockey/1930255/coppa-spengler-svelati-gironi-e-calendario-della-98-edizione"},
+    {"rubrika": "sport", "cas": "13:30", "text": "Anglická Premier League hraje tradiční Boxing Day se sedmi zápasy. Den otevře Aston Villa s Leedsem, večer hraje Hull s Liverpoolem (18:30) a vrcholem je duel Newcastle – Manchester City od 21 hodin.", "zdroj": "https://www.premierleague.com/en/news/4713230"}
+  ]
+}
