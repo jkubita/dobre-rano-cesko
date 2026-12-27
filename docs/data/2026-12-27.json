@@ -1,0 +1,96 @@
+{
+ "datum": "2026-12-27",
+ "predmet": "Český ráj ztrácí UNESCO, v Tel Avivu propukly střety",
+ "uvod": "Izraelská armáda provedla letecký úder zacílený na nejvyššího vojenského velitele hnutí Hizballáh. V Bejrútu byly zrušeny všechny lety kvůli blokádě příjezdových cest stoupenci Hizballáhu. V Tel Avivu se desítky lidí zranily při nočních střetech demonstrantů s policií. Geopark Český ráj ztratil od Nového roku značku UNESCO kvůli prodeji drahých kamenů. Při tlačenici na stadionu v kamerunském Yaoundé zemřelo před koncertem několik lidí.",
+ "domaci": [
+  "10:00 – Vánoční trh na Staroměstském náměstí v Praze pokračuje i po svátcích, otevřeno má do 22 hodin a od 16:30 se opakuje světelná show na vánočním stromě s hudbou z Tří oříšků pro Popelku.",
+  "10:00 – V Císařské konírně Pražského hradu je mezi svátky od 10 do 18 hodin zdarma přístupný Labyrint bratří Formanů.",
+  "14:00 – Na Vysočině se zpívá u jesliček: povánoční setkání s koledami v Golčově Jeníkově a večer koledy při svíčkách v poutním kostele na Křemešníku u Pelhřimova.",
+  "17:00 – U baziliky svatého Prokopa v Třebíči se koná desátý, jubilejní živý betlém s průvodem Svaté rodiny, tří králů na koních a velbloudovi a s Rybovou mší v podání souboru Musica animata.",
+  "17:00 – Botanická zahrada v pražské Troji večer od 17 do 21 hodin rozsvítí světelnou instalaci Křišťálová zahrada.",
+  "17:00 – V olomouckém chrámu svatého Mořice zahraje vánoční varhanní program hlavní varhaník a regenschori Jiří Stodůlka; zoo na Svatém Kopečku nabízí večerní komentované procházky sváteční zahradou.",
+  "17:00 – Ve Vodňanech zazní v kostele Narození Panny Marie Česká mše vánoční s Píseckým komorním orchestrem a sborem Sonitus.",
+  "20:00 – V pražském Jazz Docku vystoupí slovenská jazzová legenda Laco Deczi se skupinou New York Celula.",
+  "Začíná čtyřdenní Noc betlémů, během níž až do středy zpřístupní jesličky kostely, muzea i soukromníci na zhruba třicítce míst v Česku a na Slovensku. V neděli se otevírá mimo jiné Heřmanův Městec, Hornické muzeum v Příbrami či Břevnovský klášter, kde je od 17 do 21 hodin k vidění téměř stovka současných betlémů."
+ ],
+ "zahranici": [
+  "Srbové volí nového prezidenta poté, co Aleksandar Vučić v září rezignoval. Favority jsou kandidát Studentské listy Radomir Saičić a socialista Ivica Dačić, Vučićova SNS volby bojkotuje; volební místnosti se zavírají ve 20 hodin, případné druhé kolo je naplánováno na 10. ledna."
+ ],
+ "ekonomika": [],
+ "technologie": [],
+ "sport": [
+  "15:00 – Anglická Premier League uzavře sváteční kolo třemi zápasy: Coventry – Chelsea, od 17:30 Manchester United – Nottingham a od 20:00 Crystal Palace – Arsenal.",
+  "15:10 – Spenglerův pohár v Davosu pokračuje druhým hracím dnem: odpoledne nastoupí Ilves Tampere, večer od 20:15 domácí HC Davos.",
+  "19:00 – Čeští hokejisté do 20 let na mistrovství světa v Edmontonu po úvodní výhře 8:3 nad Norskem změří síly s Lotyšskem. Ve 21:30 hrají také Slováci se Švédskem.",
+  "Český šipkař Adam Gawlas nastoupí ve třetím kole mistrovství světa proti Nizozemci Jermainu Wattimenovi."
+ ],
+ "pocasi": "V neděli bude v Česku zataženo se slabým deštěm. Denní teploty vystoupají na 5 až 8 °C, ranní minima klesnou na 1 až 4 °C.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 8,
+   "srazky_pravdepodobnost": 5,
+   "vitr_max_kmh": 13,
+   "vychod": "08:00",
+   "zapad": "16:05"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 7,
+   "srazky_pravdepodobnost": 25,
+   "vitr_max_kmh": 7,
+   "vychod": "07:47",
+   "zapad": "16:01"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 5,
+   "srazky_pravdepodobnost": 85,
+   "vitr_max_kmh": 14,
+   "vychod": "07:44",
+   "zapad": "15:51"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 7,
+   "srazky_pravdepodobnost": 43,
+   "vitr_max_kmh": 13,
+   "vychod": "08:03",
+   "zapad": "16:11"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "slabý déšť",
+   "min": 1,
+   "max": 6,
+   "srazky_pravdepodobnost": 28,
+   "vitr_max_kmh": 8,
+   "vychod": "07:55",
+   "zapad": "16:10"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 7,
+   "srazky_pravdepodobnost": 20,
+   "vitr_max_kmh": 11,
+   "vychod": "07:55",
+   "zapad": "15:59"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Žaneta",
+  "dny": [
+   "Mezinárodní den připravenosti na epidemie"
+  ]
+ }
+}
