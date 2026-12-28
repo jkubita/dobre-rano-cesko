@@ -1,0 +1,22 @@
+{
+  "datum": "2026-12-28",
+  "sestaveno": "2026-12-28T05:10:00+01:00",
+  "kalendar": {"svatek": "Bohumila", "dny": ["Svátek svatých Mláďátek (Den neviňátek)"]},
+  "udalosti": [
+    {"rubrika": "domaci", "cas": "09:30", "text": "Ministr průmyslu a obchodu Karel Havlíček (ANO) na tiskové konferenci představí přejmenování svého resortu na ministerstvo hospodářství a priority a hlavní projekty na rok 2027.", "zdroj": "https://www.ceskenoviny.cz/zpravy/zive-tk-ministra-havlicka-k-prejmenovani-jeho-ministerstva/2919663"},
+    {"rubrika": "domaci", "cas": "", "text": "Pokračuje čtyřdenní Noc betlémů, v pondělí se otevírají jesličky mimo jiné v jevíčské synagoze, v Kněžicích a na zámku Kvasiny, kde od 19 hodin zazní koncert. Betlémy si lze prohlédnout i ve vyšehradské bazilice sv. Petra a Pavla (10–17:45).", "zdroj": "https://www.kudyznudy.cz/akce/noc-betlemu?datum=2026-12-27"},
+    {"rubrika": "domaci", "cas": "", "text": "V pražské zoo začíná třídenní vánoční Nadílka u zvířat, potrvá do středy.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "domaci", "cas": "10:00", "text": "Vánoční trhy na Staroměstském a Václavském náměstí v Praze pokračují i mezi svátky, otevřeno mají do 22 hodin a potrvají až do Tří králů.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "domaci", "cas": "", "text": "Na Pražském hradě je otevřeno Vánoční putování s labyrintem, v Betlémské kapli výstava lidové vánoční zdobnosti; obojí potrvá do 3. ledna.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "domaci", "cas": "19:00", "text": "V pražském Rudolfinu se koná poslední večer prosincového cyklu koncertů Mistři klasické hudby.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "ekonomika", "cas": "", "text": "Ministerstvo financí opět stanoví maximální ceny benzinu a nafty; regulace cen pohonných hmot podle rozhodnutí vlády skončí s koncem roku 31. prosince.", "zdroj": "https://www.ceskenoviny.cz/zpravy/zive-vlada-posoudi-omezeni-cen-pohonnych-hmot-projedna-i-kyberutok-na-mv/2918249"},
+    {"rubrika": "zahranici", "cas": "", "text": "Slovenský premiér Robert Fico se má podle Denníku N a opozičního lídra Michala Šimečky v Moskvě setkat s Vladimirem Putinem; slovenská vláda cestu zatím nepotvrdila.", "zdroj": "https://www.ceskenoviny.cz/zpravy/dennik-n-fico-miri-do-moskvy-v-pondeli-se-ma-setkat-s-putinem/2920022"},
+    {"rubrika": "sport", "cas": "13:30", "text": "Startuje 75. ročník Turné čtyř můstků v Oberstdorfu: poprvé se jede i ženské turné, jehož úvodní závod začíná v 15:15, muži včetně Romana Koudelky absolvují od 17:45 kvalifikaci.", "zdroj": "https://www.vierschanzentournee.com/en/oberstdorf/"},
+    {"rubrika": "sport", "cas": "11:30", "text": "Sjezdaři se v Bormiu na slavné sjezdovce Stelvio utkají ve sjezdu Světového poháru.", "zdroj": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-alpino-bormio-2026-programma-orari-tv-streaming-arriva-la-mitica-stelvio/"},
+    {"rubrika": "sport", "cas": "17:30", "text": "Hokejová extraliga pokračuje kompletním 31. kolem, hlavním zápasem je od 18:00 duel Komety Brno s Pardubicemi, Sparta hostí Karlovy Vary.", "zdroj": "https://www.hokejzpravy.cz/rubriky/hokejovy-kalendar/hokejovy-kalendar-terminy-udalosti-a-zapasu_1209.html"},
+    {"rubrika": "sport", "cas": "21:30", "text": "Na mistrovství světa hokejistů do 20 let v Kanadě mají čeští junioři volno, Slovensko se ve skupině utká s USA. Česko čeká v úterý v 19:00 Švýcarsko.", "zdroj": "https://www.sport.cz/clanek/hokej-u20-ms-2027-program-vysledky-tabulka-cesko-5597257"},
+    {"rubrika": "sport", "cas": "20:00", "text": "Tomáš Hertl s Vegas nastoupí v NHL na ledě Minnesoty v zápase vysílaném v evropském hlavním vysílacím čase.", "zdroj": "https://www.nhl.com/news/vegas-golden-knights-minnesota-wild-game-preview-december-28-2026"},
+    {"rubrika": "sport", "cas": "15:10", "text": "Na Spenglerově poháru v Davosu pokračuje skupinová fáze: od 15:10 nastoupí Ilves Tampere, od 20:15 domácí HC Davos.", "zdroj": "https://www.blick.ch/sport/eishockey/spenglercup/spengler-cup-2026-alles-zum-modus-punktgleichstand-and-klubs/p276k1m"},
+    {"rubrika": "sport", "cas": "13:30", "text": "Mistrovství světa v šipkách v londýnském Alexandra Palace pokračuje třetím kolem, ve večerní části od 20:00 hraje bývalý šampion Luke Humphries.", "zdroj": "https://www.thepinknews.com/2026/12/25/when-does-the-darts-start-again-world-darts-championship-2027-schedule-after-christmas/"}
+  ]
+}
