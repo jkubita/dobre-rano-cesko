@@ -1,0 +1,100 @@
+{
+ "datum": "2026-12-29",
+ "predmet": "Vláda chce dodržet rozpočtový schodek, na Kubě sílí napětí po úderu USA",
+ "uvod": "Vláda hodlá dodržet letošní plánovaný schodek státního rozpočtu ve výši 310 miliard korun. Nad žižkovskou věž se v noci vrátil takzvaný Paprsek míru. Brankář Michal Postava dovedl jako první hvězda zápasu Detroit k výhře nad Buffalem 6:2.",
+ "domaci": [
+  "10:00 – Vánoční trhy na Staroměstském a Václavském náměstí v Praze jsou otevřeny i mezi svátky a potrvají do Tří králů, trhy na Andělu skončí na Silvestra.",
+  "10:00 – Botanická zahrada Univerzity Karlovy v Praze nabízí do konce roku vánoční výstavu, otevřeno je do 16 hodin.",
+  "11:00 – Na pražském Mariánském náměstí pokračuje akce pro rodiny Vánoce s Večerníčkem, otevřeno je do 20 hodin.",
+  "16:00 – Celostátní Noc betlémů pokračuje třetím ze čtyř dnů, betlémy si lze prohlédnout například v kostele sv. Bartoloměje v Heřmanově Městci (16–20 hodin) nebo v Kryštofově Údolí. Velké výstavy betlémů běží také v Letohradě, Příbrami či v pražském Muzeu Karlova mostu.",
+  "20:00 – V pražském O2 universu se koná koncertní show Frank Sinatra & Friends.",
+  "V pražské zoo pokračuje vánoční Nadílka u zvířat, potrvá do středy."
+ ],
+ "zahranici": [
+  "Radu bezpečnosti OSN čeká dopoledne mimořádné zasedání svolané kvůli americkým úderům na Kubu."
+ ],
+ "ekonomika": [
+  "Maximální cena nafty klesne o deset haléřů na 40,82 Kč za litr, strop u benzinu naopak vzroste o tři haléře na 39,20 Kč. Státní regulace cen pohonných hmot skončí s koncem prosince.",
+  "Ve Spojených státech vyjdou údaje o vývoji cen domů a index aktivity ve službách regionálního Fedu v Dallasu; ve středu pak Fed zveřejní zápis z prosincového zasedání."
+ ],
+ "technologie": [],
+ "sport": [
+  "10:00 – Lyžařky pojedou v rakouském Gosau poslední závod Světového poháru v tomto roce, slalom; druhé kolo začne ve 13 hodin.",
+  "11:30 – Sjezdaři v Bormiu zakončí rok v rámci Světového poháru superobřím slalomem na olympijské sjezdovce Stelvio.",
+  "13:30 – Mistrovství světa v šipkách v londýnském Alexandra Palace pokračuje třetím kolem, odpoledne se mimo jiné střetnou Stephen Bunting s Raymondem van Barneveldem, večer od 20:00 hraje Michael van Gerwen s Ryanem Joycem.",
+  "15:10 – Spenglerův pohár v Davosu pokračuje předsemifinálovými zápasy od 15:10 a od 20:15.",
+  "16:30 – Turné čtyř můstků pokračuje závodem mužů v Oberstdorfu, jediný Čech Roman Koudelka se v prvním kole vyřazovacího souboje utká s Piusem Paschkem.",
+  "19:00 – Čeští hokejisté do 20 let se na mistrovství světa v kanadském Edmontonu utkají se Švýcarskem, po výhrách nad Norskem a Lotyšskem usilují o třetí vítězství a lepší pozici před čtvrtfinále.",
+  "20:30 – Anglická Premier League nabídne tři zápasy: Hull s Leeds a Tottenham s Brightonem od 20:30, Everton s Manchesterem City od 21:15.",
+  "V noci na středu se v NHL hraje jedenáct zápasů, mimo jiné Vegas s Tomášem Hertlem proti Chicagu."
+ ],
+ "pocasi": "Počasí bude zatažené až oblačné, ojediněle se objeví slabý déšť. Denní teploty dosáhnou 4 až 9 stupňů Celsia.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "zataženo",
+   "min": 6,
+   "max": 8,
+   "srazky_pravdepodobnost": 13,
+   "vitr_max_kmh": 15,
+   "vychod": "08:01",
+   "zapad": "16:07"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "slabý déšť",
+   "min": 5,
+   "max": 9,
+   "srazky_pravdepodobnost": 13,
+   "vitr_max_kmh": 13,
+   "vychod": "07:48",
+   "zapad": "16:02"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "zataženo",
+   "min": 4,
+   "max": 7,
+   "srazky_pravdepodobnost": 35,
+   "vitr_max_kmh": 15,
+   "vychod": "07:44",
+   "zapad": "15:53"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "slabý déšť",
+   "min": 6,
+   "max": 8,
+   "srazky_pravdepodobnost": 15,
+   "vitr_max_kmh": 16,
+   "vychod": "08:03",
+   "zapad": "16:13"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "zataženo",
+   "min": 4,
+   "max": 8,
+   "srazky_pravdepodobnost": 15,
+   "vitr_max_kmh": 13,
+   "vychod": "07:55",
+   "zapad": "16:12"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "slabý déšť",
+   "min": 5,
+   "max": 8,
+   "srazky_pravdepodobnost": 63,
+   "vitr_max_kmh": 19,
+   "vychod": "07:56",
+   "zapad": "16:01"
+  }
+ ],
+ "kalendar": {
+  "svatek": "David",
+  "dny": [
+   "Před 100 lety zemřel ve švýcarském Montreux pražský rodák, básník Rainer Maria Rilke"
+  ]
+ }
+}
