@@ -1,0 +1,23 @@
+{
+  "datum": "2026-12-29",
+  "sestaveno": "2026-12-29T05:05:00+01:00",
+  "kalendar": {"svatek": "David", "dny": ["Před 100 lety zemřel ve švýcarském Montreux pražský rodák, básník Rainer Maria Rilke"]},
+  "udalosti": [
+    {"rubrika": "domaci", "cas": "16:00", "text": "Celostátní Noc betlémů pokračuje třetím ze čtyř dnů, betlémy si lze prohlédnout například v kostele sv. Bartoloměje v Heřmanově Městci (16–20 hodin) nebo v Kryštofově Údolí. Velké výstavy betlémů běží také v Letohradě, Příbrami či v pražském Muzeu Karlova mostu.", "zdroj": "https://www.kudyznudy.cz/akce/noc-betlemu?datum=2026-12-27"},
+    {"rubrika": "domaci", "cas": "10:00", "text": "Vánoční trhy na Staroměstském a Václavském náměstí v Praze jsou otevřeny i mezi svátky a potrvají do Tří králů, trhy na Andělu skončí na Silvestra.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "domaci", "cas": "", "text": "V pražské zoo pokračuje vánoční Nadílka u zvířat, potrvá do středy.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "domaci", "cas": "11:00", "text": "Na pražském Mariánském náměstí pokračuje akce pro rodiny Vánoce s Večerníčkem, otevřeno je do 20 hodin.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "domaci", "cas": "10:00", "text": "Botanická zahrada Univerzity Karlovy v Praze nabízí do konce roku vánoční výstavu, otevřeno je do 16 hodin.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "domaci", "cas": "20:00", "text": "V pražském O2 universu se koná koncertní show Frank Sinatra & Friends.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "ekonomika", "cas": "", "text": "Maximální cena nafty klesne o deset haléřů na 40,82 Kč za litr, strop u benzinu naopak vzroste o tři haléře na 39,20 Kč. Státní regulace cen pohonných hmot skončí s koncem prosince.", "zdroj": "https://www.ceskenoviny.cz/zpravy/cenovy-strop-na-naftu-o-deset-haleru-klesne-u-benzinu-se-naopak-mirne-zvysi/2920283"},
+    {"rubrika": "ekonomika", "cas": "", "text": "Ve Spojených státech vyjdou údaje o vývoji cen domů a index aktivity ve službách regionálního Fedu v Dallasu; ve středu pak Fed zveřejní zápis z prosincového zasedání.", "zdroj": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"},
+    {"rubrika": "sport", "cas": "19:00", "text": "Čeští hokejisté do 20 let se na mistrovství světa v kanadském Edmontonu utkají se Švýcarskem, po výhrách nad Norskem a Lotyšskem usilují o třetí vítězství a lepší pozici před čtvrtfinále.", "zdroj": "https://www.ceskenoviny.cz/zpravy/hokejiste-budou-na-ms-junioru-usilovat-o-treti-vyhru-proti-svycarsku/2920256"},
+    {"rubrika": "sport", "cas": "16:30", "text": "Turné čtyř můstků pokračuje závodem mužů v Oberstdorfu, jediný Čech Roman Koudelka se v prvním kole vyřazovacího souboje utká s Piusem Paschkem.", "zdroj": "https://www.ceskenoviny.cz/zpravy/koudelka-se-na-turne-kvalifikoval-do-zavodu-v-oberstdorfu-zavod-zen-vyhrala-kvandalova/2919983"},
+    {"rubrika": "sport", "cas": "11:30", "text": "Sjezdaři v Bormiu zakončí rok v rámci Světového poháru superobřím slalomem na olympijské sjezdovce Stelvio.", "zdroj": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-alpino-bormio-2026-programma-orari-tv-streaming-arriva-la-mitica-stelvio/amp/"},
+    {"rubrika": "sport", "cas": "10:00", "text": "Lyžařky pojedou v rakouském Gosau poslední závod Světového poháru v tomto roce, slalom; druhé kolo začne ve 13 hodin.", "zdroj": "https://www.dachstein.at/en/skiweltcup/program-ski-world-cup"},
+    {"rubrika": "sport", "cas": "15:10", "text": "Spenglerův pohár v Davosu pokračuje předsemifinálovými zápasy od 15:10 a od 20:15.", "zdroj": "https://www.blick.ch/sport/eishockey/spenglercup/spengler-cup-2026-alles-zum-modus-punktgleichstand-and-klubs/p276k1m"},
+    {"rubrika": "sport", "cas": "13:30", "text": "Mistrovství světa v šipkách v londýnském Alexandra Palace pokračuje třetím kolem, odpoledne se mimo jiné střetnou Stephen Bunting s Raymondem van Barneveldem, večer od 20:00 hraje Michael van Gerwen s Ryanem Joycem.", "zdroj": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"},
+    {"rubrika": "sport", "cas": "20:30", "text": "Anglická Premier League nabídne tři zápasy: Hull s Leeds a Tottenham s Brightonem od 20:30, Everton s Manchesterem City od 21:15.", "zdroj": "https://www.footballwebpages.co.uk/premier-league/20261229"},
+    {"rubrika": "sport", "cas": "", "text": "V noci na středu se v NHL hraje jedenáct zápasů, mimo jiné Vegas s Tomášem Hertlem proti Chicagu.", "zdroj": "https://www.dailyfaceoff.com/nhl-daily-schedule/2026-12-29"}
+  ]
+}
