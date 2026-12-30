@@ -1,0 +1,22 @@
+{
+  "datum": "2026-12-30",
+  "sestaveno": "2026-12-30T05:02:00+01:00",
+  "kalendar": {"svatek": "David", "dny": []},
+  "udalosti": [
+    {"rubrika": "domaci", "cas": "", "text": "Celostátní Noc betlémů končí posledním večerem, své betlémy otevřou například kostely v Jihlavě, zámek a bazilika sv. Prokopa v Třebíči a muzeum betlémů v Třebechovicích pod Orebem.", "zdroj": "https://www.ceskenoviny.cz/zpravy/noc-betlemu-zpristupni-lidem-jeslicky-na-tricitce-mist-v-cesku-a-na-slovensku/2919885"},
+    {"rubrika": "domaci", "cas": "", "text": "V Praze pokračuje Týden sportu zdarma, zhruba čtyřicet sportovišť nabízí bezplatné plavání, bruslení, lezení či tanec, akce skončí na Silvestra.", "zdroj": "https://www.ceskenoviny.cz/zpravy/2918337"},
+    {"rubrika": "domaci", "cas": "10:00", "text": "Vánoční trhy na Staroměstském a Václavském náměstí jsou otevřeny i mezi svátky a potrvají do Tří králů, trhy na Andělu skončí zítra.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "domaci", "cas": "", "text": "Pražská zoo uzavírá vánoční Nadílku u zvířat, dnes je jejím posledním dnem.", "zdroj": "https://www.prague.eu/cs/akce"},
+    {"rubrika": "domaci", "cas": "18:00", "text": "V Týnském chrámu zazní poslední z letošních vánočních koncertů, v kostele sv. Šimona a Judy od 19 hodin uvedou v rámci Barokních podvečerů Magnificat.", "zdroj": "https://prague.eu/cs/akce/vanocni-koncerty-v-tynskem-chramu/"},
+    {"rubrika": "domaci", "cas": "", "text": "Turisté vyrazí na tradiční předsilvestrovský výstup na Brdo a na pochod Silvestr na Chrudimce k prameni řeky, v Mníšku pod Brdy se s rokem rozloučí předčasným silvestrem s ohňostrojem v 18 hodin.", "zdroj": "https://www.kudyznudy.cz/aktuality/tipy-na-vylety-tam-kde-se-neco-deje-o-vanocnich-s"},
+    {"rubrika": "domaci", "cas": "", "text": "Mezi svátky lákají vánoční programy zoologické zahrady ve Dvoře Králové nad Labem a v Jihlavě i vánoční prohlídky zámků Sychrov a Loučeň či hradu Český Šternberk.", "zdroj": "https://www.kudyznudy.cz/aktuality/tipy-na-vylety-tam-kde-se-neco-deje-o-vanocnich-s"},
+    {"rubrika": "zahranici", "cas": "", "text": "Rusko a Ukrajina si podle ukrajinského vyjednavače Davyda Arachamiji mají vyměnit dalších 700 válečných zajatců. Na přelom roku je zároveň naplánováno druhé ze tří svátečních příměří zprostředkovaných USA.", "zdroj": "https://www.ceskenoviny.cz/zpravy/vymena-dalsich-700-zajatcu-mezi-ruskem-a-ukrajinou-se-uskutecni-30-prosince/2920334"},
+    {"rubrika": "ekonomika", "cas": "", "text": "Ministerstvo financí naposledy stanovilo maximální ceny pohonných hmot: nafta nejvýše za 40,76 Kč a benzin za 39,27 Kč za litr. Regulace cen i snížená spotřební daň z nafty končí s koncem roku.", "zdroj": "https://www.ceskenoviny.cz/zpravy/cenovy-strop-na-naftu-o-sest-haleru-klesne-u-benzinu-se-zvysi/2920283"},
+    {"rubrika": "ekonomika", "cas": "", "text": "Pražská burza má poslední obchodní den roku, na Silvestra se obchodovat nebude.", "zdroj": "https://www.pse.cz/userfiles/related_documents/cs/Kalendar-obchodnich-dnu-2026-Trading-callendar-2026.pdf"},
+    {"rubrika": "sport", "cas": "20:00", "text": "Na MS hokejistů do 20 let v Kanadě hrají Norsko s Lotyšskem a od 23:30 Německo se Slovenskem. Čeští junioři mají po třech výhrách jistotu čtvrtfinále a o silvestrovské půlnoci vyzvou Kanadu.", "zdroj": "https://www.sport.cz/clanek/hokej-u20-ms-2027-program-vysledky-tabulka-cesko-5597257"},
+    {"rubrika": "sport", "cas": "15:10", "text": "Spenglerův pohár v Davosu pokračuje semifinále, druhé začne ve 20:15, finále je na programu na Silvestra.", "zdroj": "https://www.blick.ch/sport/eishockey/spenglercup/spengler-cup-2026-alles-zum-modus-punktgleichstand-and-klubs/p276k1m"},
+    {"rubrika": "sport", "cas": "20:30", "text": "Anglická Premier League nabídne sedm zápasů, mimo jiné Fulham s Arsenalem a Manchester United se Sunderlandem, od 21:15 hraje Aston Villa s Liverpoolem.", "zdroj": "https://www.footballwebpages.co.uk/premier-league/20261230"},
+    {"rubrika": "sport", "cas": "", "text": "Mistrovství světa v šipkách v londýnském Alexandra Palace pokračuje druhým dnem čtvrtého kola.", "zdroj": "https://www.thepinknews.com/2026/12/25/when-does-the-darts-start-again-world-darts-championship-2027-schedule-after-christmas/"},
+    {"rubrika": "sport", "cas": "", "text": "V NHL se v noci na čtvrtek odehraje pět zápasů, mimo jiné Boston s Edmontonem a Los Angeles s Torontem.", "zdroj": "https://www.legz.com.au/nhl/matches?date=2026-12-30"}
+  ]
+}
