@@ -1,0 +1,98 @@
+{
+ "datum": "2026-12-31",
+ "predmet": "Dobré ráno, Česko: Poslední den roku a přehled změn od ledna",
+ "uvod": "Americký prezident Donald Trump podepsal zákon o zákazu prodeje čínských aut do roku 2042. Nejvyšší bezpečnostní poradci amerického prezidenta jednali na Floridě o dalším postupu vůči Íránu. Mezi Ruskem a Ukrajinou začalo 48hodinové novoroční příměří. V maďarské obci Zalaszentbalázs zastřelil šedesátník devítiletou dívku.",
+ "domaci": [
+  "09:00 – Pražská zoo je otevřena do 16 hodin se zlevněným vstupným 100 korun a komentovanými krmeními, Botanická zahrada v Tróji do 14 hodin; v metropoli končí Týden sportu zdarma.",
+  "09:00 – Brno-Nový Lískovec hostí 47. ročník Silvestrovského běhu – Memoriálu Richarda Plcha, který pořádá AC Moravská Slavia Brno.",
+  "15:00 – Česká filharmonie hraje v Rudolfinu tradiční silvestrovský koncert, Národní divadlo, Státní opera i Stavovské divadlo uvádějí od 17 hodin sváteční představení.",
+  "17:00 – Staroměstské náměstí v Praze hostí silvestrovský program: od 17 hodin dětské představení, od 19 hodin do půlnoci se střídají kapela So Fine a DJ Jan Meruna, vstup je zdarma. Praha ani letos nepořádá městský ohňostroj.",
+  "17:00 – Praha ani letos nepořádá městský ohňostroj; pyrotechnika je zakázaná v historickém centru, u nemocnic, domovů seniorů, u Vltavy a v parcích, jinde je povolená jen od 17 hodin do 2 hodin ráno.",
+  "19:00 – Znojmo chystá na Masarykově náměstí pohádkový ohňostroj pro děti, Skuteč nabídne místo ohňostroje dronovou show; Brno, Plzeň ani Olomouc ohňostroj nepořádají.",
+  "Turisté se tradičně sejdou po poledni na Velké Javořině v Bílých Karpatech u pomníku česko-slovenské vzájemnosti, na řadě míst se konají silvestrovské koupele otužilců.",
+  "Správa Krkonošského národního parku žádá návštěvníky a obyvatele, aby nepoužívali zábavní pyrotechniku ani létající lampiony štěstí.",
+  "Policie, hasiči, záchranáři a strážníci mají na silvestrovskou noc posílené služby, radnice připomínají zóny se zákazem pyrotechniky."
+ ],
+ "zahranici": [
+  "Platí novoroční 48hodinové příměří mezi Ruskem a Ukrajinou, které začalo včera večer a má skončit 1. ledna ve 22:01.",
+  "Irsku o půlnoci končí předsednictví v Radě EU, převezme ho Litva, která chce klást důraz na bezpečnost, obranu, rozšíření Unie, podporu Ukrajiny a nový víceletý rozpočet."
+ ],
+ "ekonomika": [
+  "Pražská burza dnes neobchoduje, Silvestr je podle jejího kalendáře neburzovním dnem; rok 2026 tak pro trh skončil včera.",
+  "Poslední den před změnami od 1. ledna: minimální mzda stoupne na 24 900 korun, základní výměra důchodu o 270 korun a rodičovský příspěvek na 400 tisíc korun.",
+  "Od půlnoci se vrací elektronická evidence tržeb, obnovuje se školkovné a sleva na studenta, nealkoholické nápoje v restauracích zlevní díky DPH 12 procent a zdraží tabák."
+ ],
+ "technologie": [],
+ "sport": [
+  "12:10 – Finále Spenglerova poháru v Davosu: Frölunda Göteborg proti výběru amerických univerzit U.S. Collegiate Selects.",
+  "14:00 – Turné čtyř můstků pokračuje v Garmisch-Partenkirchenu: ve 14 hodin druhý závod žen v historicky prvním ženském turné, v 16:30 kvalifikace mužů na novoroční závod.",
+  "V noci na pátek se v NHL hraje osm zápasů, mimo jiné Utah s Coloradem pod širým nebem na stadionu Rice-Eccles v Salt Lake City."
+ ],
+ "pocasi": "Počasí na území Česka přinese oblačno a slabý déšť. Denní teploty se budou pohybovat od dvou do devíti stupňů Celsia.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 9,
+   "srazky_pravdepodobnost": 45,
+   "vitr_max_kmh": 17,
+   "vychod": "08:01",
+   "zapad": "16:09"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 6,
+   "srazky_pravdepodobnost": 100,
+   "vitr_max_kmh": 9,
+   "vychod": "07:48",
+   "zapad": "16:04"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "slabý déšť",
+   "min": 5,
+   "max": 9,
+   "srazky_pravdepodobnost": 85,
+   "vitr_max_kmh": 14,
+   "vychod": "07:44",
+   "zapad": "15:55"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "slabý déšť",
+   "min": 2,
+   "max": 8,
+   "srazky_pravdepodobnost": 80,
+   "vitr_max_kmh": 16,
+   "vychod": "08:03",
+   "zapad": "16:15"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 7,
+   "srazky_pravdepodobnost": 68,
+   "vitr_max_kmh": 18,
+   "vychod": "07:56",
+   "zapad": "16:14"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "slabý déšť",
+   "min": 4,
+   "max": 8,
+   "srazky_pravdepodobnost": 98,
+   "vitr_max_kmh": 16,
+   "vychod": "07:56",
+   "zapad": "16:03"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Silvestr",
+  "dny": []
+ }
+}
