@@ -1,0 +1,104 @@
+{
+ "datum": "2027-01-01",
+ "predmet": "Dobré ráno, Česko: Končí daňové zvýhodnění darů na Ukrajinu",
+ "uvod": "V Riegrových sadech byl nalezen mrtvý muž, policie prověřuje možný vliv pyrotechniky. V Česku skončilo daňové zvýhodnění darů na vojenskou pomoc Ukrajině. Fotbalová Sparta získala gambijského záložníka Mahamuda Baja.",
+ "domaci": [
+  "10:00 – Vánoční trh na Staroměstském náměstí je otevřený i na Nový rok, světelná show na stromě běží od 16:30; většina obchodů je kvůli státnímu svátku zavřená.",
+  "13:00 – Prezident Petr Pavel pronese tradiční novoroční projev, vysílat ho budou televize i ČTK.",
+  "15:00 – Ve Smetanově síni Obecního domu zazní novoroční koncert pod taktovkou Tomáše Netopila s houslistou Romanem Patočkou (Čajkovskij), reprízu má v 19:30.",
+  "17:00 – Jindřichův Hradec vítá nový rok na náměstí Míru světelnou a hudební show se zpěvačkou Terezou Mátlovou a projevem starosty; centrum bude od 16 do 20 hodin uzavřené.",
+  "20:00 – Česká filharmonie hraje v Rudolfinu novoroční galakoncert s dirigentem Vasilijem Petrenkem, sopranistkou Simonou Šaturovou a houslistou Janem Mráčkem, provází Marek Eben.",
+  "Po pěti letech se obnovuje elektronická evidence tržeb; leden má být pilotním obdobím, evidovat se ale má od prvního dne. EET se nově týká i lékařských ordinací.",
+  "Vrací se školkovné až 24 900 korun na dítě ročně a sleva na studenta 335 korun měsíčně; hranice příjmů pro povinné daňové přiznání stoupá na 100 tisíc korun.",
+  "Rodičovský příspěvek se zvyšuje o 50 tisíc korun, nárok na vyšší částku závisí na datu narození dítěte.",
+  "Začíná platit zákaz klecových chovů slepic nosnic.",
+  "Od ledna rostou poplatky za ukládání odpadu na skládky, což se může promítnout do obecních poplatků za popelnice.",
+  "Klub českých turistů zve po celé zemi na tradiční novoroční výšlapy, mimo jiné na Podhorní vrch u Mariánských Lázní, Háj u Šumperka, Velký Kosíř nebo na Petřín v Praze.",
+  "Praha místo ohňostroje nabízí novoroční dárek: levnější nebo volný vstup do devíti městských institucí, mimo jiné vstup do zoo za 100 korun, polovic v botanické zahradě a zdarma do Muzea Prahy."
+ ],
+ "zahranici": [
+  "11:15 – Vídeňští filharmonikové hrají novoroční koncert poprvé pod taktovkou Tugana Sochijeva, program připomíná 200. výročí narození Josefa Strausse.",
+  "Předsednictví v Radě EU přebírá od Irska na půl roku Litva; mezi prioritami má bezpečnost a obranu, přibližování Ukrajiny k EU, konkurenceschopnost a příští sedmiletý rozpočet.",
+  "Katolická církev slaví 60. Světový den míru; poselství papeže Lva XIV. nese název „Odzbrojit techniku, sloužit míru. Politika jako preventivní odpovědnost“."
+ ],
+ "ekonomika": [
+  "Končí státní regulace maximálních cen pohonných hmot i dočasné snížení spotřební daně z nafty o 2,35 koruny na litr; analytici čekají zdražení nafty zhruba na 42 korun.",
+  "Zvyšuje se spotřební daň z tabáku, u cigaret o pět procent, u e-liquidů a nikotinových sáčků o 30 procent; DPH na nealko nápoje v restauracích klesá na 12 procent.",
+  "Rostou minimální zálohy OSVČ: na zdravotní pojištění na 3 488 korun a na sociální na 5 281 korun měsíčně; srážkovou daň z dohod nahrazuje zálohová daň 15 procent."
+ ],
+ "technologie": [],
+ "sport": [
+  "11:45 – V běhu na lyžích poprvé startuje Tour de Ski ve Francii: v Les Rousses se jede klasický sprint, finálové jízdy začínají ve 14:15.",
+  "16:30 – Turné čtyř můstků pokračuje tradičním novoročním závodem v Garmisch-Partenkirchenu, zkušební kolo je v 15 hodin; úvodní díl v Oberstdorfu vyhrál Nor Marius Lindvik."
+ ],
+ "pocasi": "Na přelomu roku se ochladí, teploty přes den dosáhnou 1 až 7 stupňů Celsia. Místy se objeví slabý déšť nebo přeháňky.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 6,
+   "srazky_pravdepodobnost": 28,
+   "vitr_max_kmh": 20,
+   "vychod": "08:01",
+   "zapad": "16:10"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "zataženo",
+   "min": 2,
+   "max": 6,
+   "srazky_pravdepodobnost": 23,
+   "vitr_max_kmh": 24,
+   "vychod": "07:48",
+   "zapad": "16:05"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "slabý déšť",
+   "min": 3,
+   "max": 7,
+   "srazky_pravdepodobnost": 8,
+   "vitr_max_kmh": 19,
+   "vychod": "07:44",
+   "zapad": "15:56"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "slabý déšť",
+   "min": 2,
+   "max": 5,
+   "srazky_pravdepodobnost": 98,
+   "vitr_max_kmh": 21,
+   "vychod": "08:03",
+   "zapad": "16:16"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "přeháňky",
+   "min": 1,
+   "max": 5,
+   "srazky_pravdepodobnost": 20,
+   "vitr_max_kmh": 18,
+   "vychod": "07:56",
+   "zapad": "16:15"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "slabý déšť",
+   "min": 2,
+   "max": 6,
+   "srazky_pravdepodobnost": 28,
+   "vitr_max_kmh": 22,
+   "vychod": "07:56",
+   "zapad": "16:04"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Nový rok",
+  "dny": [
+   "Den obnovy samostatného českého státu",
+   "Nový rok"
+  ]
+ }
+}
