@@ -1,25 +1,133 @@
 {
   "datum": "2027-01-01",
-  "sestaveno": "2027-01-01T04:58:00+01:00",
-  "kalendar": {"svatek": "Nový rok", "dny": ["Den obnovy samostatného českého státu", "Nový rok"]},
+  "sestaveno": "2027-01-01T05:05:00+01:00",
+  "kalendar": {
+    "svatek": "Nový rok",
+    "dny": [
+      "Den obnovy samostatného českého státu",
+      "Nový rok"
+    ]
+  },
   "udalosti": [
-    {"rubrika": "domaci", "cas": "13:00", "text": "Prezident Petr Pavel pronese tradiční novoroční projev, vysílat ho budou televize i ČTK.", "zdroj": "https://www.ceskenoviny.cz/zpravy/zive-novorocni-projev-prezidenta-petra-pavla/2921366"},
-    {"rubrika": "domaci", "cas": "", "text": "Po pěti letech se obnovuje elektronická evidence tržeb; leden má být pilotním obdobím, evidovat se ale má od prvního dne. EET se nově týká i lékařských ordinací.", "zdroj": "https://www.ceskenoviny.cz/zpravy/novy-rok-prinese-obnoveni-eet-vrati-se-skolkovne-nebo-sleva-na-studenta/2919938"},
-    {"rubrika": "domaci", "cas": "", "text": "Vrací se školkovné až 24 900 korun na dítě ročně a sleva na studenta 335 korun měsíčně; hranice příjmů pro povinné daňové přiznání stoupá na 100 tisíc korun.", "zdroj": "https://www.ceskenoviny.cz/zpravy/novy-rok-prinese-obnoveni-eet-vrati-se-skolkovne-nebo-sleva-na-studenta/2919938"},
-    {"rubrika": "domaci", "cas": "", "text": "Rodičovský příspěvek se zvyšuje o 50 tisíc korun, nárok na vyšší částku závisí na datu narození dítěte.", "zdroj": "https://www.denik.cz/cesko/rodicovsky-prispevek-2027-kolik-kdo-na-vyssi-castklu-dosahne/"},
-    {"rubrika": "domaci", "cas": "", "text": "Začíná platit zákaz klecových chovů slepic nosnic.", "zdroj": "https://www.denik.cz/specialy/pruvodce-rokem-2027/"},
-    {"rubrika": "domaci", "cas": "", "text": "Od ledna rostou poplatky za ukládání odpadu na skládky, což se může promítnout do obecních poplatků za popelnice.", "zdroj": "https://www.denik.cz/ekonomika/cesko-poplatky-za-odpad-2027-se-zvysi-cema-popelnice-sber/"},
-    {"rubrika": "domaci", "cas": "9:00", "text": "Praha místo ohňostroje nabízí novoroční dárek: levnější nebo volný vstup do devíti městských institucí, mimo jiné vstup do zoo za 100 korun, polovic v botanické zahradě a zdarma do Muzea Prahy.", "zdroj": "https://www.prvnizpravy.cz/zpravy/regiony/novorocni-darek-pro-prazany-2027/"},
-    {"rubrika": "domaci", "cas": "", "text": "Klub českých turistů zve po celé zemi na tradiční novoroční výšlapy, mimo jiné na Podhorní vrch u Mariánských Lázní, Háj u Šumperka, Velký Kosíř nebo na Petřín v Praze.", "zdroj": "https://kct.cz/zacnete-rok-2027-na-cerstvem-vzduchu-klub-ceskych-turistu-zve-na-tradicni-novorocni-vyslapy/"},
-    {"rubrika": "domaci", "cas": "15:00", "text": "Ve Smetanově síni Obecního domu zazní novoroční koncert pod taktovkou Tomáše Netopila s houslistou Romanem Patočkou (Čajkovskij), reprízu má v 19:30.", "zdroj": "https://protisedi.cz/kam-na-novy-rok-praha-2027/"},
-    {"rubrika": "domaci", "cas": "20:00", "text": "Česká filharmonie hraje v Rudolfinu novoroční galakoncert s dirigentem Vasilijem Petrenkem, sopranistkou Simonou Šaturovou a houslistou Janem Mráčkem, provází Marek Eben.", "zdroj": "https://www.pragueticketoffice.com/event/czech-philharmonic-new-years-day-gala-concert/2027-01-01-20-00"},
-    {"rubrika": "domaci", "cas": "17:00", "text": "Jindřichův Hradec vítá nový rok na náměstí Míru světelnou a hudební show se zpěvačkou Terezou Mátlovou a projevem starosty; centrum bude od 16 do 20 hodin uzavřené.", "zdroj": "https://www.jh.cz/cs/aktuality/privitani-noveho-roku-1-1-2027.html"},
-    {"rubrika": "domaci", "cas": "10:00", "text": "Vánoční trh na Staroměstském náměstí je otevřený i na Nový rok, světelná show na stromě běží od 16:30; většina obchodů je kvůli státnímu svátku zavřená.", "zdroj": "https://protisedi.cz/kam-na-novy-rok-praha-2027/"},
-    {"rubrika": "ekonomika", "cas": "", "text": "Končí státní regulace maximálních cen pohonných hmot i dočasné snížení spotřební daně z nafty o 2,35 koruny na litr; analytici čekají zdražení nafty zhruba na 42 korun.", "zdroj": "https://www.denik.cz/ekonomika/cesko-ekonomika-novy-rok-zdrazeni-nafta-zvyseni-spotrebni-dane/"},
-    {"rubrika": "ekonomika", "cas": "", "text": "Zvyšuje se spotřební daň z tabáku, u cigaret o pět procent, u e-liquidů a nikotinových sáčků o 30 procent; DPH na nealko nápoje v restauracích klesá na 12 procent.", "zdroj": "https://www.ceskenoviny.cz/zpravy/novy-rok-prinese-obnoveni-eet-vrati-se-skolkovne-nebo-sleva-na-studenta/2919938"},
-    {"rubrika": "ekonomika", "cas": "", "text": "Rostou minimální zálohy OSVČ: na zdravotní pojištění na 3 488 korun a na sociální na 5 281 korun měsíčně; srážkovou daň z dohod nahrazuje zálohová daň 15 procent.", "zdroj": "https://www.ceskenoviny.cz/zpravy/novy-rok-prinese-obnoveni-eet-vrati-se-skolkovne-nebo-sleva-na-studenta/2919938"},
-    {"rubrika": "zahranici", "cas": "", "text": "Předsednictví v Radě EU přebírá od Irska na půl roku Litva; mezi prioritami má bezpečnost a obranu, přibližování Ukrajiny k EU, konkurenceschopnost a příští sedmiletý rozpočet.", "zdroj": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"},
-    {"rubrika": "zahranici", "cas": "11:15", "text": "Vídeňští filharmonikové hrají novoroční koncert poprvé pod taktovkou Tugana Sochijeva, program připomíná 200. výročí narození Josefa Strausse.", "zdroj": "https://www.vienna.at/das-programm-zum-neujahrskonzert-2027-in-wien/11708015"},
-    {"rubrika": "sport", "cas": "", "text": "Turné čtyř můstků pokračuje tradičním novoročním závodem v Garmisch-Partenkirchenu; úvodní díl v Oberstdorfu vyhrál Nor Marius Lindvik.", "zdroj": "https://www.ceskenoviny.cz/zpravy/koudelka-postoupil-z-25-mista-do-2-kola-uvodniho-zavodu-turne-v-oberstdorfu-/2920466"}
+    {
+      "rubrika": "domaci",
+      "cas": "13:00",
+      "text": "Prezident Petr Pavel pronese tradiční novoroční projev, vysílat ho budou televize i ČTK.",
+      "zdroj": "https://www.ceskenoviny.cz/zpravy/zive-novorocni-projev-prezidenta-petra-pavla/2921366"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Po pěti letech se obnovuje elektronická evidence tržeb; leden má být pilotním obdobím, evidovat se ale má od prvního dne. EET se nově týká i lékařských ordinací.",
+      "zdroj": "https://www.ceskenoviny.cz/zpravy/novy-rok-prinese-obnoveni-eet-vrati-se-skolkovne-nebo-sleva-na-studenta/2919938"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Vrací se školkovné až 24 900 korun na dítě ročně a sleva na studenta 335 korun měsíčně; hranice příjmů pro povinné daňové přiznání stoupá na 100 tisíc korun.",
+      "zdroj": "https://www.ceskenoviny.cz/zpravy/novy-rok-prinese-obnoveni-eet-vrati-se-skolkovne-nebo-sleva-na-studenta/2919938"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Rodičovský příspěvek se zvyšuje o 50 tisíc korun, nárok na vyšší částku závisí na datu narození dítěte.",
+      "zdroj": "https://www.denik.cz/cesko/rodicovsky-prispevek-2027-kolik-kdo-na-vyssi-castklu-dosahne/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Začíná platit zákaz klecových chovů slepic nosnic.",
+      "zdroj": "https://www.denik.cz/specialy/pruvodce-rokem-2027/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Od ledna rostou poplatky za ukládání odpadu na skládky, což se může promítnout do obecních poplatků za popelnice.",
+      "zdroj": "https://www.denik.cz/ekonomika/cesko-poplatky-za-odpad-2027-se-zvysi-cema-popelnice-sber/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "9:00",
+      "text": "Praha místo ohňostroje nabízí novoroční dárek: levnější nebo volný vstup do devíti městských institucí, mimo jiné vstup do zoo za 100 korun, polovic v botanické zahradě a zdarma do Muzea Prahy.",
+      "zdroj": "https://www.prvnizpravy.cz/zpravy/regiony/novorocni-darek-pro-prazany-2027/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Klub českých turistů zve po celé zemi na tradiční novoroční výšlapy, mimo jiné na Podhorní vrch u Mariánských Lázní, Háj u Šumperka, Velký Kosíř nebo na Petřín v Praze.",
+      "zdroj": "https://kct.cz/zacnete-rok-2027-na-cerstvem-vzduchu-klub-ceskych-turistu-zve-na-tradicni-novorocni-vyslapy/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "15:00",
+      "text": "Ve Smetanově síni Obecního domu zazní novoroční koncert pod taktovkou Tomáše Netopila s houslistou Romanem Patočkou (Čajkovskij), reprízu má v 19:30.",
+      "zdroj": "https://protisedi.cz/kam-na-novy-rok-praha-2027/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "20:00",
+      "text": "Česká filharmonie hraje v Rudolfinu novoroční galakoncert s dirigentem Vasilijem Petrenkem, sopranistkou Simonou Šaturovou a houslistou Janem Mráčkem, provází Marek Eben.",
+      "zdroj": "https://www.pragueticketoffice.com/event/czech-philharmonic-new-years-day-gala-concert/2027-01-01-20-00"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "17:00",
+      "text": "Jindřichův Hradec vítá nový rok na náměstí Míru světelnou a hudební show se zpěvačkou Terezou Mátlovou a projevem starosty; centrum bude od 16 do 20 hodin uzavřené.",
+      "zdroj": "https://www.jh.cz/cs/aktuality/privitani-noveho-roku-1-1-2027.html"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "10:00",
+      "text": "Vánoční trh na Staroměstském náměstí je otevřený i na Nový rok, světelná show na stromě běží od 16:30; většina obchodů je kvůli státnímu svátku zavřená.",
+      "zdroj": "https://protisedi.cz/kam-na-novy-rok-praha-2027/"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "",
+      "text": "Končí státní regulace maximálních cen pohonných hmot i dočasné snížení spotřební daně z nafty o 2,35 koruny na litr; analytici čekají zdražení nafty zhruba na 42 korun.",
+      "zdroj": "https://www.denik.cz/ekonomika/cesko-ekonomika-novy-rok-zdrazeni-nafta-zvyseni-spotrebni-dane/"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "",
+      "text": "Zvyšuje se spotřební daň z tabáku, u cigaret o pět procent, u e-liquidů a nikotinových sáčků o 30 procent; DPH na nealko nápoje v restauracích klesá na 12 procent.",
+      "zdroj": "https://www.ceskenoviny.cz/zpravy/novy-rok-prinese-obnoveni-eet-vrati-se-skolkovne-nebo-sleva-na-studenta/2919938"
+    },
+    {
+      "rubrika": "ekonomika",
+      "cas": "",
+      "text": "Rostou minimální zálohy OSVČ: na zdravotní pojištění na 3 488 korun a na sociální na 5 281 korun měsíčně; srážkovou daň z dohod nahrazuje zálohová daň 15 procent.",
+      "zdroj": "https://www.ceskenoviny.cz/zpravy/novy-rok-prinese-obnoveni-eet-vrati-se-skolkovne-nebo-sleva-na-studenta/2919938"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "",
+      "text": "Předsednictví v Radě EU přebírá od Irska na půl roku Litva; mezi prioritami má bezpečnost a obranu, přibližování Ukrajiny k EU, konkurenceschopnost a příští sedmiletý rozpočet.",
+      "zdroj": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "11:15",
+      "text": "Vídeňští filharmonikové hrají novoroční koncert poprvé pod taktovkou Tugana Sochijeva, program připomíná 200. výročí narození Josefa Strausse.",
+      "zdroj": "https://www.vienna.at/das-programm-zum-neujahrskonzert-2027-in-wien/11708015"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "",
+      "text": "Katolická církev slaví 60. Světový den míru; poselství papeže Lva XIV. nese název „Odzbrojit techniku, sloužit míru. Politika jako preventivní odpovědnost“.",
+      "zdroj": "https://www.humandevelopment.va/en/news/2026/pope-leo-xiv-message-for-the-2027-world-day-of-peace.html"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "16:30",
+      "text": "Turné čtyř můstků pokračuje tradičním novoročním závodem v Garmisch-Partenkirchenu, zkušební kolo je v 15 hodin; úvodní díl v Oberstdorfu vyhrál Nor Marius Lindvik.",
+      "zdroj": "https://www.ran.joyn.de/sports/wintersport/skispringen/vierschanzentournee-in-garmisch-partenkirchen-live-im-free-tv-und-joyn-stream-alle-sendezeiten-zum-neujahresspringen-233230"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "11:45",
+      "text": "Tour de Ski poprvé startuje ve Francii: v Les Rousses se jede klasický sprint, finálové jízdy začínají ve 14:15.",
+      "zdroj": "https://www.oasport.it/2026/12/quando-inizia-il-tour-de-ski-di-sci-di-fondo-orari-delle-otto-tappe-tv-streaming-ce-una-novita-temporale/"
+    }
   ]
 }
