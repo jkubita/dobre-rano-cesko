@@ -1,0 +1,91 @@
+{
+ "datum": "2027-01-02",
+ "predmet": "USA a Izrael zaútočily na Írán, v Pokljuce startuje biatlon",
+ "uvod": "Spojené státy a Izrael v noci podnikly rozsáhlé údery na cíle v Íránu včetně podzemního jaderného zařízení Fordó. Teherán odpověděl raketovým útokem na Izrael i další státy v regionu, výbuchy zazněly v Dubaji a v Iráku zemřelo pět lidí. Na východě Moravy způsobil silný noční vítr pády stromů na silnice a výpadky dodávek elektřiny.",
+ "domaci": [
+  "08:00 – Hrad Helfštýn u Týna nad Bečvou otevírá brány tradičnímu novoročnímu výšlapu, akce potrvá do 15:00.",
+  "10:00 – Pražský hrad nabízí o víkendu Vánoční putování s volným vstupem, trasa vede do Císařské konírny a otevřeno je do 18:00.",
+  "Pokračuje 27. ročník Tříkrálové sbírky Charity; koledníci chodí po domácnostech do 14. ledna, přispět lze i přes QR kód nebo online.",
+  "Hrad Sovinec na Bruntálsku se poprvé v novém roce mimořádně otevře při Novoroční procházce hradem."
+ ],
+ "zahranici": [
+  "Litva druhým dnem předsedá Radě EU; mezi priority půlročního předsednictví řadí bezpečnost, podporu Ukrajiny a její přistoupení i jednání o příštím víceletém rozpočtu."
+ ],
+ "ekonomika": [],
+ "technologie": [],
+ "sport": [
+  "10:25 – Tour de Ski ve francouzském Les Rousses nabídne závody s hromadným startem na 20 km klasicky, ženy v 10:25 a muži ve 14:15.",
+  "13:30 – Anglická Premier League hraje sedm zápasů, den otevře Brighton s Manchesterem United, Arsenal a Liverpool hostí v 16:00 Ipswich a Coventry.",
+  "15:30 – Turné čtyř můstků pokračuje v Innsbrucku závodem žen, v 17:45 následuje kvalifikace mužů na nedělní závod.",
+  "21:30 – Čeští hokejisté do 20 let hrají v Edmontonu čtvrtfinále juniorského MS proti Švédsku, jde o odvetu loňského finále a boj o pátou medaili v řadě.",
+  "Ve slovinské Pokljuce začíná novoroční program Světového poháru v biatlonu závody štafet mužů a žen. Do české sestavy se po dlouhé pauze způsobené operací zad vrací Markéta Davidová.",
+  "Česká tenisová reprezentace se na turnaji smíšených týmů United Cup v Sydney utká s Řeckem. Zraněnou Lindu Noskovou v úvodním souboji proti Marii Sakkariové nahradí osmnáctiletá Laura Samson."
+ ],
+ "pocasi": "V sobotu bude zataženo s deštěm nebo přeháňkami. Teploty se přes den udrží v rozmezí 0 až 8 °C.",
+ "pocasi_data": [
+  {
+   "misto": "Praha",
+   "pocasi": "přeháňky",
+   "min": 1,
+   "max": 6,
+   "srazky_pravdepodobnost": 95,
+   "vitr_max_kmh": 25,
+   "vychod": "08:00",
+   "zapad": "16:11"
+  },
+  {
+   "misto": "Brno",
+   "pocasi": "zataženo",
+   "min": 3,
+   "max": 8,
+   "srazky_pravdepodobnost": 10,
+   "vitr_max_kmh": 19,
+   "vychod": "07:48",
+   "zapad": "16:06"
+  },
+  {
+   "misto": "Ostrava",
+   "pocasi": "přeháňky",
+   "min": 3,
+   "max": 7,
+   "srazky_pravdepodobnost": 15,
+   "vitr_max_kmh": 33,
+   "vychod": "07:44",
+   "zapad": "15:57"
+  },
+  {
+   "misto": "Plzeň",
+   "pocasi": "přeháňky",
+   "min": 0,
+   "max": 6,
+   "srazky_pravdepodobnost": 95,
+   "vitr_max_kmh": 28,
+   "vychod": "08:03",
+   "zapad": "16:17"
+  },
+  {
+   "misto": "České Budějovice",
+   "pocasi": "přeháňky",
+   "min": 0,
+   "max": 7,
+   "srazky_pravdepodobnost": 58,
+   "vitr_max_kmh": 28,
+   "vychod": "07:55",
+   "zapad": "16:16"
+  },
+  {
+   "misto": "Hradec Králové",
+   "pocasi": "slabý déšť",
+   "min": 1,
+   "max": 6,
+   "srazky_pravdepodobnost": 90,
+   "vitr_max_kmh": 31,
+   "vychod": "07:56",
+   "zapad": "16:05"
+  }
+ ],
+ "kalendar": {
+  "svatek": "Karina",
+  "dny": []
+ }
+}
