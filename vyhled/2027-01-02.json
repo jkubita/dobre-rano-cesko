@@ -1,15 +1,64 @@
 {
   "datum": "2027-01-02",
-  "sestaveno": "2027-01-02T05:05:00+01:00",
-  "kalendar": {"svatek": "Karina", "dny": []},
+  "sestaveno": "2027-01-02T05:20:00+01:00",
+  "kalendar": {
+    "svatek": "Karina",
+    "dny": []
+  },
   "udalosti": [
-    {"rubrika": "domaci", "cas": "", "text": "Pokračuje 27. ročník Tříkrálové sbírky Charity; koledníci chodí po domácnostech do 14. ledna, přispět lze i přes QR kód nebo online.", "zdroj": "https://hk.caritas.cz/aktualne/tiskove-zpravy/trikralova-sbirka-prinese-lidem-radost-a-pomoc-jiz-posedmadvacate/a383332/"},
-    {"rubrika": "domaci", "cas": "08:00", "text": "Hrad Helfštýn u Týna nad Bečvou otevírá brány tradičnímu novoročnímu výšlapu, akce potrvá do 15:00.", "zdroj": "https://prerovsky.denik.cz/volny-cas/novy-rok-prerovsko-tipy-vikend-akce-region-zabava/"},
-    {"rubrika": "domaci", "cas": "", "text": "Hrad Sovinec na Bruntálsku se poprvé v novém roce mimořádně otevře při Novoroční procházce hradem.", "zdroj": "https://www.kudyznudy.cz/aktuality/30-tipu-na-silvestrovske-a-novorocni-vystupy"},
-    {"rubrika": "zahranici", "cas": "", "text": "Litva druhým dnem předsedá Radě EU; mezi priority půlročního předsednictví řadí bezpečnost, podporu Ukrajiny a její přistoupení i jednání o příštím víceletém rozpočtu.", "zdroj": "https://observador.pt/2026/12/29/lituania-assume-presidencia-do-conselho-quando-ue-enfrenta-desafios-sem-precedentes/"},
-    {"rubrika": "sport", "cas": "21:30", "text": "Čeští hokejisté do 20 let hrají v Edmontonu čtvrtfinále juniorského MS proti Švédsku, jde o odvetu loňského finále a boj o pátou medaili v řadě.", "zdroj": "https://www.ceskenoviny.cz/zpravy/ceske-hokejove-juniory-ceka-klicovy-zapas-na-ms-ve-ctvrtfinale-vyzvou-svedy/2921681"},
-    {"rubrika": "sport", "cas": "15:30", "text": "Turné čtyř můstků pokračuje v Innsbrucku závodem žen, v 17:45 následuje kvalifikace mužů na nedělní závod.", "zdroj": "https://7sport.cz/zimni-sporty/turne-ctyr-mustku"},
-    {"rubrika": "sport", "cas": "10:25", "text": "Tour de Ski ve francouzském Les Rousses nabídne závody s hromadným startem na 20 km klasicky, ženy v 10:25 a muži ve 14:15.", "zdroj": "https://www.oasport.it/2026/12/calendario-tour-de-ski-2027-orari-e-programma-delle-8-tappe-dove-vederle-in-tv-e-streaming/"},
-    {"rubrika": "sport", "cas": "13:30", "text": "Anglická Premier League hraje sedm zápasů, den otevře Brighton s Manchesterem United, Arsenal a Liverpool hostí v 16:00 Ipswich a Coventry.", "zdroj": "https://www.footballwebpages.co.uk/premier-league/20270102"}
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Pokračuje 27. ročník Tříkrálové sbírky Charity; koledníci chodí po domácnostech do 14. ledna, přispět lze i přes QR kód nebo online.",
+      "zdroj": "https://hk.caritas.cz/aktualne/tiskove-zpravy/trikralova-sbirka-prinese-lidem-radost-a-pomoc-jiz-posedmadvacate/a383332/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "10:00",
+      "text": "Pražský hrad nabízí o víkendu naposledy Vánoční putování s volným vstupem, trasa vede do Císařské konírny a otevřeno je do 18:00.",
+      "zdroj": "https://protisedi.cz/kam-o-vikendu-v-praze-1-3-ledna-2027/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "08:00",
+      "text": "Hrad Helfštýn u Týna nad Bečvou otevírá brány tradičnímu novoročnímu výšlapu, akce potrvá do 15:00.",
+      "zdroj": "https://prerovsky.denik.cz/volny-cas/novy-rok-prerovsko-tipy-vikend-akce-region-zabava/"
+    },
+    {
+      "rubrika": "domaci",
+      "cas": "",
+      "text": "Hrad Sovinec na Bruntálsku se poprvé v novém roce mimořádně otevře při Novoroční procházce hradem.",
+      "zdroj": "https://www.kudyznudy.cz/aktuality/30-tipu-na-silvestrovske-a-novorocni-vystupy"
+    },
+    {
+      "rubrika": "zahranici",
+      "cas": "",
+      "text": "Litva druhým dnem předsedá Radě EU; mezi priority půlročního předsednictví řadí bezpečnost, podporu Ukrajiny a její přistoupení i jednání o příštím víceletém rozpočtu.",
+      "zdroj": "https://observador.pt/2026/12/29/lituania-assume-presidencia-do-conselho-quando-ue-enfrenta-desafios-sem-precedentes/"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "21:30",
+      "text": "Čeští hokejisté do 20 let hrají v Edmontonu čtvrtfinále juniorského MS proti Švédsku, jde o odvetu loňského finále a boj o pátou medaili v řadě.",
+      "zdroj": "https://www.ceskenoviny.cz/zpravy/ceske-hokejove-juniory-ceka-klicovy-zapas-na-ms-ve-ctvrtfinale-vyzvou-svedy/2921681"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "15:30",
+      "text": "Turné čtyř můstků pokračuje v Innsbrucku závodem žen, v 17:45 následuje kvalifikace mužů na nedělní závod.",
+      "zdroj": "https://7sport.cz/zimni-sporty/turne-ctyr-mustku"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "10:25",
+      "text": "Tour de Ski ve francouzském Les Rousses nabídne závody s hromadným startem na 20 km klasicky, ženy v 10:25 a muži ve 14:15.",
+      "zdroj": "https://www.oasport.it/2026/12/calendario-tour-de-ski-2027-orari-e-programma-delle-8-tappe-dove-vederle-in-tv-e-streaming/"
+    },
+    {
+      "rubrika": "sport",
+      "cas": "13:30",
+      "text": "Anglická Premier League hraje sedm zápasů, den otevře Brighton s Manchesterem United, Arsenal a Liverpool hostí v 16:00 Ipswich a Coventry.",
+      "zdroj": "https://www.footballwebpages.co.uk/premier-league/20270102"
+    }
   ]
 }
